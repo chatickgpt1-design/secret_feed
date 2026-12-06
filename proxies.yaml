@@ -1,5 +1,25 @@
 proxies:
-- name: 🥇 🇫🇷 15ms | VLESS (0)
+- name: 🥇 🇺🇸 15ms | TROJAN (3)
+  type: trojan
+  server: fastly2.dunnexa.ir
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  password: jcTG9WSWMJAmR4rv10xpww
+  ws-opts:
+    path: /
+    headers:
+      Host: fastly2.dunnexa.ir
+- name: 🥇 🇫🇷 16ms | VLESS (4)
+  type: vless
+  server: 62.210.91.2
+  port: 23576
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: 🥇 🇫🇷 17ms | VLESS (5)
   type: vless
   server: fr-gra-ovh-01.cccpbot.fuck-rkn.xyz
   port: 443
@@ -7,15 +27,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 75d18bf4-e801-4ff8-8a82-f6e063b8bc87
-- name: 🥇 🇬🇧 15ms | VLESS (1)
+- name: 🥇 🇨🇭 17ms | VLESS (6)
   type: vless
-  server: 138.124.125.193
-  port: 10444
+  server: 85.208.69.43
+  port: 33055
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
-- name: 🥇 🇬🇧 18ms | VLESS (5)
+  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
+- name: 🥇 🇬🇧 18ms | VLESS (7)
   type: vless
   server: 194.147.88.91
   port: 20116
@@ -23,31 +43,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-- name: 🥇 🇵🇱 19ms | VLESS (7)
+- name: 🥇 🇵🇱 19ms | VLESS (10)
   type: vless
-  server: 201.58.139.60
-  port: 35443
+  server: 191.217.243.77
+  port: 8443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: fb079b64-bdad-4c31-804c-201f623c7d75
-- name: 🥇 🇵🇱 20ms | TROJAN (9)
-  type: trojan
-  server: 78.17.171.140
-  port: 2053
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX
-- name: 🥇 🇩🇪 20ms | VLESS (10)
-  type: vless
-  server: 153.56.231.249
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥇 🇸🇪 21ms | VLESS (12)
+  uuid: d6f86ea2-e932-1b5c-aa54-e5203d42c173
+- name: 🥇 🇸🇪 19ms | VLESS (11)
   type: vless
   server: 31.57.211.76
   port: 8443
@@ -55,7 +59,31 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- name: 🥇 🇵🇱 21ms | VLESS (13)
+- name: 🥇 🇵🇱 20ms | TROJAN (13)
+  type: trojan
+  server: 78.17.171.140
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX
+- name: 🥇 🇩🇪 20ms | VLESS (14)
+  type: vless
+  server: 153.56.231.249
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+- name: 🥇 🇵🇱 20ms | VLESS (15)
+  type: vless
+  server: 201.58.139.60
+  port: 35443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: fb079b64-bdad-4c31-804c-201f623c7d75
+- name: 🥇 🇵🇱 20ms | VLESS (16)
   type: vless
   server: 177.3.252.240
   port: 8443
@@ -63,7 +91,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 0067e012-5c5b-44e1-83b2-e718483837ce
-- name: 🥇 🇵🇱 22ms | VLESS (15)
+- name: 🥇 🇵🇱 21ms | VLESS (18)
+  type: vless
+  server: lesson2.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: 🥇 🇵🇱 22ms | VLESS (21)
   type: vless
   server: waw.projectcube.tech
   port: 8443
@@ -71,15 +107,23 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
-- name: 🥇 🇫🇮 22ms | VLESS (17)
+- name: 🥇 🇵🇱 22ms | VLESS (22)
   type: vless
-  server: 109.122.195.183
-  port: 25565
+  server: waw.projectcube.tech
+  port: 8443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-- name: 🥇 🇸🇪 23ms | VLESS (21)
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+- name: 🥇 🇵🇱 22ms | VLESS (24)
+  type: vless
+  server: 48.103.203.13
+  port: 20443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37c7d34e-5a84-42e5-bd1f-88c5452c21af
+- name: 🥇 🇸🇪 23ms | VLESS (25)
   type: vless
   server: 51.21.53.110
   port: 34827
@@ -87,30 +131,6 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 2e5fbe96-76c9-41f4-b738-6fb5e45b2748
-- name: 🥇 🇸🇪 23ms | VLESS (22)
-  type: vless
-  server: 13.53.186.220
-  port: 8080
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 15f959cd-40fc-49bd-8dfd-bc8db8402e15
-- name: 🥇 🇵🇱 23ms | VLESS (23)
-  type: vless
-  server: lesson3.schoolpizorbz.xyz
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇵🇱 23ms | VLESS (25)
-  type: vless
-  server: waw.projectcube.tech
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
 - name: 🥇 🇫🇮 23ms | VLESS (26)
   type: vless
   server: 109.122.195.183
@@ -119,167 +139,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-- name: 🥇 🇧🇾 23ms | VLESS (27)
+- name: 🥇 🇵🇱 23ms | VLESS (29)
   type: vless
-  server: 144.31.131.15
+  server: c10820t.pl4.nodegate.club
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🥇 🇵🇱 24ms | VLESS (29)
-  type: vless
-  server: lesson4.schoolpizorbz.xyz
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇫🇮 24ms | VLESS (30)
-  type: vless
-  server: 109.122.195.183
-  port: 25565
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-- name: 🥇 🇫🇮 24ms | VLESS (31)
-  type: vless
-  server: 109.122.195.183
-  port: 25565
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-- name: 🥇 🇫🇮 25ms | VLESS (33)
-  type: vless
-  server: 109.122.195.183
-  port: 25565
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-- name: 🥇 🇪🇸 25ms | VLESS (34)
-  type: vless
-  server: 145.249.109.248
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-- name: 🥇 🇩🇪 25ms | VLESS (36)
-  type: vless
-  server: 85.117.240.159
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-- name: 🥇 🇧🇾 25ms | VLESS (38)
-  type: vless
-  server: 144.31.131.7
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🥇 🇪🇸 27ms | VLESS (39)
-  type: vless
-  server: mcsp.67resserv67.info
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-- name: 🥇 🇪🇪 28ms | VLESS (40)
-  type: vless
-  server: 89.125.13.161
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-- name: 🥇 🇫🇮 28ms | VLESS (41)
-  type: vless
-  server: 78.40.209.80
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-- name: 🥇 🇸🇪 28ms | VLESS (42)
-  type: vless
-  server: 31.207.7.181
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-- name: 🥇 🇧🇾 28ms | VLESS (43)
-  type: vless
-  server: by1.nfnpx.online
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🥇 🇬🇧 28ms | VLESS (44)
-  type: vless
-  server: uk5c.0a0.uk
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
-- name: 🥇 🇸🇪 29ms | VLESS (47)
-  type: vless
-  server: 94.185.83.38
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-- name: 🥇 🇪🇪 30ms | VLESS (49)
-  type: vless
-  server: es.vilarisvpn.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 9b02fc4a-f9c1-4012-bb20-fff18b41ccea
-- name: 🥇 🇫🇮 31ms | VLESS (51)
-  type: vless
-  server: 31.77.138.211
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-- name: 🥇 🇷🇺 32ms | VLESS (53)
-  type: vless
-  server: vpn.line.sdcsduhsdhfgsdf.ru
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cc5e2e3e-758e-4985-b5bd-90d674ea6539
-- name: 🥇 🇷🇺 33ms | VLESS (54)
-  type: vless
-  server: timeweb-2hmq5ehr3ievlnabv8l2.concept7.ru
-  port: 41443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4cd1091c-efa7-44ef-a24d-be4c0ec63f64
-- name: 🥇 🇫🇮 33ms | VLESS (56)
-  type: vless
-  server: 31.77.138.5
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
-- name: 🥇 🇩🇪 34ms | VLESS (57)
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- name: 🥇 🇩🇪 24ms | VLESS (32)
   type: vless
   server: 2867.velqixa.ir
   port: 443
@@ -287,7 +155,151 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 95b65379-ffbe-4bae-847c-d737e7dbf35d
-- name: 🥇 🇳🇬 34ms | VLESS (58)
+- name: 🥇 🇫🇮 24ms | VLESS (33)
+  type: vless
+  server: 109.122.195.183
+  port: 25565
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+- name: 🥇 🇬🇧 24ms | VLESS (34)
+  type: vless
+  server: uk5c.0a0.uk
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: eaeb11df-db7e-48e1-8083-2f8550cca695
+- name: 🥇 🇫🇮 24ms | VLESS (35)
+  type: vless
+  server: 109.122.195.183
+  port: 25565
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+- name: 🥇 🇬🇧 25ms | VLESS (36)
+  type: vless
+  server: 92.242.165.207
+  port: 7823
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 6d9e8d45-d33f-49c4-9205-c89ee4144cd8
+- name: 🥇 🇩🇪 25ms | VLESS (39)
+  type: vless
+  server: 85.117.240.159
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
+- name: 🥇 🇧🇾 25ms | VLESS (41)
+  type: vless
+  server: 144.31.131.15
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🥇 🇫🇮 26ms | VLESS (43)
+  type: vless
+  server: 109.122.195.183
+  port: 25565
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+- name: 🥇 🇫🇮 26ms | VLESS (44)
+  type: vless
+  server: 109.122.195.183
+  port: 25565
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+- name: 🥇 🇵🇱 26ms | VLESS (46)
+  type: vless
+  server: d6ae3ft.pl4.nodegate.club
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- name: 🥇 🇪🇸 27ms | VLESS (47)
+  type: vless
+  server: mcsp.67resserv67.info
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+- name: 🥇 🇫🇮 28ms | VLESS (48)
+  type: vless
+  server: 78.40.209.80
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+- name: 🥇 🇵🇱 28ms | VLESS (49)
+  type: vless
+  server: waw.projectcube.tech
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
+- name: 🥇 🇸🇪 29ms | VLESS (51)
+  type: vless
+  server: 31.207.7.181
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+- name: 🥇 🇧🇾 29ms | VLESS (52)
+  type: vless
+  server: by1.nfnpx.online
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🥇 🇫🇮 30ms | VLESS (55)
+  type: vless
+  server: 85.209.129.88
+  port: 48291
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+- name: 🥇 🇳🇱 30ms | VLESS (56)
+  type: vless
+  server: 94.228.222.89
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+- name: 🥇 🇫🇮 30ms | VLESS (57)
+  type: vless
+  server: 109.122.195.183
+  port: 25565
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
+- name: 🥇 🇫🇮 32ms | VLESS (58)
+  type: vless
+  server: 31.77.138.211
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+- name: 🥇 🇳🇬 32ms | VLESS (59)
   type: vless
   server: 196.196.149.13
   port: 25661
@@ -295,71 +307,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-- name: 🥇 🇱🇹 35ms | VLESS (60)
-  type: vless
-  server: lt.glassgrove.cloud
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
-- name: 🥇 🇷🇺 35ms | VLESS (61)
-  type: vless
-  server: 46.149.68.20
-  port: 8457
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
-- name: 🥇 🇷🇺 37ms | VLESS (64)
-  type: vless
-  server: 46.8.220.11
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-- name: 🥇 🇷🇺 38ms | VLESS (68)
-  type: vless
-  server: 168.113.178.22
-  port: 2053
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: caae1933-40df-4835-914b-28548e98e320
-- name: 🥇 🇷🇺 38ms | VLESS (69)
-  type: vless
-  server: 168.113.178.22
-  port: 2053
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: caae1933-40df-4835-914b-28548e98e320
-- name: 🥇 🇷🇺 38ms | VLESS (70)
-  type: vless
-  server: 168.113.178.22
-  port: 2053
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: caae1933-40df-4835-914b-28548e98e320
-- name: 🥇 🇷🇺 38ms | VLESS (71)
-  type: vless
-  server: 168.113.178.22
-  port: 2053
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: caae1933-40df-4835-914b-28548e98e320
-- name: 🥇 🇷🇺 38ms | VLESS (72)
-  type: vless
-  server: 31.58.191.93
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-- name: 🥇 🇫🇮 39ms | VLESS (73)
+- name: 🥇 🇫🇮 32ms | VLESS (60)
   type: vless
   server: 2.26.74.40
   port: 443
@@ -367,7 +315,183 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: f22d9b8a-3c60-4fa2-8537-f6bd1b3243c8
-- name: 🥇 🇷🇺 39ms | VLESS (74)
+- name: 🥇 🇪🇪 33ms | VLESS (62)
+  type: vless
+  server: 89.125.13.161
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+- name: 🥇 🇸🇪 33ms | VLESS (63)
+  type: vless
+  server: 31.77.144.255
+  port: 8444
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
+- name: 🥇 🇫🇮 33ms | VLESS (65)
+  type: vless
+  server: 31.77.138.5
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
+- name: 🥇 🇱🇹 34ms | VLESS (66)
+  type: vless
+  server: lt.glassgrove.cloud
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+- name: 🥇 🇳🇪 35ms | VLESS (67)
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: 🥇 🇷🇺 35ms | VLESS (68)
+  type: vless
+  server: 176.108.245.73
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+- name: 🥇 🇹🇷 36ms | VLESS (69)
+  type: vless
+  server: 82.22.134.13
+  port: 25001
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
+- name: 🥇 🇷🇺 37ms | VLESS (72)
+  type: vless
+  server: 46.149.68.20
+  port: 2101
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
+- name: 🥇 🇷🇺 37ms | VLESS (73)
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
+- name: 🥇 🇷🇺 37ms | VLESS (74)
+  type: vless
+  server: timeweb-2hmq5ehr3ievlnabv8l2.concept7.ru
+  port: 41443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4cd1091c-efa7-44ef-a24d-be4c0ec63f64
+- name: 🥇 🇷🇺 37ms | VLESS (75)
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
+- name: 🥇 🇷🇺 37ms | VLESS (76)
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
+- name: 🥇 🇳🇱 37ms | VLESS (77)
+  type: vless
+  server: 5.255.126.145
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: caae1933-40df-4835-914b-28548e98e320
+- name: 🥇 🇷🇺 38ms | VLESS (78)
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
+- name: 🥇 🇷🇺 38ms | VLESS (80)
+  type: vless
+  server: 168.113.178.22
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: caae1933-40df-4835-914b-28548e98e320
+- name: 🥇 🇷🇺 38ms | VLESS (81)
+  type: vless
+  server: 168.113.178.22
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: caae1933-40df-4835-914b-28548e98e320
+- name: 🥇 🇷🇺 38ms | VLESS (82)
+  type: vless
+  server: 168.113.178.22
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: caae1933-40df-4835-914b-28548e98e320
+- name: 🥇 🇷🇺 38ms | VLESS (83)
+  type: vless
+  server: 46.149.68.20
+  port: 8457
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: fbcfc513-04da-40dc-ae87-c48466dd1d35
+- name: 🥇 🇷🇺 38ms | VLESS (84)
+  type: vless
+  server: vpn.line.sdcsduhsdhfgsdf.ru
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cc5e2e3e-758e-4985-b5bd-90d674ea6539
+- name: 🥇 🇷🇺 38ms | VLESS (85)
+  type: vless
+  server: 87.242.94.32
+  port: 20001
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 1b451e16-540b-48f5-9c1b-68535bad068b
+- name: 🥇 🇷🇺 39ms | VLESS (86)
+  type: vless
+  server: 168.113.178.22
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: caae1933-40df-4835-914b-28548e98e320
+- name: 🥇 🇳🇱 39ms | VLESS (87)
+  type: vless
+  server: 78.159.246.83
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇷🇺 39ms | VLESS (88)
   type: vless
   server: 81.163.23.123
   port: 8463
@@ -375,7 +499,31 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 8a5e1cbf-3ff5-4f5a-bdcc-0481dea24a8d
-- name: 🥇 🇩🇪 40ms | VLESS (78)
+- name: 🥇 🇷🇺 39ms | VLESS (90)
+  type: vless
+  server: 45.151.30.168
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🥇 🇷🇺 40ms | VLESS (91)
+  type: vless
+  server: www.skelmoridianservice.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ba86b5dd-76c5-4155-be30-dbf0ca09e849
+- name: 🥇 🇷🇺 40ms | VLESS (92)
+  type: vless
+  server: 95.174.92.199
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🥇 🇩🇪 41ms | VLESS (95)
   type: vless
   server: 78.159.240.11
   port: 445
@@ -383,7 +531,31 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇷🇺 40ms | VLESS (79)
+- name: 🥇 🇩🇪 41ms | VLESS (96)
+  type: vless
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇷🇺 41ms | VLESS (98)
+  type: vless
+  server: 48.102.49.137
+  port: 18443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ace48bd1-aacd-4245-b992-c75175b79076
+- name: 🥇 🇷🇺 42ms | VLESS (102)
+  type: vless
+  server: n4.fernstatic.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
+- name: 🥇 🇷🇺 42ms | VLESS (103)
   type: vless
   server: 48.102.216.95
   port: 8444
@@ -391,15 +563,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
-- name: 🥇 🇩🇪 41ms | VLESS (80)
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇩🇪 41ms | VLESS (82)
+- name: 🥇 🇩🇪 42ms | VLESS (104)
   type: vless
   server: 0ae841g.ee3.hopnode.icu
   port: 443
@@ -407,7 +571,159 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-- name: 🥇 🇷🇺💻 42ms | VLESS (85)
+- name: 🥇 🇷🇺 43ms | VLESS (106)
+  type: vless
+  server: 188.225.76.62
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+- name: 🥇 🇷🇺 43ms | VLESS (107)
+  type: vless
+  server: yellow-4hmq5ehr3ievlnabv8l2.concept7.ru
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
+- name: 🥇 🇩🇪 44ms | VLESS (108)
+  type: vless
+  server: 31.56.18.99
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+- name: 🥇 🇹🇷 44ms | VLESS (109)
+  type: vless
+  server: brooded-plod.sports-streams.org
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4065ed97-ef92-4a7a-b644-40b50aa851ae
+- name: 🥇 🇷🇺 45ms | VLESS (112)
+  type: vless
+  server: 176.57.215.54
+  port: 37508
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
+- name: 🥇 🇷🇺 45ms | VLESS (114)
+  type: vless
+  server: 188.225.38.248
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 9563509a-5d5d-45ba-9fe1-c20563b75984
+- name: 🥇 🇩🇪 46ms | VLESS (115)
+  type: vless
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇩🇪 46ms | VLESS (116)
+  type: vless
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇷🇺 47ms | VLESS (118)
+  type: vless
+  server: 188.225.35.83
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f7331345-aac5-4e81-b8ac-8b8aa3ee2068
+- name: 🥇 🇳🇱 50ms | VLESS (119)
+  type: vless
+  server: 78.159.246.83
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇵🇱 51ms | VLESS (120)
+  type: vless
+  server: lesson1.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: 🥇 🇩🇪 51ms | VLESS (121)
+  type: vless
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇵🇱 52ms | VLESS (122)
+  type: vless
+  server: lesson4.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: 🥇 🇩🇪 52ms | VLESS (123)
+  type: vless
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇵🇱 53ms | VLESS (124)
+  type: vless
+  server: lesson3.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: 🥇 🇸🇪 54ms | VLESS (125)
+  type: vless
+  server: 13.53.186.220
+  port: 8080
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 15f959cd-40fc-49bd-8dfd-bc8db8402e15
+- name: 🥇 🇷🇺 63ms | VLESS (128)
+  type: vless
+  server: 188.225.38.248
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: c7010703-418b-42a2-a134-8a76cc5467bf
+- name: 🥇 🇧🇾 64ms | VLESS (129)
+  type: vless
+  server: 144.31.131.7
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🥇 🇳🇱 67ms | VLESS (130)
+  type: vless
+  server: 78.159.246.83
+  port: 445
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇷🇺💻 68ms | VLESS (132)
   type: vless
   server: 45.152.113.206
   port: 443
@@ -421,391 +737,81 @@ proxies:
     public-key: "Thx57ocixT-wpeK_mdnJaluVW6eAwhlMgglxgjxEmhs"
     short-id: "65557338e1cd5605"
   client-fingerprint: chrome
-- name: 🥇 🇳🇱 42ms | VLESS (86)
+- name: 🥇 🇷🇺💻 68ms | VLESS (133)
   type: vless
-  server: 78.159.246.83
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇩🇪 42ms | VLESS (87)
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇩🇪 42ms | VLESS (88)
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇳🇱 42ms | VLESS (89)
-  type: vless
-  server: 78.159.246.83
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇳🇱 43ms | VLESS (91)
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
+  server: 45.152.113.206
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-- name: 🥇 🇩🇪 43ms | VLESS (92)
+  uuid: 859a537b-09cf-4bce-8da4-ecbb72950e3a
+  tls: true
+  servername: 1.ru.oncloudnineservicestreang.com
+  reality-opts:
+    public-key: "Thx57ocixT-wpeK_mdnJaluVW6eAwhlMgglxgjxEmhs"
+    short-id: "65557338e1cd5605"
+  client-fingerprint: chrome
+- name: 🥇 🇳🇱💻 68ms | VLESS (136)
   type: vless
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇩🇪 43ms | VLESS (93)
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇷🇺 43ms | VLESS (94)
-  type: vless
-  server: 176.108.245.73
+  server: 201.51.21.201
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
-- name: 🥇 🇷🇺 44ms | VLESS (95)
+  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
+  tls: true
+  servername: tradingview.com
+  reality-opts:
+    public-key: "T6zoUTIKw5BMEvb5-GPicYK0a1nuXnbOEdKytLblizY"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🇷🇺💻 68ms | VLESS (137)
   type: vless
-  server: 188.225.76.62
+  server: 45.152.113.206
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-- name: 🥇 🇷🇺 44ms | VLESS (96)
+  uuid: 859a537b-09cf-4bce-8da4-ecbb72950e3a
+  tls: true
+  servername: 1.ru.oncloudnineservicestreang.com
+  reality-opts:
+    public-key: "Thx57ocixT-wpeK_mdnJaluVW6eAwhlMgglxgjxEmhs"
+    short-id: "65557338e1cd5605"
+  client-fingerprint: chrome
+- name: 🥇 🇬🇧 68ms | VLESS (139)
   type: vless
-  server: yellow-4hmq5ehr3ievlnabv8l2.concept7.ru
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: de03e988-c380-4aaf-a38d-e9a283876af3
-- name: 🥇 🇷🇺 45ms | VLESS (97)
-  type: vless
-  server: api.troyinc.tech
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 11f09daa-9895-49a3-b296-f2c636fa0c11
-- name: 🥇 🇷🇺 45ms | VLESS (98)
-  type: vless
-  server: 188.225.38.248
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: c7010703-418b-42a2-a134-8a76cc5467bf
-- name: 🥇 🇩🇪 46ms | VLESS (99)
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇷🇺 47ms | VLESS (102)
-  type: vless
-  server: 188.225.38.248
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 9563509a-5d5d-45ba-9fe1-c20563b75984
-- name: 🥇 🇷🇺 48ms | VLESS (104)
-  type: vless
-  server: 188.225.35.83
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f7331345-aac5-4e81-b8ac-8b8aa3ee2068
-- name: 🥇 🇨🇭 50ms | VLESS (105)
-  type: vless
-  server: 85.208.69.43
-  port: 33055
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
-- name: 🥇 🇳🇱 52ms | VLESS (109)
-  type: vless
-  server: 5.255.126.145
-  port: 2053
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: caae1933-40df-4835-914b-28548e98e320
-- name: 🥇 🇸🇪 53ms | VLESS (110)
-  type: vless
-  server: 31.77.144.255
-  port: 8444
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
-- name: 🥇 🇸🇪 55ms | VLESS (112)
-  type: vless
-  server: 31.77.144.255
-  port: 8444
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
-- name: 🥇 🇳🇱 56ms | VLESS (113)
-  type: vless
-  server: 78.159.246.83
-  port: 445
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-- name: 🥇 🇵🇱 63ms | VLESS (115)
-  type: vless
-  server: 48.103.203.13
-  port: 20443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 37c7d34e-5a84-42e5-bd1f-88c5452c21af
-- name: 🥇 🇹🇷 65ms | VLESS (117)
-  type: vless
-  server: brooded-plod.sports-streams.org
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4065ed97-ef92-4a7a-b644-40b50aa851ae
-- name: 🥇 🇳🇱 66ms | VLESS (118)
-  type: vless
-  server: 72.57.78.170
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
-- name: 🥇 🇩🇪 67ms | VLESS (119)
-  type: vless
-  server: app.streamru20.net
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 8f6bee28-ec43-4b0b-8fd9-69c5c5caeb6f
-- name: 🥇 🇵🇱 69ms | VLESS (120)
-  type: vless
-  server: 191.217.243.77
+  server: 132.243.167.204
   port: 8443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: d6f86ea2-e932-1b5c-aa54-e5203d42c173
-- name: 🥇 🇷🇺 70ms | VLESS (121)
+  uuid: 96c05d38-f509-4968-8970-4a11918983ec
+- name: 🥇 🇩🇪 69ms | VLESS (141)
   type: vless
-  server: 31.58.191.93
-  port: 443
+  server: 78.159.240.11
+  port: 445
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-- name: 🥇 🇫🇮 72ms | VLESS (122)
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+- name: 🥇 🇷🇺 73ms | VLESS (144)
   type: vless
-  server: 109.122.195.183
-  port: 25565
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 06fcc3c9-1853-4eaa-8ba4-de6b9a798939
-- name: 🥇 🇷🇺 76ms | VLESS (123)
-  type: vless
-  server: 95.174.92.199
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🥇 🇷🇺 77ms | VLESS (124)
-  type: vless
-  server: 45.151.30.168
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🥇 🇬🇧 78ms | VLESS (125)
-  type: vless
-  server: 92.242.165.207
-  port: 7823
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 6d9e8d45-d33f-49c4-9205-c89ee4144cd8
-- name: 🥇 🇺🇸 82ms | VLESS (126)
-  type: vless
-  server: 172.96.164.66
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
-- name: 🥇 🇷🇺 83ms | VLESS (128)
-  type: vless
-  server: 31.58.191.93
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
-- name: 🥇 🇵🇱 84ms | VLESS (130)
-  type: vless
-  server: lesson1.schoolpizorbz.xyz
+  server: a6888ft.nl24.h1clayd.shop
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇷🇺 86ms | VLESS (132)
+- name: 🥇 🇸🇪 75ms | VLESS (145)
   type: vless
-  server: 176.57.215.54
-  port: 37508
+  server: 31.77.144.255
+  port: 8444
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-- name: 🥇 🇺🇸 87ms | VLESS (133)
-  type: vless
-  server: 2.24.124.64
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 719b9354-45e2-4718-8709-d965b64554db
-- name: 🥇 🇵🇱 89ms | VLESS (134)
-  type: vless
-  server: lesson2.schoolpizorbz.xyz
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇷🇺 90ms | VLESS (135)
-  type: vless
-  server: 31.58.191.93
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-- name: 🥇 🇷🇺 90ms | VLESS (136)
-  type: vless
-  server: 87.242.94.32
-  port: 20001
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 1b451e16-540b-48f5-9c1b-68535bad068b
-- name: 🥇 🇰🇿 91ms | VLESS (137)
-  type: vless
-  server: 87.199.131.94
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 005d4433-9b88-4423-8c83-29b821feee10
-- name: 🥇 🇷🇺 92ms | VLESS (138)
-  type: vless
-  server: ru.cutemedia.lol
-  port: 29485
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 673052f6-c887-46fb-b467-2e3bdd65c3c7
-- name: 🥇 🇷🇺 93ms | VLESS (139)
-  type: vless
-  server: 31.58.191.93
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
-- name: 🥇 🇷🇺 94ms | VLESS (140)
-  type: vless
-  server: n4.fernstatic.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ad295072-0049-4981-a9aa-6314c43e87e5
-- name: 🥇 🇷🇺 95ms | VLESS (142)
-  type: vless
-  server: ru.cutemedia.lol
-  port: 22939
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 85d2405d-7433-4536-82e3-d9aaab5330e5
-- name: 🥇 🇳🇱 99ms | VLESS (144)
-  type: vless
-  server: 72.57.78.170
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
-- name: 🥇 🇺🇸 99ms | VLESS (145)
-  type: vless
-  server: usa3.nfnpx.online
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: 🥇 🇺🇸 103ms | VLESS (148)
-  type: vless
-  server: 38.121.43.102
-  port: 52014
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🥇 🇫🇮 103ms | VLESS (150)
-  type: vless
-  server: 961ec0g.nl17.h1clayd.click
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 🥇 🇺🇸 104ms | VLESS (152)
-  type: vless
-  server: 38.83.114.83
-  port: 52014
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🥇 🇳🇱 105ms | VLESS (153)
+  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
+- name: 🥇 🇳🇱 76ms | VLESS (148)
   type: vless
   server: 80cb66x.nl13.h1clayd.click
   port: 443
@@ -813,7 +819,79 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 🥇 🇺🇸 106ms | VLESS (154)
+- name: 🥇 🇷🇺 77ms | VLESS (149)
+  type: vless
+  server: api.troyinc.tech
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 11f09daa-9895-49a3-b296-f2c636fa0c11
+- name: 🥇 🇺🇸 83ms | VLESS (153)
+  type: vless
+  server: 172.96.164.66
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+- name: 🥇 🇷🇺 87ms | VLESS (155)
+  type: vless
+  server: ru.cutemedia.lol
+  port: 22939
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 85d2405d-7433-4536-82e3-d9aaab5330e5
+- name: 🥇 🇰🇿 87ms | VLESS (156)
+  type: vless
+  server: 87.199.131.94
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 005d4433-9b88-4423-8c83-29b821feee10
+- name: 🥇 🇺🇸 90ms | VLESS (157)
+  type: vless
+  server: 2.24.124.64
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 719b9354-45e2-4718-8709-d965b64554db
+- name: 🥇 🇷🇺 97ms | VLESS (160)
+  type: vless
+  server: 31.58.191.93
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 86420b69-84f9-4726-ab17-fb0a7bc05d8f
+- name: 🥇 🇷🇺 99ms | VLESS (164)
+  type: vless
+  server: a6888ft.nl24.h1clayd.shop
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: 🥇 🇺🇸 102ms | VLESS (165)
+  type: vless
+  server: usa3.nfnpx.online
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- name: 🥇 🇺🇸 104ms | VLESS (166)
+  type: vless
+  server: 38.121.43.102
+  port: 52014
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🥇 🇺🇸 104ms | VLESS (167)
   type: vless
   server: xray2-direct-mci1-fs-ce.freesocks.work
   port: 443
@@ -821,21 +899,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 779826d4-be05-4662-b998-6c72dbe2c3d7
-- name: 🥇 🇺🇸💻 108ms | VLESS (155)
-  type: vless
-  server: xray1-direct-mci1-fs-ce.freesocks.work
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: af03246c-31ae-40a8-bb30-0cd024adef95
-  tls: true
-  servername: dl.google.com
-  reality-opts:
-    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🇺🇸 108ms | VLESS (156)
+- name: 🥇 🇺🇸 104ms | VLESS (168)
   type: vless
   server: xray2-direct-mci1-fs-ce.freesocks.work
   port: 443
@@ -843,29 +907,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: a907099a-23d0-4475-b781-3878216bca75
-- name: 🥇 🇵🇱 111ms | VLESS (157)
+- name: 🥇 🇺🇸 106ms | VLESS (169)
   type: vless
-  server: 0b25ddt.pl18.nodegate.club
-  port: 443
+  server: 38.83.114.83
+  port: 52014
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: eb4b98c0-95af-40d3-9e00-371c419bdcba
-- name: 🥇 🇺🇸💻 112ms | VLESS (158)
-  type: vless
-  server: 23.191.200.207
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 09a0a4a4-81b8-4261-a23c-424ab42f48f5
-  tls: true
-  servername: dl.google.com
-  reality-opts:
-    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🇺🇸💻 112ms | VLESS (160)
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🥇 🇺🇸💻 111ms | VLESS (173)
   type: vless
   server: 23.191.200.207
   port: 443
@@ -879,21 +929,35 @@ proxies:
     public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🇺🇸💻 112ms | VLESS (161)
+- name: 🥇 🇺🇸💻 111ms | VLESS (174)
   type: vless
   server: 23.191.200.207
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 9e901e34-0ea3-4738-91d6-540762261bcc
+  uuid: 09a0a4a4-81b8-4261-a23c-424ab42f48f5
   tls: true
   servername: dl.google.com
   reality-opts:
     public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🇺🇸💻 112ms | VLESS (162)
+- name: 🥇 🇺🇸💻 111ms | VLESS (175)
+  type: vless
+  server: 23.191.200.207
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 7b9403d4-8b89-4531-a405-0e33fc5e044c
+  tls: true
+  servername: dl.google.com
+  reality-opts:
+    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🇺🇸💻 111ms | VLESS (176)
   type: vless
   server: 23.191.200.206
   port: 443
@@ -907,51 +971,7 @@ proxies:
     public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🇺🇸 112ms | VLESS (163)
-  type: vless
-  server: xray2-direct-mci1-fs-ce.freesocks.work
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b5c388f7-332b-493d-b5f6-11edf6042a30
-- name: 🥇 🇷🇺 114ms | VLESS (164)
-  type: vless
-  server: 2fce41g.nl24.h1clayd.shop
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇺🇸💻 120ms | VLESS (166)
-  type: vless
-  server: 23.191.200.207
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 7b9403d4-8b89-4531-a405-0e33fc5e044c
-  tls: true
-  servername: dl.google.com
-  reality-opts:
-    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🇺🇸💻 120ms | VLESS (167)
-  type: vless
-  server: 23.191.200.207
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 09a0a4a4-81b8-4261-a23c-424ab42f48f5
-  tls: true
-  servername: dl.google.com
-  reality-opts:
-    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🇺🇸💻 120ms | VLESS (168)
+- name: 🥇 🇺🇸💻 112ms | VLESS (177)
   type: vless
   server: 23.191.200.207
   port: 443
@@ -965,7 +985,7 @@ proxies:
     public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🇺🇸💻 120ms | VLESS (169)
+- name: 🥇 🇺🇸💻 112ms | VLESS (178)
   type: vless
   server: 23.191.200.207
   port: 443
@@ -979,15 +999,29 @@ proxies:
     public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🇷🇺 123ms | VLESS (170)
+- name: 🥇 🇺🇸💻 112ms | VLESS (179)
   type: vless
-  server: 45.88.176.232
-  port: 24477
+  server: 23.191.200.207
+  port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥇 🇷🇺 128ms | VLESS (171)
+  uuid: 9e901e34-0ea3-4738-91d6-540762261bcc
+  tls: true
+  servername: dl.google.com
+  reality-opts:
+    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🇺🇸 112ms | VLESS (180)
+  type: vless
+  server: xray2-direct-mci1-fs-ce.freesocks.work
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b5c388f7-332b-493d-b5f6-11edf6042a30
+- name: 🥇 🇷🇺 115ms | VLESS (182)
   type: vless
   server: 45.88.176.232
   port: 24476
@@ -995,123 +1029,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥇 🇷🇺 131ms | VLESS (172)
-  type: vless
-  server: www.skelmoridianservice.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ba86b5dd-76c5-4155-be30-dbf0ca09e849
-- name: 🥇 🇷🇺 139ms | VLESS (173)
-  type: vless
-  server: 45.88.176.232
-  port: 24476
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥇 🇳🇱 145ms | VLESS (174)
-  type: vless
-  server: 130.78.30.61
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
-- name: 🥇 🇩🇪 145ms | VLESS (175)
-  type: vless
-  server: 88.216.211.210
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-- name: 🥇 🇩🇪 145ms | VLESS (176)
-  type: vless
-  server: 185.134.203.106
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-- name: 🥇 🇷🇺 147ms | VLESS (178)
-  type: vless
-  server: 46.149.68.20
-  port: 2101
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
-- name: 🥇 🇷🇺 147ms | VLESS (179)
-  type: vless
-  server: 188.225.32.75
-  port: 25446
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b8122287-8548-4517-bbd1-4e02d2541520
-- name: 🥇 🇩🇪 152ms | VLESS (180)
-  type: vless
-  server: 194.15.36.61
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-- name: 🥇 🇺🇸 153ms | VLESS (182)
-  type: vless
-  server: 172.235.51.71
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-- name: 🥇 🇭🇰 156ms | VLESS (186)
-  type: vless
-  server: 103.238.227.211
-  port: 21002
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- name: 🥇 🇸🇬 160ms | VLESS (187)
-  type: vless
-  server: 45.32.126.249
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
-- name: 🥇 🇺🇸 161ms | VLESS (189)
-  type: vless
-  server: 172.96.192.167
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
-- name: 🥇 🇲🇾💻 163ms | TROJAN (191)
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  tls: true
-  servername: moltbot.doctoroyy.net
-- name: 🥇 🇲🇾💻 164ms | TROJAN (192)
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  tls: true
-  servername: moltbot.doctoroyy.net
-- name: 🥇 🇳🇱 170ms | VLESS (195)
+- name: 🥇 🇳🇱 118ms | VLESS (183)
   type: vless
   server: 85d9e9g.pl17.hopnode.icu
   port: 443
@@ -1119,23 +1037,71 @@ proxies:
   skip-cert-verify: true
   network: grpc
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: 🥇 🇷🇺 174ms | VLESS (196)
+- name: 🥇 🇷🇺 119ms | VLESS (184)
   type: vless
-  server: 2fce41g.nl24.h1clayd.shop
+  server: 45.88.176.232
+  port: 24477
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+- name: 🥇 🇩🇪 123ms | VLESS (185)
+  type: vless
+  server: 85.117.240.253
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇺🇸 194ms | TROJAN (197)
-  type: trojan
-  server: t06.emfast.top
-  port: 3756
+- name: 🥇 🇩🇪 124ms | VLESS (186)
+  type: vless
+  server: 45.86.158.201
+  port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-- name: 🥇 🇺🇸 194ms | TROJAN (198)
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: 🥇 🇷🇺 125ms | VLESS (187)
+  type: vless
+  server: 45.88.176.232
+  port: 24476
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+- name: 🥇 🇫🇮 127ms | VLESS (188)
+  type: vless
+  server: 961ec0g.nl17.h1clayd.click
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 🥇 🇪🇪 128ms | VLESS (189)
+  type: vless
+  server: es.vilarisvpn.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 9b02fc4a-f9c1-4012-bb20-fff18b41ccea
+- name: 🥇 🇷🇺 144ms | VLESS (190)
+  type: vless
+  server: 188.225.32.75
+  port: 25446
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b8122287-8548-4517-bbd1-4e02d2541520
+- name: 🥇 🇷🇺 153ms | VLESS (191)
+  type: vless
+  server: ru.cutemedia.lol
+  port: 29485
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 673052f6-c887-46fb-b467-2e3bdd65c3c7
+- name: 🥇 🇺🇸 154ms | TROJAN (193)
   type: trojan
   server: t07.emfast.top
   port: 8620
@@ -1143,7 +1109,39 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: afb659e0-ffab-471e-b682-696f8c5b3c47
-- name: 🥇 🇲🇾💻 195ms | TROJAN (200)
+- name: 🥇 🇭🇰 155ms | VLESS (197)
+  type: vless
+  server: 103.238.227.211
+  port: 21002
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- name: 🥇 🇸🇬 156ms | VLESS (199)
+  type: vless
+  server: 45.32.126.249
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
+- name: 🥇 🇺🇸 156ms | VLESS (200)
+  type: vless
+  server: 172.235.51.71
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+- name: 🥇 🇺🇸 158ms | VLESS (202)
+  type: vless
+  server: 172.96.192.167
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
+- name: 🥇 🇲🇾💻 162ms | TROJAN (203)
   type: trojan
   server: 47.250.84.25
   port: 443
@@ -1153,7 +1151,63 @@ proxies:
   password: 5931134d1cde66bf83a54acdfebe7ab2
   tls: true
   servername: moltbot.doctoroyy.net
-- name: 🥇 🌐 243ms | VLESS (202)
+- name: 🥇 🇲🇾💻 162ms | TROJAN (204)
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  tls: true
+  servername: moltbot.doctoroyy.net
+- name: 🥇 🇺🇸 163ms | TROJAN (205)
+  type: trojan
+  server: t06.emfast.top
+  port: 3756
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+- name: 🥇 🇺🇸💻 165ms | VLESS (206)
+  type: vless
+  server: xray1-direct-mci1-fs-ce.freesocks.work
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: af03246c-31ae-40a8-bb30-0cd024adef95
+  tls: true
+  servername: dl.google.com
+  reality-opts:
+    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🇺🇸💻 170ms | VLESS (207)
+  type: vless
+  server: 23.191.200.207
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 09a0a4a4-81b8-4261-a23c-424ab42f48f5
+  tls: true
+  servername: dl.google.com
+  reality-opts:
+    public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🇲🇾💻 173ms | TROJAN (208)
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  tls: true
+  servername: moltbot.doctoroyy.net
+- name: 🥇 🌐 239ms | VLESS (210)
   type: vless
   server: dddz-3-z.473221.xyz
   port: 13212
@@ -1161,7 +1215,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: e76ae55a-8118-452f-86c9-abe0a39e8232
-- name: 🥇 🌐 246ms | VLESS (203)
+- name: 🥇 🌐 250ms | VLESS (211)
   type: vless
   server: dddz-3-z.473221.xyz
   port: 34819
@@ -1169,7 +1223,49 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: e76ae55a-8118-452f-86c9-abe0a39e8232
-- name: 🥇 🇭🇰 254ms | TROJAN (204)
+- name: 🥇 🇰🇷💻 261ms | VLESS (214)
+  type: vless
+  server: 3.39.4.109
+  port: 13672
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
+    short-id: "48050fab"
+  client-fingerprint: chrome
+- name: 🥇 🇰🇷💻 261ms | VLESS (215)
+  type: vless
+  server: 3.39.4.109
+  port: 13672
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
+    short-id: "48050fab"
+  client-fingerprint: chrome
+- name: 🥇 🇰🇷💻 264ms | VLESS (216)
+  type: vless
+  server: 3.39.4.109
+  port: 13672
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
+    short-id: "48050fab"
+  client-fingerprint: chrome
+- name: 🥇 🇭🇰 265ms | TROJAN (217)
   type: trojan
   server: sclass-c1.catcat321.com
   port: 20086
@@ -1179,7 +1275,7 @@ proxies:
   password: d9064589-74af-432a-9390-5d8a9da281bf
   tls: true
   servername: sclass-c1.catcat321.com
-- name: 🥇 🇰🇷💻 258ms | VLESS (206)
+- name: 🥇 🇰🇷💻 267ms | VLESS (218)
   type: vless
   server: 3.39.4.109
   port: 13672
@@ -1193,117 +1289,15 @@ proxies:
     public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
     short-id: "48050fab"
   client-fingerprint: chrome
-- name: 🥇 🇰🇷💻 259ms | VLESS (207)
+- name: 🥇 🇱🇻 375ms | VLESS (221)
   type: vless
-  server: 3.39.4.109
-  port: 13672
+  server: 185.230.136.79
+  port: 49895
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
-    short-id: "48050fab"
-  client-fingerprint: chrome
-- name: 🥇 🇰🇷💻 270ms | VLESS (209)
-  type: vless
-  server: 3.39.4.109
-  port: 13672
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
-    short-id: "48050fab"
-  client-fingerprint: chrome
-- name: 🥇 🇰🇷💻 273ms | VLESS (210)
-  type: vless
-  server: 3.39.4.109
-  port: 13672
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
-    short-id: "48050fab"
-  client-fingerprint: chrome
-- name: 🥇 🇩🇪 291ms | VLESS (211)
-  type: vless
-  server: 45.131.65.242
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-- name: 🥇 🇩🇪 298ms | VLESS (212)
-  type: vless
-  server: poland.richforever.ru
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 71458a61-c75b-4413-9862-e3b02518d16e
-- name: 🥇 🇫🇮 326ms | VLESS (214)
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-- name: 🥇 🇩🇪 333ms | VLESS (215)
-  type: vless
-  server: 45.86.158.201
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇳🇱 431ms | VLESS (216)
-  type: vless
-  server: 94.228.222.89
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-- name: 🥇 🌐💻 500ms | VLESS (219)
-  type: vless
-  server: 143.246.196.207
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
-  tls: true
-  servername: www.blocket.se
-  reality-opts:
-    public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (220)
-  type: vless
-  server: 31.76.34.216
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 94def50e-5f3c-4e4c-9719-3325f42d2131
-  tls: true
-  servername: ru-c-1.minzt.su
-  reality-opts:
-    public-key: "XrgbY2hKJQG8QOZO2J1pGmZsbvjSsSWoM9iULIMGK00"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (223)
+  uuid: b2770e22-06dd-49e0-bc94-b993de8673cf
+- name: 🥇 🌐💻 500ms | VLESS (224)
   type: vless
   server: 143.246.196.207
   port: 443
@@ -1319,19 +1313,19 @@ proxies:
   client-fingerprint: chrome
 - name: 🥇 🌐💻 500ms | VLESS (225)
   type: vless
-  server: 143.246.196.207
+  server: 31.76.34.216
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
+  uuid: 94def50e-5f3c-4e4c-9719-3325f42d2131
   tls: true
-  servername: www.blocket.se
+  servername: ru-c-1.minzt.su
   reality-opts:
-    public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
+    public-key: "XrgbY2hKJQG8QOZO2J1pGmZsbvjSsSWoM9iULIMGK00"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (238)
+- name: 🥇 🌐💻 500ms | VLESS (228)
   type: vless
   server: 143.246.196.207
   port: 443
@@ -1345,7 +1339,35 @@ proxies:
     public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (253)
+- name: 🥇 🌐💻 500ms | VLESS (230)
+  type: vless
+  server: 143.246.196.207
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
+  tls: true
+  servername: www.blocket.se
+  reality-opts:
+    public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (243)
+  type: vless
+  server: 143.246.196.207
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
+  tls: true
+  servername: www.blocket.se
+  reality-opts:
+    public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (258)
   type: vless
   server: 179.237.103.152
   port: 443
@@ -1359,7 +1381,7 @@ proxies:
     public-key: "8PZTYkhNhSgagVdaI-iqSCPXJwDhHU23IUwZIu08zH4"
     short-id: "9de8ae53dabf1dc2"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (260)
+- name: 🥇 🌐💻 500ms | VLESS (265)
   type: vless
   server: 31.76.34.216
   port: 443
@@ -1373,7 +1395,7 @@ proxies:
     public-key: "XrgbY2hKJQG8QOZO2J1pGmZsbvjSsSWoM9iULIMGK00"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (264)
+- name: 🥇 🌐💻 500ms | VLESS (269)
   type: vless
   server: 85.117.235.50
   port: 443
@@ -1387,7 +1409,7 @@ proxies:
     public-key: "PmdZ2ETkHc0zjYcs22xT_wyZk5fEpX7mg7RP396HBBc"
     short-id: "232b1b09e45325a4"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (289)
+- name: 🥇 🌐💻 500ms | VLESS (294)
   type: vless
   server: 143.246.196.207
   port: 443
@@ -1401,7 +1423,7 @@ proxies:
     public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
     short-id: ""
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (296)
+- name: 🥇 🌐💻 500ms | VLESS (301)
   type: vless
   server: 85.117.235.50
   port: 443
@@ -1415,7 +1437,7 @@ proxies:
     public-key: "PmdZ2ETkHc0zjYcs22xT_wyZk5fEpX7mg7RP396HBBc"
     short-id: "232b1b09e45325a4"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (300)
+- name: 🥇 🌐💻 500ms | VLESS (305)
   type: vless
   server: 193.163.203.253
   port: 443
@@ -1429,7 +1451,7 @@ proxies:
     public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
     short-id: "5ee019e02e6ed99a"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (303)
+- name: 🥇 🌐💻 500ms | VLESS (308)
   type: vless
   server: 77.91.68.70
   port: 55983
@@ -1443,7 +1465,7 @@ proxies:
     public-key: "nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg"
     short-id: "0e"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (304)
+- name: 🥇 🌐💻 500ms | VLESS (309)
   type: vless
   server: 77.91.68.70
   port: 55983
@@ -1457,63 +1479,7 @@ proxies:
     public-key: "nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg"
     short-id: "0e"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (311)
-  type: vless
-  server: 193.163.203.253
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 441afe11-a180-4516-bb80-80a8a6b38705
-  tls: true
-  servername: yandex.ru
-  reality-opts:
-    public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
-    short-id: "5ee019e02e6ed99a"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (314)
-  type: vless
-  server: 193.163.203.253
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 441afe11-a180-4516-bb80-80a8a6b38705
-  tls: true
-  servername: yandex.ru
-  reality-opts:
-    public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
-    short-id: "5ee019e02e6ed99a"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (315)
-  type: vless
-  server: 193.163.203.253
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 441afe11-a180-4516-bb80-80a8a6b38705
-  tls: true
-  servername: yandex.ru
-  reality-opts:
-    public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
-    short-id: "5ee019e02e6ed99a"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (317)
-  type: vless
-  server: 77.91.68.70
-  port: 55983
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f667a096-5231-4cfb-8759-92bb32473139
-  tls: true
-  servername: yahoo.com
-  reality-opts:
-    public-key: "nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg"
-    short-id: "0e"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (318)
+- name: 🥇 🌐💻 500ms | VLESS (316)
   type: vless
   server: 193.163.203.253
   port: 443
@@ -1541,7 +1507,7 @@ proxies:
     public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
     short-id: "5ee019e02e6ed99a"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (326)
+- name: 🥇 🌐💻 500ms | VLESS (320)
   type: vless
   server: 193.163.203.253
   port: 443
@@ -1555,63 +1521,7 @@ proxies:
     public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
     short-id: "5ee019e02e6ed99a"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (328)
-  type: vless
-  server: 143.246.196.207
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
-  tls: true
-  servername: www.blocket.se
-  reality-opts:
-    public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
-    short-id: ""
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (331)
-  type: vless
-  server: 31.130.155.114
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 6ed6162d-fc15-447c-b04c-5d6975d2231d
-  tls: true
-  servername: api.max.ru
-  reality-opts:
-    public-key: "aySWi4vGm4__zU_RFNtym1AyjtfY0AX9WoigfVG7hWA"
-    short-id: "6c183039c8fe2676"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (337)
-  type: vless
-  server: 31.130.155.114
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 3c23a041-b686-4d93-af6b-2d793f5c45dc
-  tls: true
-  servername: api.max.ru
-  reality-opts:
-    public-key: "aySWi4vGm4__zU_RFNtym1AyjtfY0AX9WoigfVG7hWA"
-    short-id: "6c183039c8fe2676"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (340)
-  type: vless
-  server: ee.h1cloud.net
-  port: 25895
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f90b7d43-69e2-4b46-a672-8029bc6796a2
-  tls: true
-  servername: www.samsung.com
-  reality-opts:
-    public-key: "jOVKSP-bS9OkILJ8Epz8hadh6qhavCrOiJYeF0NCn0k"
-    short-id: "a73f0410d728c823"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (342)
+- name: 🥇 🌐💻 500ms | VLESS (322)
   type: vless
   server: 77.91.68.70
   port: 55983
@@ -1625,167 +1535,7 @@ proxies:
     public-key: "nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg"
     short-id: "0e"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (346)
-  type: vless
-  server: 87.239.249.137
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
-  tls: true
-  servername: www.foxsports.com
-  reality-opts:
-    public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
-    short-id: "91af08b1ce1f"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (349)
-  type: vless
-  server: 45.12.75.242
-  port: 26424
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 633f424e-2b11-48da-a6b3-a849dd71456f
-  tls: true
-  servername: ya.ru
-  reality-opts:
-    public-key: "l8AubqcxQO-HRFJy4pZL1vbLOo-eXit69s-XulSELE0"
-    short-id: "23103e1e"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (352)
-  type: vless
-  server: 31.130.155.114
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 6ed6162d-fc15-447c-b04c-5d6975d2231d
-  tls: true
-  servername: api.max.ru
-  reality-opts:
-    public-key: "aySWi4vGm4__zU_RFNtym1AyjtfY0AX9WoigfVG7hWA"
-    short-id: "6c183039c8fe2676"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (355)
-  type: vless
-  server: 23.95.222.127
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 352ff568-f971-4613-bf48-92997a5d44ed
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: "ribQDOlZ69PzvZ1EDF0EcmMvbq_T5RQrVRBSGUU2riU"
-    short-id: "35cd899f8de04801"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (356)
-  type: vless
-  server: 87.239.249.137
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
-  tls: true
-  servername: www.foxsports.com
-  reality-opts:
-    public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
-    short-id: "91af08b1ce1f"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | TROJAN (357)
-  type: trojan
-  server: 34.94.125.227
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: M7v%w11Se*
-  tls: true
-  servername: mxlo.wsone.icu
-- name: 🥇 🌐💻 500ms | VLESS (358)
-  type: vless
-  server: 85.117.235.50
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f4d71fd6-1c25-4748-836b-1dbda9268039
-  tls: true
-  servername: cz1.animeteka.info
-  reality-opts:
-    public-key: "PmdZ2ETkHc0zjYcs22xT_wyZk5fEpX7mg7RP396HBBc"
-    short-id: "232b1b09e45325a4"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | TROJAN (364)
-  type: trojan
-  server: 34.94.125.227
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: M7v%w11Se*
-  tls: true
-  servername: mxlo.wsone.icu
-- name: 🥇 🌐💻 500ms | VLESS (365)
-  type: vless
-  server: 23.95.222.127
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 352ff568-f971-4613-bf48-92997a5d44ed
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: "ribQDOlZ69PzvZ1EDF0EcmMvbq_T5RQrVRBSGUU2riU"
-    short-id: "35cd899f8de04801"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (367)
-  type: vless
-  server: 34.3.101.206
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: c64a5cfa-0fd6-4978-b062-6e89da013260
-  tls: true
-  servername: gateway.icloud.com
-  reality-opts:
-    public-key: "C4ky4RduL1cfjZ3okHXDkpD2Ns4DViMkB-mDlisBrzc"
-    short-id: "8a17287288cf25e5"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (369)
-  type: vless
-  server: 193.163.203.170
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 11aabba0-5fd1-4f15-8068-74c1a466cefc
-  tls: true
-  servername: yandex.ru
-  reality-opts:
-    public-key: "GCCZ1ZZjB_nj7yxqFi22bIIWWr_G6rnWUzDcssN_40o"
-    short-id: "b28db60d77c50b4f"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (375)
-  type: vless
-  server: 35.247.243.231
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 5e517b94-e207-47ee-be3c-3020a57594e8
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: "pCImwRkTjx8OIUiu1WFelZQFt1p3Q0lUoPbvjVq8GTs"
-    short-id: "b62a4da6cd1c4dd6"
-  client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (382)
+- name: 🥇 🌐💻 500ms | VLESS (323)
   type: vless
   server: 193.163.203.253
   port: 443
@@ -1799,35 +1549,237 @@ proxies:
     public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
     short-id: "5ee019e02e6ed99a"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (394)
+- name: 🥇 🌐💻 500ms | VLESS (324)
   type: vless
-  server: 109.104.106.15
+  server: 193.163.203.253
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 87fd990d-ca93-440a-bbd4-e8281c4a0910
+  uuid: 441afe11-a180-4516-bb80-80a8a6b38705
   tls: true
-  servername: d3-ro.cloud-cdn.xyz
+  servername: yandex.ru
   reality-opts:
-    public-key: "a_v5l6R-rpVGlENLeONW4sz-GdRwIoDqISOWXGov8nw"
-    short-id: "87709fed663228e5"
+    public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
+    short-id: "5ee019e02e6ed99a"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (399)
+- name: 🥇 🌐💻 500ms | VLESS (331)
   type: vless
-  server: 217.217.254.126
-  port: 2053
+  server: 193.163.203.253
+  port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: cb15cce9-73ed-4928-b38c-462f0732cbe9
+  uuid: 441afe11-a180-4516-bb80-80a8a6b38705
   tls: true
-  servername: www.cloudflare.com
+  servername: yandex.ru
   reality-opts:
-    public-key: "VzRjuHwcY-nLqkEIJS4S1CpButKc90Bh0gDbphyZ0Tw"
-    short-id: "87829de0e2bb82cb"
+    public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
+    short-id: "5ee019e02e6ed99a"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (410)
+- name: 🥇 🌐💻 500ms | VLESS (333)
+  type: vless
+  server: 143.246.196.207
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ac0c2945-b758-11f1-8181-54db13ea7d40
+  tls: true
+  servername: www.blocket.se
+  reality-opts:
+    public-key: "wSjV1yR_rhDUdoNbM9zIXNGLASLp9RorComnyoayo2c"
+    short-id: ""
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (336)
+  type: vless
+  server: 31.130.155.114
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 6ed6162d-fc15-447c-b04c-5d6975d2231d
+  tls: true
+  servername: api.max.ru
+  reality-opts:
+    public-key: "aySWi4vGm4__zU_RFNtym1AyjtfY0AX9WoigfVG7hWA"
+    short-id: "6c183039c8fe2676"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (342)
+  type: vless
+  server: 31.130.155.114
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 3c23a041-b686-4d93-af6b-2d793f5c45dc
+  tls: true
+  servername: api.max.ru
+  reality-opts:
+    public-key: "aySWi4vGm4__zU_RFNtym1AyjtfY0AX9WoigfVG7hWA"
+    short-id: "6c183039c8fe2676"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (345)
+  type: vless
+  server: ee.h1cloud.net
+  port: 25895
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f90b7d43-69e2-4b46-a672-8029bc6796a2
+  tls: true
+  servername: www.samsung.com
+  reality-opts:
+    public-key: "jOVKSP-bS9OkILJ8Epz8hadh6qhavCrOiJYeF0NCn0k"
+    short-id: "a73f0410d728c823"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (347)
+  type: vless
+  server: 77.91.68.70
+  port: 55983
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f667a096-5231-4cfb-8759-92bb32473139
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: "nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg"
+    short-id: "0e"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (351)
+  type: vless
+  server: 87.239.249.137
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+  tls: true
+  servername: www.foxsports.com
+  reality-opts:
+    public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
+    short-id: "91af08b1ce1f"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (354)
+  type: vless
+  server: 45.12.75.242
+  port: 26424
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 633f424e-2b11-48da-a6b3-a849dd71456f
+  tls: true
+  servername: ya.ru
+  reality-opts:
+    public-key: "l8AubqcxQO-HRFJy4pZL1vbLOo-eXit69s-XulSELE0"
+    short-id: "23103e1e"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (357)
+  type: vless
+  server: 31.130.155.114
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 6ed6162d-fc15-447c-b04c-5d6975d2231d
+  tls: true
+  servername: api.max.ru
+  reality-opts:
+    public-key: "aySWi4vGm4__zU_RFNtym1AyjtfY0AX9WoigfVG7hWA"
+    short-id: "6c183039c8fe2676"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (360)
+  type: vless
+  server: 23.95.222.127
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 352ff568-f971-4613-bf48-92997a5d44ed
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: "ribQDOlZ69PzvZ1EDF0EcmMvbq_T5RQrVRBSGUU2riU"
+    short-id: "35cd899f8de04801"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (361)
+  type: vless
+  server: 87.239.249.137
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 67eb6b17-7797-4ded-bf52-423c4c5f6cbd
+  tls: true
+  servername: www.foxsports.com
+  reality-opts:
+    public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
+    short-id: "91af08b1ce1f"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | TROJAN (362)
+  type: trojan
+  server: 34.94.125.227
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: M7v%w11Se*
+  tls: true
+  servername: mxlo.wsone.icu
+- name: 🥇 🌐💻 500ms | VLESS (363)
+  type: vless
+  server: 85.117.235.50
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f4d71fd6-1c25-4748-836b-1dbda9268039
+  tls: true
+  servername: cz1.animeteka.info
+  reality-opts:
+    public-key: "PmdZ2ETkHc0zjYcs22xT_wyZk5fEpX7mg7RP396HBBc"
+    short-id: "232b1b09e45325a4"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | TROJAN (369)
+  type: trojan
+  server: 34.94.125.227
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: M7v%w11Se*
+  tls: true
+  servername: mxlo.wsone.icu
+- name: 🥇 🌐💻 500ms | VLESS (370)
+  type: vless
+  server: 23.95.222.127
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 352ff568-f971-4613-bf48-92997a5d44ed
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: "ribQDOlZ69PzvZ1EDF0EcmMvbq_T5RQrVRBSGUU2riU"
+    short-id: "35cd899f8de04801"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (372)
+  type: vless
+  server: 34.3.101.206
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: c64a5cfa-0fd6-4978-b062-6e89da013260
+  tls: true
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: "C4ky4RduL1cfjZ3okHXDkpD2Ns4DViMkB-mDlisBrzc"
+    short-id: "8a17287288cf25e5"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (374)
   type: vless
   server: 193.163.203.170
   port: 443
@@ -1841,7 +1793,77 @@ proxies:
     public-key: "GCCZ1ZZjB_nj7yxqFi22bIIWWr_G6rnWUzDcssN_40o"
     short-id: "b28db60d77c50b4f"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (420)
+- name: 🥇 🌐💻 500ms | VLESS (380)
+  type: vless
+  server: 35.247.243.231
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 5e517b94-e207-47ee-be3c-3020a57594e8
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: "pCImwRkTjx8OIUiu1WFelZQFt1p3Q0lUoPbvjVq8GTs"
+    short-id: "b62a4da6cd1c4dd6"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (387)
+  type: vless
+  server: 193.163.203.253
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 441afe11-a180-4516-bb80-80a8a6b38705
+  tls: true
+  servername: yandex.ru
+  reality-opts:
+    public-key: "gE8LUmGFXik94SoDXNiAG5KprGyhjoRwDuhGebgAVWk"
+    short-id: "5ee019e02e6ed99a"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (399)
+  type: vless
+  server: 109.104.106.15
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 87fd990d-ca93-440a-bbd4-e8281c4a0910
+  tls: true
+  servername: d3-ro.cloud-cdn.xyz
+  reality-opts:
+    public-key: "a_v5l6R-rpVGlENLeONW4sz-GdRwIoDqISOWXGov8nw"
+    short-id: "87709fed663228e5"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (404)
+  type: vless
+  server: 217.217.254.126
+  port: 2053
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cb15cce9-73ed-4928-b38c-462f0732cbe9
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: "VzRjuHwcY-nLqkEIJS4S1CpButKc90Bh0gDbphyZ0Tw"
+    short-id: "87829de0e2bb82cb"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (415)
+  type: vless
+  server: 193.163.203.170
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 11aabba0-5fd1-4f15-8068-74c1a466cefc
+  tls: true
+  servername: yandex.ru
+  reality-opts:
+    public-key: "GCCZ1ZZjB_nj7yxqFi22bIIWWr_G6rnWUzDcssN_40o"
+    short-id: "b28db60d77c50b4f"
+  client-fingerprint: chrome
+- name: 🥇 🌐💻 500ms | VLESS (425)
   type: vless
   server: 34.35.58.153
   port: 443
@@ -1855,7 +1877,7 @@ proxies:
     public-key: "bSN0cv0VMxmYZsNsMkkLndOTHZu74C1htJ2M71QMaVE"
     short-id: "89b3a20484eb43ec"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (424)
+- name: 🥇 🌐💻 500ms | VLESS (429)
   type: vless
   server: 34.35.58.153
   port: 443
@@ -1869,7 +1891,7 @@ proxies:
     public-key: "bSN0cv0VMxmYZsNsMkkLndOTHZu74C1htJ2M71QMaVE"
     short-id: "89b3a20484eb43ec"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (431)
+- name: 🥇 🌐💻 500ms | VLESS (436)
   type: vless
   server: 34.35.58.153
   port: 443
@@ -1883,7 +1905,7 @@ proxies:
     public-key: "bSN0cv0VMxmYZsNsMkkLndOTHZu74C1htJ2M71QMaVE"
     short-id: "89b3a20484eb43ec"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (437)
+- name: 🥇 🌐💻 500ms | VLESS (442)
   type: vless
   server: 136.85.105.209
   port: 443
@@ -1897,7 +1919,7 @@ proxies:
     public-key: "GqyMciP_v8rJZKLJd-EgzQmWbi_Qx_c_n1f-nlPkaEA"
     short-id: "b1fef7a9181ea31d"
   client-fingerprint: chrome
-- name: 🥇 🌐💻 500ms | VLESS (440)
+- name: 🥇 🌐💻 500ms | VLESS (445)
   type: vless
   server: 169.40.42.133
   port: 443
@@ -1911,7 +1933,15 @@ proxies:
     public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
     short-id: "c39cc7310a"
   client-fingerprint: chrome
-- name: 🥇 🇺🇸 542ms | TROJAN (444)
+- name: 🥇 🇫🇮 521ms | VLESS (449)
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+- name: 🥇 🇺🇸 537ms | TROJAN (450)
   type: trojan
   server: de01.node.qixi.best
   port: 443
@@ -1923,67 +1953,39 @@ proxies:
     path: /
     headers:
       Host: de01.node.qixi.best
-- name: 🥇 🇱🇻 704ms | VLESS (445)
+- name: 🥇 🇳🇱 1013ms | VLESS (451)
   type: vless
-  server: 185.230.136.79
-  port: 49895
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b2770e22-06dd-49e0-bc94-b993de8673cf
-- name: 🥇 🇩🇪 806ms | VLESS (447)
-  type: vless
-  server: 85.117.240.253
+  server: 164.37.224.238
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- name: 🥇 🇫🇮 807ms | VLESS (448)
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 🥇 🇳🇱 1040ms | VLESS (452)
   type: vless
-  server: 85.209.129.88
-  port: 48291
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
-- name: 🥇 🇷🇺💻 827ms | VLESS (449)
-  type: vless
-  server: 45.152.113.206
+  server: 152.70.58.201
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 859a537b-09cf-4bce-8da4-ecbb72950e3a
-  tls: true
-  servername: 1.ru.oncloudnineservicestreang.com
-  reality-opts:
-    public-key: "Thx57ocixT-wpeK_mdnJaluVW6eAwhlMgglxgjxEmhs"
-    short-id: "65557338e1cd5605"
-  client-fingerprint: chrome
-- name: 🥇 🇷🇺💻 839ms | VLESS (450)
+  uuid: 8892e34a-339b-4526-b88d-cf68c516231c
+- name: 🥇 🇷🇺 1055ms | VLESS (453)
   type: vless
-  server: 45.152.113.206
+  server: 46.8.220.11
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 859a537b-09cf-4bce-8da4-ecbb72950e3a
-  tls: true
-  servername: 1.ru.oncloudnineservicestreang.com
-  reality-opts:
-    public-key: "Thx57ocixT-wpeK_mdnJaluVW6eAwhlMgglxgjxEmhs"
-    short-id: "65557338e1cd5605"
-  client-fingerprint: chrome
-- name: 🥇 🇷🇺 1051ms | VLESS (452)
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+- name: 🥇 🇸🇪 1059ms | VLESS (455)
   type: vless
-  server: 48.102.49.137
-  port: 18443
+  server: 94.185.83.38
+  port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: ace48bd1-aacd-4245-b992-c75175b79076
-- name: 🥇 🇷🇺 1068ms | VLESS (454)
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+- name: 🥇 🇷🇺 1090ms | VLESS (458)
   type: vless
   server: 202.181.148.76
   port: 443
@@ -1991,7 +1993,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: d715256a-732e-4a96-bbcc-cf808040a11e
-- name: 🥇 🇷🇺 1094ms | VLESS (457)
+- name: 🥇 🇷🇺 1107ms | VLESS (459)
   type: vless
   server: 45.133.149.214
   port: 443
@@ -1999,47 +2001,39 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 🥇 🇹🇷 2302ms | VLESS (459)
+- name: 🥇 🇵🇱 1127ms | VLESS (460)
   type: vless
-  server: 82.22.134.13
-  port: 25001
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: d6517c1d-f348-4435-a82d-a8c0f6ceef5a
-- name: 🥇 🇳🇪 2304ms | VLESS (460)
-  type: vless
-  server: 196.196.148.227
+  server: 0b25ddt.pl18.nodegate.club
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- name: 🥇 🇵🇱 2402ms | VLESS (461)
+  uuid: eb4b98c0-95af-40d3-9e00-371c419bdcba
+- name: 🥇 🇪🇸 5428ms | VLESS (463)
   type: vless
-  server: waw.projectcube.tech
+  server: 145.249.109.248
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+- name: 🥇 🇩🇪 7063ms | VLESS (464)
+  type: vless
+  server: 147.45.210.139
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+- name: 🥈 🇷🇺 15ms | VLESS (466)
+  type: vless
+  server: 196.240.125.227
   port: 8443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
-- name: 🥇 🇩🇪 2594ms | VLESS (462)
-  type: vless
-  server: 31.56.18.99
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
-- name: 🥈 🇩🇪 15ms | VLESS (463)
-  type: vless
-  server: hw8.iranichergh.com
-  port: 993
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-- name: 🥈 🇷🇺 15ms | VLESS (464)
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+- name: 🥈 🇷🇺 15ms | VLESS (467)
   type: vless
   server: 196.240.125.226
   port: 8443
@@ -2047,9 +2041,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-  tls: true
-  servername: 196.240.125.226
-- name: 🥈 🇷🇺 15ms | VLESS (465)
+- name: 🥈 🇷🇺 15ms | VLESS (468)
   type: vless
   server: 196.240.125.227
   port: 8443
@@ -2059,15 +2051,15 @@ proxies:
   uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
   tls: true
   servername: 196.240.125.227
-- name: 🥈 🇩🇪 15ms | VLESS (466)
+- name: 🥈 🇫🇷 15ms | VLESS (469)
   type: vless
-  server: hw7.jirjirakirani.com
-  port: 993
+  server: 15.236.125.39
+  port: 22224
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 76f48d1f-113a-4f4a-b67b-ecc8dc172218
-- name: 🥈 🇫🇷 15ms | VLESS (467)
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 🥈 🇫🇷 15ms | VLESS (470)
   type: vless
   server: 15.236.125.39
   port: 22223
@@ -2075,7 +2067,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇫🇷 15ms | VLESS (468)
+- name: 🥈 🇫🇷 15ms | VLESS (471)
   type: vless
   server: 15.237.10.33
   port: 22224
@@ -2083,7 +2075,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇫🇷 15ms | VLESS (469)
+- name: 🥈 🇫🇷 15ms | VLESS (472)
   type: vless
   server: 15.237.10.33
   port: 22222
@@ -2091,27 +2083,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇷🇺 16ms | VLESS (470)
+- name: 🥈 🇫🇷 15ms | VLESS (473)
   type: vless
-  server: 196.240.125.18
-  port: 8443
+  server: 15.237.10.33
+  port: 22223
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-  tls: true
-  servername: 196.240.125.18
-- name: 🥈 🇺🇸 16ms | VLESS (471)
-  type: vless
-  server: 103.246.248.3
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
-  tls: true
-  servername: 103.246.248.3
-- name: 🥈 🇷🇺 16ms | VLESS (472)
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: 🥈 🇷🇺 15ms | VLESS (474)
   type: vless
   server: 196.240.125.226
   port: 8443
@@ -2121,7 +2101,27 @@ proxies:
   uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
   tls: true
   servername: 196.240.125.226
-- name: 🥈 🇨🇦 17ms | VLESS (474)
+- name: 🥈 🇷🇺 15ms | VLESS (475)
+  type: vless
+  server: 196.240.125.227
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  tls: true
+  servername: 196.240.125.227
+- name: 🥈 🇷🇺 16ms | VLESS (476)
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  tls: true
+  servername: nl.alpheratzz.org
+- name: 🥈 🇨🇦 16ms | VLESS (477)
   type: vless
   server: adheres-scruple.quick-cdn.net
   port: 443
@@ -2129,7 +2129,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 172db2f1-9180-4e5b-b1f5-0dfd0a05d496
-- name: 🥈 🇦🇹 18ms | VLESS (478)
+- name: 🥈 🇦🇹 18ms | VLESS (479)
   type: vless
   server: 50.7.184.28
   port: 443
@@ -2139,15 +2139,133 @@ proxies:
   uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
   tls: true
   servername: 50.7.184.28
-- name: 🥈 🇫🇷 18ms | VLESS (479)
+- name: 🥈 🇷🇺 19ms | VLESS (480)
   type: vless
-  server: 15.237.10.33
-  port: 22223
+  server: nl.alpheratzz.org
+  port: 8443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇺🇸💻 19ms | VLESS (480)
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  tls: true
+  servername: nl.alpheratzz.org
+- name: 🥈 🇫🇷 20ms | VLESS (481)
+  type: vless
+  server: v2ray.x0netbot.net
+  port: 20302
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+- name: 🥈 🇸🇪 20ms | VLESS (482)
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- name: 🥈 🇷🇺 20ms | VLESS (483)
+  type: vless
+  server: 196.240.125.226
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  tls: true
+  servername: 196.240.125.226
+- name: 🥈 🇮🇪💻 21ms | VLESS (484)
+  type: vless
+  server: 50.7.5.166
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: ir-new.failspace.top
+- name: 🥈 🇮🇪💻 21ms | VLESS (485)
+  type: vless
+  server: 50.7.5.166
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: ekb.eg
+- name: 🥈 🇮🇪💻 21ms | VLESS (486)
+  type: vless
+  server: 50.7.5.166
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: ekb.eg
+- name: 🥈 🇵🇱 21ms | VLESS (487)
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+- name: 🥈 🇩🇪 21ms | VLESS (488)
+  type: vless
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: 89.167.80.209
+- name: 🥈 🇮🇪💻 22ms | VLESS (489)
+  type: vless
+  server: 50.7.5.166
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: ir-new.failspace.top
+- name: 🥈 🇫🇮 23ms | VLESS (490)
+  type: vless
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+- name: 🥈 🇫🇮 24ms | VLESS (492)
+  type: vless
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+- name: 🥈 🇵🇱 24ms | VLESS (493)
+  type: vless
+  server: 777.gosru.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b6198933-aa7b-4e4c-b1eb-6c48ee438481
+- name: 🥈 🇩🇪 27ms | VLESS (502)
+  type: vless
+  server: 63.189.233.45
+  port: 39011
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
+- name: 🥈 🇺🇸💻 28ms | VLESS (503)
   type: vless
   server: 104.16.10.199
   port: 443
@@ -2161,7 +2279,7 @@ proxies:
     path: /
     headers:
       Host: u.srilankangrill.online
-- name: 🥈 🇺🇸💻 19ms | VLESS (481)
+- name: 🥈 🇺🇸💻 28ms | VLESS (504)
   type: vless
   server: 104.16.10.116
   port: 443
@@ -2175,7 +2293,7 @@ proxies:
     path: /
     headers:
       Host: u.srilankangrill.online
-- name: 🥈 🇺🇸💻 19ms | VLESS (482)
+- name: 🥈 🇺🇸💻 28ms | VLESS (505)
   type: vless
   server: 104.19.32.166
   port: 443
@@ -2189,7 +2307,7 @@ proxies:
     path: /
     headers:
       Host: u.srilankangrill.online
-- name: 🥈 🇺🇸💻 19ms | VLESS (483)
+- name: 🥈 🇺🇸💻 28ms | VLESS (506)
   type: vless
   server: 104.16.10.104
   port: 443
@@ -2203,7 +2321,49 @@ proxies:
     path: /
     headers:
       Host: u.srilankangrill.online
-- name: 🥈 🇺🇸💻 19ms | VLESS (484)
+- name: 🥈 🇪🇪 28ms | VLESS (507)
+  type: vless
+  server: 107.150.93.52
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+- name: 🥈 🇰🇿 28ms | VLESS (508)
+  type: vless
+  server: 196.198.111.212
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  tls: true
+  servername: 196.198.111.212
+- name: 🥈 🇵🇱 28ms | VLESS (509)
+  type: vless
+  server: 777.gosru.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: b6198933-aa7b-4e4c-b1eb-6c48ee438481
+- name: 🥈 🇪🇪 29ms | VLESS (510)
+  type: vless
+  server: 165.231.177.60
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+- name: 🥈 🇬🇧 29ms | VLESS (511)
+  type: vless
+  server: k2.cloud--vpn.site
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: bdaf42dd-f75b-4594-d5f8-51c0feeb8406
+- name: 🥈 🇺🇸💻 30ms | VLESS (512)
   type: vless
   server: 104.16.10.198
   port: 443
@@ -2217,199 +2377,7 @@ proxies:
     path: /
     headers:
       Host: u.srilankangrill.online
-- name: 🥈 🇵🇱 19ms | VLESS (485)
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-- name: 🥈 🇷🇺 19ms | VLESS (486)
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  tls: true
-  servername: nl.alpheratzz.org
-- name: 🥈 🇸🇪 20ms | VLESS (487)
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 🥈 🇷🇺 20ms | VLESS (488)
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  tls: true
-  servername: nl.alpheratzz.org
-- name: 🥈 🇫🇮 20ms | VLESS (489)
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  tls: true
-  servername: 46.62.152.237
-- name: 🥈 🇷🇺 20ms | VLESS (490)
-  type: vless
-  server: 196.240.125.227
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  tls: true
-  servername: 196.240.125.227
-- name: 🥈 🇮🇪💻 21ms | VLESS (491)
-  type: vless
-  server: 50.7.5.166
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: ir-new.failspace.top
-- name: 🥈 🇮🇪💻 21ms | VLESS (492)
-  type: vless
-  server: 50.7.5.166
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: ekb.eg
-- name: 🥈 🇮🇪💻 21ms | VLESS (493)
-  type: vless
-  server: 50.7.5.166
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: ekb.eg
-- name: 🥈 🇸🇪 21ms | VLESS (494)
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-- name: 🥈 🇵🇱 23ms | VLESS (495)
-  type: vless
-  server: 777.gosru.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b6198933-aa7b-4e4c-b1eb-6c48ee438481
-- name: 🥈 🇫🇮 24ms | VLESS (496)
-  type: vless
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-- name: 🥈 🇩🇪 26ms | VLESS (499)
-  type: vless
-  server: 89.167.80.209
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-  tls: true
-  servername: 89.167.80.209
-- name: 🥈 🇬🇧 27ms | VLESS (500)
-  type: vless
-  server: k2.cloud--vpn.site
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: bdaf42dd-f75b-4594-d5f8-51c0feeb8406
-- name: 🥈 🇷🇺 29ms | VLESS (501)
-  type: vless
-  server: 212.41.28.104
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 00000000-0000-0001-0000-000000000000
-- name: 🥈 🇪🇪 29ms | VLESS (502)
-  type: vless
-  server: 165.231.177.60
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-- name: 🥈 🇵🇱 29ms | VLESS (503)
-  type: vless
-  server: 777.gosru.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: b6198933-aa7b-4e4c-b1eb-6c48ee438481
-- name: 🥈 🇪🇪 30ms | VLESS (504)
-  type: vless
-  server: 107.150.93.52
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-- name: 🥈 🇫🇮 30ms | VLESS (505)
-  type: vless
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-- name: 🥈 🇷🇺 30ms | VLESS (506)
-  type: vless
-  server: 212.41.28.104
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 00000000-0000-0001-0000-000000000000
-- name: 🥈 🇷🇺 30ms | VLESS (507)
-  type: vless
-  server: 212.41.28.104
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 00000000-0000-0001-0000-000000000000
-- name: 🥈 🇳🇱 32ms | VLESS (508)
-  type: vless
-  server: 148.135.208.211
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥈 🇷🇺 33ms | VLESS (509)
+- name: 🥈 🇷🇺 32ms | VLESS (515)
   type: vless
   server: 200.169.179.233
   port: 443
@@ -2417,7 +2385,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇷🇺 33ms | VLESS (510)
+- name: 🥈 🇷🇺 33ms | VLESS (517)
   type: vless
   server: 212.41.28.104
   port: 443
@@ -2425,14 +2393,30 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 00000000-0000-0001-0000-000000000000
-- name: 🥈 🇷🇺 35ms | VLESS (520)
+- name: 🥈 🇷🇺 33ms | VLESS (518)
   type: vless
-  server: xsru1.ddnsfree.com
+  server: 212.41.28.104
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 00000000-0000-0001-0000-000000000000
+- name: 🥈 🇷🇺 33ms | VLESS (519)
+  type: vless
+  server: 212.41.28.104
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 00000000-0000-0001-0000-000000000000
+- name: 🥈 🇷🇺 34ms | VLESS (520)
+  type: vless
+  server: 212.41.28.104
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 00000000-0000-0001-0000-000000000000
 - name: 🥈 🇷🇺 35ms | VLESS (521)
   type: vless
   server: 201.24.116.192
@@ -2441,25 +2425,31 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇷🇺 36ms | VLESS (522)
+- name: 🥈 🇵🇱 36ms | VLESS (524)
   type: vless
-  server: xssite.webredirect.org
+  server: 144.31.171.20
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+- name: 🥈 🇷🇺 38ms | VLESS (527)
+  type: vless
+  server: 188.72.112.1
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
+- name: 🥈 🇷🇺 38ms | VLESS (528)
+  type: vless
+  server: xsru1.ddnsfree.com
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-- name: 🥈 🇮🇪💻 38ms | VLESS (523)
-  type: vless
-  server: 50.7.5.166
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: ir-new.failspace.top
-- name: 🥈 🇷🇺 38ms | VLESS (524)
+- name: 🥈 🇷🇺 38ms | VLESS (529)
   type: vless
   server: 201.24.116.192
   port: 443
@@ -2467,7 +2457,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇷🇺 38ms | VLESS (525)
+- name: 🥈 🇷🇺 38ms | VLESS (530)
+  type: vless
+  server: 201.24.116.192
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- name: 🥈 🇷🇺 38ms | VLESS (531)
   type: vless
   server: 201.51.12.98
   port: 443
@@ -2475,35 +2473,49 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇷🇺 39ms | VLESS (527)
+- name: 🥈 🇷🇺 39ms | VLESS (532)
   type: vless
-  server: 176.114.83.146
+  server: 136.148.83.69
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
   tls: true
-  servername: 176.114.83.146
-- name: 🥈 🇷🇺 40ms | VLESS (529)
+  servername: 136.148.83.69
+- name: 🥈 🇹🇷 40ms | VLESS (533)
   type: vless
-  server: 201.24.116.192
-  port: 443
+  server: game.celvixo.ir
+  port: 2087
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇷🇺 40ms | VLESS (530)
+  uuid: 0bb6a793-df1d-4806-7e3c-2905b95987f5
+- name: 🥈 🇹🇷 40ms | VLESS (535)
   type: vless
-  server: 176.114.83.147
-  port: 443
+  server: game.celvixo.ir
+  port: 2087
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: 176.114.83.147
-- name: 🥈 🇷🇺 41ms | VLESS (531)
+  uuid: cd8f9d48-c73a-4920-d6f3-68033387c0c7
+- name: 🥈 🇹🇷 41ms | VLESS (536)
+  type: vless
+  server: 188.132.174.237
+  port: 55164
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🥈 🇹🇷 41ms | VLESS (537)
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 4c4420ee-e40f-4b43-de08-1676c5657fc4
+- name: 🥈 🇷🇺 41ms | VLESS (538)
   type: vless
   server: 136.148.83.70
   port: 443
@@ -2513,75 +2525,57 @@ proxies:
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
   servername: 136.148.83.70
-- name: 🥈 🇷🇺 41ms | VLESS (532)
+- name: 🥈 🇫🇷 41ms | VLESS (539)
   type: vless
-  server: 160.5.218.12
-  port: 8443
+  server: 15.236.125.39
+  port: 22222
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: dba3f8aa-585e-49b7-b9e6-88684840b9c5
-  tls: true
-  servername: 160.5.218.12
-- name: 🥈 🇳🇱 41ms | VLESS (533)
-  type: vless
-  server: 148.135.208.211
-  port: 30450
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥈 🇷🇺 42ms | VLESS (534)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: 5.23.53.44
-- name: 🥈 🇷🇺 42ms | VLESS (535)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 42ms | VLESS (536)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 42ms | VLESS (537)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 42ms | VLESS (538)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 42ms | VLESS (539)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
 - name: 🥈 🇷🇺 42ms | VLESS (540)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 42ms | VLESS (541)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 42ms | VLESS (542)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 42ms | VLESS (543)
+  type: vless
+  server: 176.114.83.147
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: 176.114.83.147
+- name: 🥈 🇷🇺 43ms | VLESS (544)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 43ms | VLESS (545)
   type: vless
   server: vps3.nemnogogo.com
   port: 443
@@ -2589,67 +2583,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇹🇷 42ms | VLESS (541)
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 73f00a9c-284e-4666-1305-74fd18c98c84
-- name: 🥈 🇷🇺 42ms | VLESS (542)
-  type: vless
-  server: 176.114.83.148
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: 176.114.83.148
-- name: 🥈 🇷🇺 43ms | VLESS (543)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 43ms | VLESS (544)
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  tls: true
-  servername: 136.148.83.69
-- name: 🥈 🇹🇷 43ms | VLESS (545)
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd8f9d48-c73a-4920-d6f3-68033387c0c7
-- name: 🥈 🇹🇷 44ms | VLESS (546)
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: a56e179d-7958-4551-7a99-20f042905cd1
-- name: 🥈 🇷🇺 47ms | VLESS (550)
-  type: vless
-  server: baza221.wba-pn.ru
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 47ms | VLESS (551)
+- name: 🥈 🇷🇺 43ms | VLESS (546)
   type: vless
   server: 168.113.142.147
   port: 2087
@@ -2659,93 +2593,25 @@ proxies:
   uuid: dba3f8aa-585e-49b7-b9e6-88684840b9c5
   tls: true
   servername: 168.113.142.147
-- name: 🥈 🇲🇩 47ms | VLESS (552)
+- name: 🥈 🇷🇺 43ms | VLESS (547)
   type: vless
-  server: 143.246.200.104
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 5f7d0b15-9e2d-4e55-843c-b768239f5749
-  tls: true
-  servername: 143.246.200.104
-- name: 🥈 🇩🇪 55ms | VLESS (555)
-  type: vless
-  server: 91.107.182.189
-  port: 993
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-- name: 🥈 🇰🇿 59ms | VLESS (556)
-  type: vless
-  server: 196.198.111.212
+  server: 160.5.218.12
   port: 8443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  uuid: dba3f8aa-585e-49b7-b9e6-88684840b9c5
   tls: true
-  servername: 196.198.111.212
-- name: 🥈 🇩🇪 59ms | VLESS (557)
+  servername: 160.5.218.12
+- name: 🥈 🇷🇺 44ms | VLESS (548)
   type: vless
-  server: sv0.nonpath.ir
-  port: 42538
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 0e1901cc-77b0-4415-b17f-bb2cc45a9a4b
-- name: 🥈 🇷🇺 59ms | VLESS (558)
-  type: vless
-  server: 45.88.176.232
+  server: 168.113.142.223
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: 🥈 🇫🇷 63ms | VLESS (559)
-  type: vless
-  server: 15.236.125.39
-  port: 22224
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇫🇷 63ms | VLESS (560)
-  type: vless
-  server: 15.236.125.39
-  port: 22222
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇩🇪 65ms | VLESS (561)
-  type: vless
-  server: demsn.welnax.ir
-  port: 9443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
-  tls: true
-  servername: demsn.welnax.ir
-- name: 🥈 🇫🇷 66ms | VLESS (564)
-  type: vless
-  server: 145.239.173.163
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f8218ac8-0a9b-5d70-a6c8-31936767c357
-- name: 🥈 🇩🇪 66ms | VLESS (565)
-  type: vless
-  server: 91.107.182.189
-  port: 993
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-- name: 🥈 🇷🇺 67ms | VLESS (566)
+  uuid: 90cb13ce-b7c3-459a-bc97-72de31af6006
+- name: 🥈 🇷🇺 44ms | VLESS (549)
   type: vless
   server: 37.139.42.179
   port: 443
@@ -2755,15 +2621,35 @@ proxies:
   uuid: 14185c26-c66d-450b-ac76-8718af263464
   tls: true
   servername: 37.139.42.179
-- name: 🥈 🇺🇸 68ms | VLESS (569)
+- name: 🥈 🇷🇺 44ms | VLESS (550)
   type: vless
-  server: 104.31.16.32
+  server: 176.114.83.146
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 0dd1347e-e342-456c-b802-779b859cca42
-- name: 🥈 🇷🇺 71ms | VLESS (570)
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: 176.114.83.146
+- name: 🥈 🇷🇺 44ms | VLESS (551)
+  type: vless
+  server: 176.114.83.148
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: 176.114.83.148
+- name: 🥈 🇷🇺 46ms | VLESS (552)
+  type: vless
+  server: vps3.nemnogogo.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+- name: 🥈 🇷🇺 48ms | VLESS (553)
   type: vless
   server: 136.148.83.69
   port: 443
@@ -2773,39 +2659,143 @@ proxies:
   uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
   tls: true
   servername: 136.148.83.69
-- name: 🥈 🇬🇧 72ms | VLESS (571)
+- name: 🥈 🇷🇺 51ms | VLESS (554)
   type: vless
-  server: 3.9.72.184
-  port: 22222
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇨🇦 72ms | VLESS (572)
-  type: vless
-  server: anecdotal-part.video-streams.org
+  server: baza221.wba-pn.ru
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 5f8a578b-f5c0-46aa-b580-36c6ee616978
-- name: 🥈 🇬🇧 74ms | VLESS (573)
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇲🇩 51ms | VLESS (555)
   type: vless
-  server: 3.9.72.184
-  port: 22224
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: 🥈 🇷🇺 77ms | VLESS (574)
-  type: vless
-  server: 168.113.142.223
+  server: 143.246.200.104
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 90cb13ce-b7c3-459a-bc97-72de31af6006
-- name: 🥈 🇩🇪 77ms | VLESS (576)
+  uuid: 5f7d0b15-9e2d-4e55-843c-b768239f5749
+  tls: true
+  servername: 143.246.200.104
+- name: 🥈 🇹🇷 53ms | VLESS (556)
+  type: vless
+  server: tr.pasmazy1.ir
+  port: 3326
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 8f531a24-6c1c-4488-8eae-9a80660fba41
+- name: 🥈 🇷🇺 53ms | VLESS (557)
+  type: vless
+  server: 45.88.176.232
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+- name: 🥈 🇹🇷 54ms | VLESS (558)
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: a56e179d-7958-4551-7a99-20f042905cd1
+- name: 🥈 🇷🇺 58ms | VLESS (559)
+  type: vless
+  server: baza221.wba-pn.ru
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 59ms | VLESS (560)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 60ms | VLESS (561)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 61ms | VLESS (562)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  tls: true
+  servername: 5.23.53.44
+- name: 🥈 🇷🇺 68ms | VLESS (569)
+  type: vless
+  server: 196.240.125.18
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+  tls: true
+  servername: 196.240.125.18
+- name: 🥈 🇩🇪 70ms | VLESS (571)
+  type: vless
+  server: 91.107.240.177
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 1c3b5f09-d3f4-44cc-adfc-5d74a71d33f2
+- name: 🥈 🇩🇪 71ms | VLESS (572)
+  type: vless
+  server: d2hplu8rn1zhez.cloudfront.net
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: f17a82cc-4b2b-49bc-8875-51c43cc49c36
+- name: 🥈 🇨🇦 76ms | VLESS (573)
+  type: vless
+  server: guessable-turnpikes.cdn-content.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  uuid: 390fbb61-cbb2-48b0-a429-8dc0895b8fe0
+  ws-opts:
+    path: /
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+- name: 🥈 🇨🇦 76ms | VLESS (574)
+  type: vless
+  server: wryly-messiest.video-streams.org
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  uuid: 977a195d-42cd-4ebe-be36-19eb15ce79fb
+  ws-opts:
+    path: /
+    headers:
+      Host: wryly-messiest.video-streams.org
+- name: 🥈 🇺🇸 79ms | VLESS (575)
+  type: vless
+  server: 103.246.248.3
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+  tls: true
+  servername: 103.246.248.3
+- name: 🥈 🇩🇪 79ms | VLESS (576)
   type: vless
   server: 94.184.37.243
   port: 18402
@@ -2813,7 +2803,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 508fb976-ba25-4ca0-8f10-2ec4a1131faa
-- name: 🥈 🇩🇪 84ms | VLESS (579)
+- name: 🥈 🇩🇪 79ms | VLESS (577)
   type: vless
   server: 94.184.37.243
   port: 18403
@@ -2821,15 +2811,25 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 508fb976-ba25-4ca0-8f10-2ec4a1131faa
-- name: 🥈 🇫🇷 86ms | VLESS (580)
+- name: 🥈 🇫🇮 83ms | VLESS (579)
   type: vless
-  server: v2ray.x0netbot.net
-  port: 20302
+  server: 46.62.152.237
+  port: 8009
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- name: 🥈 🇩🇪 86ms | VLESS (582)
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: 46.62.152.237
+- name: 🥈 🇹🇷 84ms | VLESS (580)
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 73f00a9c-284e-4666-1305-74fd18c98c84
+- name: 🥈 🇩🇪 88ms | VLESS (582)
   type: vless
   server: 24c-48cf-8-de-d.vitaminp.ir
   port: 443
@@ -2837,23 +2837,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 109fe686-024c-48cf-8f74-6a8e938a0464
-- name: 🥈 🇷🇺 91ms | VLESS (583)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺 91ms | VLESS (584)
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇫🇮 91ms | VLESS (585)
+- name: 🥈 🇫🇮 89ms | VLESS (583)
   type: vless
   server: 45.144.234.157
   port: 14430
@@ -2861,7 +2845,23 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-- name: 🥈 🇮🇷 91ms | VLESS (586)
+- name: 🥈 🇷🇺 90ms | VLESS (584)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇷🇺 90ms | VLESS (585)
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+- name: 🥈 🇮🇷 93ms | VLESS (589)
   type: vless
   server: runner.panelsaz.com
   port: 2053
@@ -2869,55 +2869,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: b77a18ef-5ca0-41a2-ab3a-a8bfbc28671d
-- name: 🥈 🇷🇺 94ms | VLESS (589)
-  type: vless
-  server: vps3.nemnogogo.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: 🥈 🇹🇷 95ms | VLESS (590)
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 4c4420ee-e40f-4b43-de08-1676c5657fc4
-- name: 🥈 🇹🇷 98ms | VLESS (591)
-  type: vless
-  server: game.celvixo.ir
-  port: 2087
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 0bb6a793-df1d-4806-7e3c-2905b95987f5
-- name: 🥈 🇩🇪 99ms | VLESS (593)
-  type: vless
-  server: 63.189.233.45
-  port: 39011
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: eb4732c1-b7c4-4dae-8d6d-ca0237fcc831
-- name: 🥈 🇩🇪 99ms | VLESS (594)
-  type: vless
-  server: 179.254.166.6
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- name: 🥈 🇹🇷 102ms | VLESS (596)
-  type: vless
-  server: 188.132.174.237
-  port: 55164
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🥈 🇺🇸💻 111ms | VLESS (600)
+- name: 🥈 🇺🇸💻 113ms | VLESS (594)
   type: vless
   server: 69.48.201.136
   port: 30016
@@ -2929,15 +2881,7 @@ proxies:
     path: /usserver
     headers:
       Host: uspanel.unixzone.us
-- name: 🥈 🇷🇺 115ms | VLESS (602)
-  type: vless
-  server: baza221.wba-pn.ru
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-- name: 🥈 🇷🇺💻 129ms | VLESS (605)
+- name: 🥈 🇷🇺💻 123ms | VLESS (598)
   type: vless
   server: 201.34.159.213
   port: 443
@@ -2947,7 +2891,15 @@ proxies:
   uuid: e0b9fb0f-1bbd-478b-9580-c2294778338b
   tls: true
   servername: us1.g4m1.biz
-- name: 🥈 🇷🇺 136ms | VLESS (606)
+- name: 🥈 🇦🇪 136ms | VLESS (601)
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+- name: 🥈 🇷🇺 148ms | VLESS (602)
   type: vless
   server: xssite.webredirect.org
   port: 443
@@ -2957,23 +2909,7 @@ proxies:
   uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
   tls: true
   servername: xssite.webredirect.org
-- name: 🥈 🇹🇷 138ms | VLESS (607)
-  type: vless
-  server: tr.pasmazy1.ir
-  port: 3326
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 8f531a24-6c1c-4488-8eae-9a80660fba41
-- name: 🥈 🇺🇸 149ms | VLESS (608)
-  type: vless
-  server: 47.77.239.41
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-- name: 🥈 🇺🇸💻 156ms | VLESS (609)
+- name: 🥈 🇺🇸💻 149ms | VLESS (603)
   type: vless
   server: uspanel.unixzone.us
   port: 30016
@@ -2985,7 +2921,23 @@ proxies:
     path: /usserver
     headers:
       Host: uspanel.unixzone.us
-- name: 🥈 🇲🇾 163ms | VLESS (612)
+- name: 🥈 🇺🇸 151ms | VLESS (605)
+  type: vless
+  server: 47.77.239.41
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
+- name: 🥈 🇮🇷 157ms | VLESS (608)
+  type: vless
+  server: gery.dimoby.ir
+  port: 80
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+- name: 🥈 🇲🇾 161ms | VLESS (609)
   type: vless
   server: platform128.golnamakcert.top
   port: 80
@@ -2993,39 +2945,15 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-- name: 🥈 🇦🇪 170ms | VLESS (616)
+- name: 🥈 🇷🇺 175ms | VLESS (616)
   type: vless
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-- name: 🥈 🇭🇰 185ms | VLESS (619)
-  type: vless
-  server: 91.199.84.134
+  server: xssite.webredirect.org
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🥈 🇭🇰 187ms | VLESS (620)
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🥈 🇭🇰 193ms | VLESS (621)
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🥈 🇧🇷 214ms | VLESS (623)
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+- name: 🥈 🇧🇷 176ms | VLESS (617)
   type: vless
   server: 108.158.198.2
   port: 443
@@ -3035,63 +2963,31 @@ proxies:
   uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
   tls: true
   servername: 108.158.198.2
-- name: 🥈 🇫🇮 287ms | VLESS (637)
+- name: 🥈 🇭🇰 186ms | VLESS (619)
   type: vless
-  server: proxyip.fi.cmliussss.net
+  server: 91.199.84.134
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-- name: 🥈 🇱🇻 305ms | VLESS (638)
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 🥈 🇭🇰 186ms | VLESS (620)
   type: vless
-  server: proxyip.lv.cmliussss.net
+  server: 91.199.84.134
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-- name: 🥈 🇮🇷 335ms | VLESS (639)
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 🥈 🇭🇰 192ms | VLESS (621)
   type: vless
-  server: gery.dimoby.ir
-  port: 80
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
-- name: 🥈 🇩🇪 436ms | VLESS (643)
-  type: vless
-  server: 91.107.182.189
-  port: 993
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-- name: 🥈 🇷🇺 436ms | VLESS (644)
-  type: vless
-  server: 196.240.125.227
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- name: 🥈 🇷🇺 436ms | VLESS (645)
-  type: vless
-  server: 196.240.125.226
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-- name: 🥈 🇵🇱 437ms | VLESS (646)
-  type: vless
-  server: 144.31.171.20
+  server: 91.199.84.134
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-- name: 🥈 🌐💻 500ms | VLESS (653)
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 🥈 🌐💻 500ms | VLESS (646)
   type: vless
   server: 185.147.27.183
   port: 8443
@@ -3101,7 +2997,7 @@ proxies:
   uuid: 379998c5-2a71-4202-9c74-522e0c3c5404
   tls: true
   servername: user-6a917f32.noooo.win
-- name: 🥈 🌐💻 500ms | VLESS (654)
+- name: 🥈 🌐💻 500ms | VLESS (647)
   type: vless
   server: 185.147.27.164
   port: 8443
@@ -3111,7 +3007,7 @@ proxies:
   uuid: 3a90bf69-1ffe-4ebb-b9a7-ad9ba8e9f66f
   tls: true
   servername: speedtest.net
-- name: 🥈 🌐💻 500ms | VLESS (655)
+- name: 🥈 🌐💻 500ms | VLESS (648)
   type: vless
   server: 185.147.27.183
   port: 8443
@@ -3121,7 +3017,7 @@ proxies:
   uuid: 379998c5-2a71-4202-9c74-522e0c3c5404
   tls: true
   servername: user-6a917f32.noooo.win
-- name: 🥈 🌐💻 500ms | VLESS (656)
+- name: 🥈 🌐💻 500ms | VLESS (649)
   type: vless
   server: 50.7.226.174
   port: 443
@@ -3131,7 +3027,7 @@ proxies:
   uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
   tls: true
   servername: en-new.moriarty-web.com
-- name: 🥈 🌐💻 500ms | VLESS (657)
+- name: 🥈 🌐💻 500ms | VLESS (650)
   type: vless
   server: 50.7.36.27
   port: 443
@@ -3141,7 +3037,7 @@ proxies:
   uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
   tls: true
   servername: at-new-ded2.moritech.net
-- name: 🥈 🌐💻 500ms | VLESS (658)
+- name: 🥈 🌐💻 500ms | VLESS (651)
   type: vless
   server: 50.7.36.27
   port: 443
@@ -3151,7 +3047,7 @@ proxies:
   uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
   tls: true
   servername: at-new-ded2.moritech.net
-- name: 🥈 🌐💻 500ms | VLESS (659)
+- name: 🥈 🌐💻 500ms | VLESS (652)
   type: vless
   server: 50.7.36.29
   port: 443
@@ -3161,7 +3057,7 @@ proxies:
   uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
   tls: true
   servername: ekb.eg
-- name: 🥈 🌐💻 500ms | VLESS (660)
+- name: 🥈 🌐💻 500ms | VLESS (653)
   type: vless
   server: 50.7.36.29
   port: 443
@@ -3171,6 +3067,88 @@ proxies:
   uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
   tls: true
   servername: at-dedic-2.failspace.top
+- name: 🥈 🌐💻 500ms | VLESS (654)
+  type: vless
+  server: rubifen.adaspoloandco.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  tls: true
+  servername: rubifen.adaspoloandco.com
+  ws-opts:
+    path: /GOrbEh
+    headers:
+      Host: rubifen.adaspoloandco.com
+- name: 🥈 🌐💻 500ms | VLESS (655)
+  type: vless
+  server: 50.7.36.29
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: ekb.eg
+- name: 🥈 🌐💻 500ms | VLESS (656)
+  type: vless
+  server: 50.7.36.27
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: at-new-ded2.moritech.net
+- name: 🥈 🌐💻 500ms | VLESS (657)
+  type: vless
+  server: 50.7.36.27
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: ekb.eg
+- name: 🥈 🌐💻 500ms | VLESS (658)
+  type: vless
+  server: milan.adaspoloandco.com
+  port: 8443
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  uuid: 69ac162b-1643-4acb-9f49-09d8b0fad609
+  tls: true
+  servername: milan.adaspoloandco.com
+  ws-opts:
+    path: /RoBeRt
+    headers:
+      Host: milan.adaspoloandco.com
+- name: 🥈 🌐💻 500ms | VLESS (659)
+  type: vless
+  server: rubifen.adaspoloandco.com
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: ws
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  tls: true
+  servername: rubifen.adaspoloandco.com
+  ws-opts:
+    path: /GOrbEh
+    headers:
+      Host: rubifen.adaspoloandco.com
+- name: 🥈 🌐💻 500ms | VLESS (660)
+  type: vless
+  server: 50.7.227.251
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
+  tls: true
+  servername: uk-dedic-new-1.failspace.top
 - name: 🥈 🌐💻 500ms | VLESS (661)
   type: vless
   server: rubifen.adaspoloandco.com
@@ -3185,89 +3163,7 @@ proxies:
     path: /GOrbEh
     headers:
       Host: rubifen.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (662)
-  type: vless
-  server: 50.7.36.29
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: ekb.eg
 - name: 🥈 🌐💻 500ms | VLESS (663)
-  type: vless
-  server: 50.7.36.27
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: at-new-ded2.moritech.net
-- name: 🥈 🌐💻 500ms | VLESS (664)
-  type: vless
-  server: 50.7.36.27
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: ekb.eg
-- name: 🥈 🌐💻 500ms | VLESS (665)
-  type: vless
-  server: milan.adaspoloandco.com
-  port: 8443
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  uuid: 69ac162b-1643-4acb-9f49-09d8b0fad609
-  tls: true
-  servername: milan.adaspoloandco.com
-  ws-opts:
-    path: /RoBeRt
-    headers:
-      Host: milan.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (666)
-  type: vless
-  server: rubifen.adaspoloandco.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
-  tls: true
-  servername: rubifen.adaspoloandco.com
-  ws-opts:
-    path: /GOrbEh
-    headers:
-      Host: rubifen.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (667)
-  type: vless
-  server: 50.7.227.251
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: cd3bb7d9-7df3-4644-ac05-c260990ac277
-  tls: true
-  servername: uk-dedic-new-1.failspace.top
-- name: 🥈 🌐💻 500ms | VLESS (668)
-  type: vless
-  server: rubifen.adaspoloandco.com
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: ws
-  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
-  tls: true
-  servername: rubifen.adaspoloandco.com
-  ws-opts:
-    path: /GOrbEh
-    headers:
-      Host: rubifen.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (670)
   type: vless
   server: 91.149.238.88
   port: 443
@@ -3281,7 +3177,7 @@ proxies:
     path: /xray-ws
     headers:
       Host: v2ray.aizgl.com
-- name: 🥈 🌐💻 500ms | VLESS (671)
+- name: 🥈 🌐💻 500ms | VLESS (664)
   type: vless
   server: rubifen.adaspoloandco.com
   port: 443
@@ -3295,7 +3191,7 @@ proxies:
     path: /GOrbEh
     headers:
       Host: rubifen.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (675)
+- name: 🥈 🌐💻 500ms | VLESS (668)
   type: vless
   server: 201.34.159.221
   port: 443
@@ -3305,7 +3201,7 @@ proxies:
   uuid: 0dca2cfe-98eb-4f9d-9a47-cf87510c558b
   tls: true
   servername: us1.g4m1.biz
-- name: 🥈 🌐💻 500ms | VLESS (677)
+- name: 🥈 🌐💻 500ms | VLESS (670)
   type: vless
   server: 45.12.69.139
   port: 443
@@ -3319,7 +3215,7 @@ proxies:
     path: /xray-ws
     headers:
       Host: v2ray.aizgl.com
-- name: 🥈 🌐💻 500ms | VLESS (678)
+- name: 🥈 🌐💻 500ms | VLESS (671)
   type: vless
   server: 57.131.21.102
   port: 8443
@@ -3333,7 +3229,7 @@ proxies:
     path: /RoBeRt
     headers:
       Host: milan.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (679)
+- name: 🥈 🌐💻 500ms | VLESS (672)
   type: vless
   server: 201.34.159.221
   port: 443
@@ -3343,7 +3239,7 @@ proxies:
   uuid: e0b9fb0f-1bbd-478b-9580-c2294778338b
   tls: true
   servername: us1.g4m1.biz
-- name: 🥈 🌐💻 500ms | VLESS (682)
+- name: 🥈 🌐💻 500ms | VLESS (675)
   type: vless
   server: milan.adaspoloandco.com
   port: 8443
@@ -3357,7 +3253,7 @@ proxies:
     path: /RoBeRt
     headers:
       Host: milan.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (683)
+- name: 🥈 🌐💻 500ms | VLESS (676)
   type: vless
   server: 178.208.66.185
   port: 443
@@ -3371,7 +3267,7 @@ proxies:
     path: /xray-ws
     headers:
       Host: v2ray.aizgl.com
-- name: 🥈 🌐💻 500ms | VLESS (685)
+- name: 🥈 🌐💻 500ms | VLESS (678)
   type: vless
   server: 91.149.238.88
   port: 443
@@ -3385,7 +3281,7 @@ proxies:
     path: /xray-ws
     headers:
       Host: v2ray.aizgl.com
-- name: 🥈 🌐💻 500ms | VLESS (690)
+- name: 🥈 🌐💻 500ms | VLESS (683)
   type: vless
   server: rubifen.adaspoloandco.com
   port: 443
@@ -3399,7 +3295,7 @@ proxies:
     path: /GOrbEh
     headers:
       Host: rubifen.adaspoloandco.com
-- name: 🥈 🌐💻 500ms | VLESS (702)
+- name: 🥈 🌐💻 500ms | VLESS (695)
   type: vless
   server: 103.167.234.26
   port: 443
@@ -3413,7 +3309,23 @@ proxies:
     path: /xray-ws
     headers:
       Host: v2ray.aizgl.com
-- name: 🥈 🇳🇱 1615ms | VLESS (718)
+- name: 🥈 🇱🇻 500ms | VLESS (697)
+  type: vless
+  server: proxyip.lv.cmliussss.net
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+- name: 🥈 🇫🇮 530ms | VLESS (698)
+  type: vless
+  server: proxyip.fi.cmliussss.net
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+- name: 🥈 🇳🇱 613ms | VLESS (699)
   type: vless
   server: proxyip.se.cmliussss.net
   port: 443
@@ -3421,103 +3333,53 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-- name: 🥈 🇫🇷 2303ms | VLESS (719)
+- name: 🥈 🇫🇷 1013ms | VLESS (707)
   type: vless
-  server: 141.101.123.232
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-- name: 🥈 🇳🇱 2304ms | VLESS (720)
-  type: vless
-  server: 131.123.31.161
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
-- name: 🥈 🇷🇺 2304ms | VLESS (721)
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
-- name: 🥈 🇺🇸 2594ms | VLESS (722)
-  type: vless
-  server: fu.baiproxy.us.ci
-  port: 2087
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
-- name: 🥈 🇩🇪 2594ms | VLESS (723)
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🥈 🇳🇱 2687ms | VLESS (724)
-  type: vless
-  server: sc-thenetherlands1.09vpn.com
+  server: ov-france1.09vpn.com
   port: 80
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-- name: 🥈 🇩🇪 2740ms | VLESS (725)
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+- name: 🥈 🇫🇷 1030ms | VLESS (708)
   type: vless
-  server: ov-germany1.09vpn.com
+  server: ov-france1.09vpn.com
   port: 80
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-- name: 🥈 🇳🇱 2740ms | VLESS (726)
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+- name: 🥈 🇵🇱 1032ms | VLESS (709)
   type: vless
-  server: assets.mediahubcorp.uk
+  server: 144.31.171.12
   port: 443
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
-- name: 🥈 🇳🇱 2840ms | VLESS (727)
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: 144.31.171.12
+- name: 🥈 🇸🇪 7091ms | VLESS (710)
   type: vless
-  server: sc-thenetherlands2.09vpn.com
-  port: 80
+  server: 5.178.109.174
+  port: 14430
   udp: true
   skip-cert-verify: true
   network: tcp
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
-- name: 🥉 🇫🇷 20ms | TROJAN (728)
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+- name: 🥉 🇺🇸💻 31ms | TROJAN (711)
   type: trojan
-  server: 77.216.141.104
-  port: 2083
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: 86b37665aed94eb0e1673363e9ea4b6b
-- name: 🥉 🇲🇾💻 161ms | TROJAN (729)
-  type: trojan
-  server: 47.250.84.25
+  server: 104.16.85.85
   port: 443
   udp: true
   skip-cert-verify: true
-  network: tcp
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-- name: 🥉 🇲🇾💻 162ms | TROJAN (730)
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-- name: 🥉 🇺🇸 164ms | TROJAN (731)
+  network: ws
+  password: humanity
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: www.volumeroot.com
+- name: 🥉 🇺🇸 157ms | TROJAN (712)
   type: trojan
   server: 66.212.28.12
   port: 8620
@@ -3525,7 +3387,23 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: afb659e0-ffab-471e-b682-696f8c5b3c47
-- name: 🥉 🇺🇸 164ms | TROJAN (732)
+- name: 🥉 🇲🇾💻 159ms | TROJAN (713)
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: 🥉 🇲🇾💻 162ms | TROJAN (714)
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: 🥉 🇺🇸 162ms | TROJAN (715)
   type: trojan
   server: t06.emfast.top
   port: 3756
@@ -3533,7 +3411,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: afb659e0-ffab-471e-b682-696f8c5b3c47
-- name: 🥉 🇲🇾💻 170ms | TROJAN (733)
+- name: 🥉 🇲🇾💻 163ms | TROJAN (716)
   type: trojan
   server: 47.250.84.25
   port: 443
@@ -3541,7 +3419,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: 5931134d1cde66bf83a54acdfebe7ab2
-- name: 🥉 🇲🇾💻 171ms | TROJAN (734)
+- name: 🥉 🇲🇾💻 165ms | TROJAN (717)
   type: trojan
   server: 47.250.84.25
   port: 443
@@ -3549,7 +3427,23 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: 5931134d1cde66bf83a54acdfebe7ab2
-- name: 🥉 🌐💻 500ms | TROJAN (741)
+- name: 🥉 🇲🇾💻 172ms | TROJAN (718)
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: 🥉 🇲🇾💻 173ms | TROJAN (719)
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  skip-cert-verify: true
+  network: tcp
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+- name: 🥉 🌐💻 500ms | TROJAN (726)
   type: trojan
   server: 35.246.185.109
   port: 443
@@ -3557,7 +3451,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🌐💻 500ms | TROJAN (742)
+- name: 🥉 🌐💻 500ms | TROJAN (727)
   type: trojan
   server: 35.246.185.109
   port: 443
@@ -3565,7 +3459,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🌐💻 500ms | TROJAN (773)
+- name: 🥉 🌐💻 500ms | TROJAN (758)
   type: trojan
   server: pl.tronsg.com
   port: 443
@@ -3573,7 +3467,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: Trojan@82164024
-- name: 🥉 🌐💻 500ms | TROJAN (796)
+- name: 🥉 🌐💻 500ms | TROJAN (781)
   type: trojan
   server: 35.246.185.109
   port: 443
@@ -3581,7 +3475,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🌐💻 500ms | TROJAN (810)
+- name: 🥉 🌐💻 500ms | TROJAN (795)
   type: trojan
   server: 34.94.125.227
   port: 443
@@ -3589,7 +3483,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🌐💻 500ms | VLESS (814)
+- name: 🥉 🌐💻 500ms | VLESS (799)
   type: vless
   server: test.keoplentuio.xyz
   port: 2053
@@ -3597,7 +3491,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   uuid: 9ef61079-6f7d-4911-9608-943da85d8e6f
-- name: 🥉 🌐💻 500ms | TROJAN (817)
+- name: 🥉 🌐💻 500ms | TROJAN (802)
   type: trojan
   server: 34.94.125.227
   port: 443
@@ -3605,7 +3499,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🌐💻 500ms | TROJAN (820)
+- name: 🥉 🌐💻 500ms | TROJAN (805)
   type: trojan
   server: 43.173.90.202
   port: 443
@@ -3613,7 +3507,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: sg-trojan-2026
-- name: 🥉 🌐💻 500ms | TROJAN (822)
+- name: 🥉 🌐💻 500ms | TROJAN (807)
   type: trojan
   server: comic-poodle.rooster465.autos
   port: 443
@@ -3621,7 +3515,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: UX82473651
-- name: 🥉 🌐💻 500ms | TROJAN (823)
+- name: 🥉 🌐💻 500ms | TROJAN (808)
   type: trojan
   server: 107.149.159.190
   port: 10443
@@ -3629,7 +3523,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: 8bdfa4e8dac99c57decdd8bf55d2da4c
-- name: 🥉 🌐💻 500ms | TROJAN (827)
+- name: 🥉 🌐💻 500ms | TROJAN (812)
   type: trojan
   server: 34.131.228.210
   port: 443
@@ -3637,7 +3531,7 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🌐💻 500ms | TROJAN (828)
+- name: 🥉 🌐💻 500ms | TROJAN (813)
   type: trojan
   server: 34.131.228.210
   port: 443
@@ -3645,356 +3539,340 @@ proxies:
   skip-cert-verify: true
   network: tcp
   password: M7v%w11Se*
-- name: 🥉 🇲🇾💻 818ms | TROJAN (829)
+- name: 🥉 🇫🇷 1019ms | TROJAN (814)
   type: trojan
-  server: 47.250.84.25
-  port: 443
+  server: 77.216.141.104
+  port: 2083
   udp: true
   skip-cert-verify: true
   network: tcp
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-- name: 🥉 🇲🇾💻 818ms | TROJAN (830)
-  type: trojan
-  server: 47.250.84.25
-  port: 443
-  udp: true
-  skip-cert-verify: true
-  network: tcp
-  password: 5931134d1cde66bf83a54acdfebe7ab2
+  password: 86b37665aed94eb0e1673363e9ea4b6b
 proxy-groups:
 - name: 🥇 Tier 1
   type: select
   proxies:
-  - 🥇 🇫🇷 15ms | VLESS (0)
-  - 🥇 🇬🇧 15ms | VLESS (1)
-  - 🥇 🇬🇧 18ms | VLESS (5)
-  - 🥇 🇵🇱 19ms | VLESS (7)
-  - 🥇 🇵🇱 20ms | TROJAN (9)
-  - 🥇 🇩🇪 20ms | VLESS (10)
-  - 🥇 🇸🇪 21ms | VLESS (12)
-  - 🥇 🇵🇱 21ms | VLESS (13)
-  - 🥇 🇵🇱 22ms | VLESS (15)
-  - 🥇 🇫🇮 22ms | VLESS (17)
-  - 🥇 🇸🇪 23ms | VLESS (21)
-  - 🥇 🇸🇪 23ms | VLESS (22)
-  - 🥇 🇵🇱 23ms | VLESS (23)
-  - 🥇 🇵🇱 23ms | VLESS (25)
+  - 🥇 🇺🇸 15ms | TROJAN (3)
+  - 🥇 🇫🇷 16ms | VLESS (4)
+  - 🥇 🇫🇷 17ms | VLESS (5)
+  - 🥇 🇨🇭 17ms | VLESS (6)
+  - 🥇 🇬🇧 18ms | VLESS (7)
+  - 🥇 🇵🇱 19ms | VLESS (10)
+  - 🥇 🇸🇪 19ms | VLESS (11)
+  - 🥇 🇵🇱 20ms | TROJAN (13)
+  - 🥇 🇩🇪 20ms | VLESS (14)
+  - 🥇 🇵🇱 20ms | VLESS (15)
+  - 🥇 🇵🇱 20ms | VLESS (16)
+  - 🥇 🇵🇱 21ms | VLESS (18)
+  - 🥇 🇵🇱 22ms | VLESS (21)
+  - 🥇 🇵🇱 22ms | VLESS (22)
+  - 🥇 🇵🇱 22ms | VLESS (24)
+  - 🥇 🇸🇪 23ms | VLESS (25)
   - 🥇 🇫🇮 23ms | VLESS (26)
-  - 🥇 🇧🇾 23ms | VLESS (27)
-  - 🥇 🇵🇱 24ms | VLESS (29)
-  - 🥇 🇫🇮 24ms | VLESS (30)
-  - 🥇 🇫🇮 24ms | VLESS (31)
-  - 🥇 🇫🇮 25ms | VLESS (33)
-  - 🥇 🇪🇸 25ms | VLESS (34)
-  - 🥇 🇩🇪 25ms | VLESS (36)
-  - 🥇 🇧🇾 25ms | VLESS (38)
-  - 🥇 🇪🇸 27ms | VLESS (39)
-  - 🥇 🇪🇪 28ms | VLESS (40)
-  - 🥇 🇫🇮 28ms | VLESS (41)
-  - 🥇 🇸🇪 28ms | VLESS (42)
-  - 🥇 🇧🇾 28ms | VLESS (43)
-  - 🥇 🇬🇧 28ms | VLESS (44)
-  - 🥇 🇸🇪 29ms | VLESS (47)
-  - 🥇 🇪🇪 30ms | VLESS (49)
-  - 🥇 🇫🇮 31ms | VLESS (51)
-  - 🥇 🇷🇺 32ms | VLESS (53)
-  - 🥇 🇷🇺 33ms | VLESS (54)
-  - 🥇 🇫🇮 33ms | VLESS (56)
-  - 🥇 🇩🇪 34ms | VLESS (57)
-  - 🥇 🇳🇬 34ms | VLESS (58)
-  - 🥇 🇱🇹 35ms | VLESS (60)
-  - 🥇 🇷🇺 35ms | VLESS (61)
-  - 🥇 🇷🇺 37ms | VLESS (64)
-  - 🥇 🇷🇺 38ms | VLESS (68)
-  - 🥇 🇷🇺 38ms | VLESS (69)
-  - 🥇 🇷🇺 38ms | VLESS (70)
-  - 🥇 🇷🇺 38ms | VLESS (71)
-  - 🥇 🇷🇺 38ms | VLESS (72)
-  - 🥇 🇫🇮 39ms | VLESS (73)
-  - 🥇 🇷🇺 39ms | VLESS (74)
-  - 🥇 🇩🇪 40ms | VLESS (78)
-  - 🥇 🇷🇺 40ms | VLESS (79)
-  - 🥇 🇩🇪 41ms | VLESS (80)
-  - 🥇 🇩🇪 41ms | VLESS (82)
-  - 🥇 🇷🇺💻 42ms | VLESS (85)
-  - 🥇 🇳🇱 42ms | VLESS (86)
-  - 🥇 🇩🇪 42ms | VLESS (87)
-  - 🥇 🇩🇪 42ms | VLESS (88)
-  - 🥇 🇳🇱 42ms | VLESS (89)
-  - 🥇 🇳🇱 43ms | VLESS (91)
-  - 🥇 🇩🇪 43ms | VLESS (92)
-  - 🥇 🇩🇪 43ms | VLESS (93)
-  - 🥇 🇷🇺 43ms | VLESS (94)
-  - 🥇 🇷🇺 44ms | VLESS (95)
-  - 🥇 🇷🇺 44ms | VLESS (96)
-  - 🥇 🇷🇺 45ms | VLESS (97)
-  - 🥇 🇷🇺 45ms | VLESS (98)
-  - 🥇 🇩🇪 46ms | VLESS (99)
-  - 🥇 🇷🇺 47ms | VLESS (102)
-  - 🥇 🇷🇺 48ms | VLESS (104)
-  - 🥇 🇨🇭 50ms | VLESS (105)
-  - 🥇 🇳🇱 52ms | VLESS (109)
-  - 🥇 🇸🇪 53ms | VLESS (110)
-  - 🥇 🇸🇪 55ms | VLESS (112)
-  - 🥇 🇳🇱 56ms | VLESS (113)
-  - 🥇 🇵🇱 63ms | VLESS (115)
-  - 🥇 🇹🇷 65ms | VLESS (117)
-  - 🥇 🇳🇱 66ms | VLESS (118)
-  - 🥇 🇩🇪 67ms | VLESS (119)
-  - 🥇 🇵🇱 69ms | VLESS (120)
-  - 🥇 🇷🇺 70ms | VLESS (121)
-  - 🥇 🇫🇮 72ms | VLESS (122)
-  - 🥇 🇷🇺 76ms | VLESS (123)
-  - 🥇 🇷🇺 77ms | VLESS (124)
-  - 🥇 🇬🇧 78ms | VLESS (125)
-  - 🥇 🇺🇸 82ms | VLESS (126)
-  - 🥇 🇷🇺 83ms | VLESS (128)
-  - 🥇 🇵🇱 84ms | VLESS (130)
-  - 🥇 🇷🇺 86ms | VLESS (132)
-  - 🥇 🇺🇸 87ms | VLESS (133)
-  - 🥇 🇵🇱 89ms | VLESS (134)
-  - 🥇 🇷🇺 90ms | VLESS (135)
-  - 🥇 🇷🇺 90ms | VLESS (136)
-  - 🥇 🇰🇿 91ms | VLESS (137)
-  - 🥇 🇷🇺 92ms | VLESS (138)
-  - 🥇 🇷🇺 93ms | VLESS (139)
-  - 🥇 🇷🇺 94ms | VLESS (140)
-  - 🥇 🇷🇺 95ms | VLESS (142)
-  - 🥇 🇳🇱 99ms | VLESS (144)
-  - 🥇 🇺🇸 99ms | VLESS (145)
-  - 🥇 🇺🇸 103ms | VLESS (148)
-  - 🥇 🇫🇮 103ms | VLESS (150)
-  - 🥇 🇺🇸 104ms | VLESS (152)
-  - 🥇 🇳🇱 105ms | VLESS (153)
-  - 🥇 🇺🇸 106ms | VLESS (154)
-  - 🥇 🇺🇸💻 108ms | VLESS (155)
-  - 🥇 🇺🇸 108ms | VLESS (156)
-  - 🥇 🇵🇱 111ms | VLESS (157)
-  - 🥇 🇺🇸💻 112ms | VLESS (158)
-  - 🥇 🇺🇸💻 112ms | VLESS (160)
-  - 🥇 🇺🇸💻 112ms | VLESS (161)
-  - 🥇 🇺🇸💻 112ms | VLESS (162)
-  - 🥇 🇺🇸 112ms | VLESS (163)
-  - 🥇 🇷🇺 114ms | VLESS (164)
-  - 🥇 🇺🇸💻 120ms | VLESS (166)
-  - 🥇 🇺🇸💻 120ms | VLESS (167)
-  - 🥇 🇺🇸💻 120ms | VLESS (168)
-  - 🥇 🇺🇸💻 120ms | VLESS (169)
-  - 🥇 🇷🇺 123ms | VLESS (170)
-  - 🥇 🇷🇺 128ms | VLESS (171)
-  - 🥇 🇷🇺 131ms | VLESS (172)
-  - 🥇 🇷🇺 139ms | VLESS (173)
-  - 🥇 🇳🇱 145ms | VLESS (174)
-  - 🥇 🇩🇪 145ms | VLESS (175)
-  - 🥇 🇩🇪 145ms | VLESS (176)
-  - 🥇 🇷🇺 147ms | VLESS (178)
-  - 🥇 🇷🇺 147ms | VLESS (179)
-  - 🥇 🇩🇪 152ms | VLESS (180)
-  - 🥇 🇺🇸 153ms | VLESS (182)
-  - 🥇 🇭🇰 156ms | VLESS (186)
-  - 🥇 🇸🇬 160ms | VLESS (187)
-  - 🥇 🇺🇸 161ms | VLESS (189)
-  - 🥇 🇲🇾💻 163ms | TROJAN (191)
-  - 🥇 🇲🇾💻 164ms | TROJAN (192)
-  - 🥇 🇳🇱 170ms | VLESS (195)
-  - 🥇 🇷🇺 174ms | VLESS (196)
-  - 🥇 🇺🇸 194ms | TROJAN (197)
-  - 🥇 🇺🇸 194ms | TROJAN (198)
-  - 🥇 🇲🇾💻 195ms | TROJAN (200)
-  - 🥇 🌐 243ms | VLESS (202)
-  - 🥇 🌐 246ms | VLESS (203)
-  - 🥇 🇭🇰 254ms | TROJAN (204)
-  - 🥇 🇰🇷💻 258ms | VLESS (206)
-  - 🥇 🇰🇷💻 259ms | VLESS (207)
-  - 🥇 🇰🇷💻 270ms | VLESS (209)
-  - 🥇 🇰🇷💻 273ms | VLESS (210)
-  - 🥇 🇩🇪 291ms | VLESS (211)
-  - 🥇 🇩🇪 298ms | VLESS (212)
-  - 🥇 🇫🇮 326ms | VLESS (214)
-  - 🥇 🇩🇪 333ms | VLESS (215)
-  - 🥇 🇳🇱 431ms | VLESS (216)
-  - 🥇 🌐💻 500ms | VLESS (219)
-  - 🥇 🌐💻 500ms | VLESS (220)
-  - 🥇 🌐💻 500ms | VLESS (223)
+  - 🥇 🇵🇱 23ms | VLESS (29)
+  - 🥇 🇩🇪 24ms | VLESS (32)
+  - 🥇 🇫🇮 24ms | VLESS (33)
+  - 🥇 🇬🇧 24ms | VLESS (34)
+  - 🥇 🇫🇮 24ms | VLESS (35)
+  - 🥇 🇬🇧 25ms | VLESS (36)
+  - 🥇 🇩🇪 25ms | VLESS (39)
+  - 🥇 🇧🇾 25ms | VLESS (41)
+  - 🥇 🇫🇮 26ms | VLESS (43)
+  - 🥇 🇫🇮 26ms | VLESS (44)
+  - 🥇 🇵🇱 26ms | VLESS (46)
+  - 🥇 🇪🇸 27ms | VLESS (47)
+  - 🥇 🇫🇮 28ms | VLESS (48)
+  - 🥇 🇵🇱 28ms | VLESS (49)
+  - 🥇 🇸🇪 29ms | VLESS (51)
+  - 🥇 🇧🇾 29ms | VLESS (52)
+  - 🥇 🇫🇮 30ms | VLESS (55)
+  - 🥇 🇳🇱 30ms | VLESS (56)
+  - 🥇 🇫🇮 30ms | VLESS (57)
+  - 🥇 🇫🇮 32ms | VLESS (58)
+  - 🥇 🇳🇬 32ms | VLESS (59)
+  - 🥇 🇫🇮 32ms | VLESS (60)
+  - 🥇 🇪🇪 33ms | VLESS (62)
+  - 🥇 🇸🇪 33ms | VLESS (63)
+  - 🥇 🇫🇮 33ms | VLESS (65)
+  - 🥇 🇱🇹 34ms | VLESS (66)
+  - 🥇 🇳🇪 35ms | VLESS (67)
+  - 🥇 🇷🇺 35ms | VLESS (68)
+  - 🥇 🇹🇷 36ms | VLESS (69)
+  - 🥇 🇷🇺 37ms | VLESS (72)
+  - 🥇 🇷🇺 37ms | VLESS (73)
+  - 🥇 🇷🇺 37ms | VLESS (74)
+  - 🥇 🇷🇺 37ms | VLESS (75)
+  - 🥇 🇷🇺 37ms | VLESS (76)
+  - 🥇 🇳🇱 37ms | VLESS (77)
+  - 🥇 🇷🇺 38ms | VLESS (78)
+  - 🥇 🇷🇺 38ms | VLESS (80)
+  - 🥇 🇷🇺 38ms | VLESS (81)
+  - 🥇 🇷🇺 38ms | VLESS (82)
+  - 🥇 🇷🇺 38ms | VLESS (83)
+  - 🥇 🇷🇺 38ms | VLESS (84)
+  - 🥇 🇷🇺 38ms | VLESS (85)
+  - 🥇 🇷🇺 39ms | VLESS (86)
+  - 🥇 🇳🇱 39ms | VLESS (87)
+  - 🥇 🇷🇺 39ms | VLESS (88)
+  - 🥇 🇷🇺 39ms | VLESS (90)
+  - 🥇 🇷🇺 40ms | VLESS (91)
+  - 🥇 🇷🇺 40ms | VLESS (92)
+  - 🥇 🇩🇪 41ms | VLESS (95)
+  - 🥇 🇩🇪 41ms | VLESS (96)
+  - 🥇 🇷🇺 41ms | VLESS (98)
+  - 🥇 🇷🇺 42ms | VLESS (102)
+  - 🥇 🇷🇺 42ms | VLESS (103)
+  - 🥇 🇩🇪 42ms | VLESS (104)
+  - 🥇 🇷🇺 43ms | VLESS (106)
+  - 🥇 🇷🇺 43ms | VLESS (107)
+  - 🥇 🇩🇪 44ms | VLESS (108)
+  - 🥇 🇹🇷 44ms | VLESS (109)
+  - 🥇 🇷🇺 45ms | VLESS (112)
+  - 🥇 🇷🇺 45ms | VLESS (114)
+  - 🥇 🇩🇪 46ms | VLESS (115)
+  - 🥇 🇩🇪 46ms | VLESS (116)
+  - 🥇 🇷🇺 47ms | VLESS (118)
+  - 🥇 🇳🇱 50ms | VLESS (119)
+  - 🥇 🇵🇱 51ms | VLESS (120)
+  - 🥇 🇩🇪 51ms | VLESS (121)
+  - 🥇 🇵🇱 52ms | VLESS (122)
+  - 🥇 🇩🇪 52ms | VLESS (123)
+  - 🥇 🇵🇱 53ms | VLESS (124)
+  - 🥇 🇸🇪 54ms | VLESS (125)
+  - 🥇 🇷🇺 63ms | VLESS (128)
+  - 🥇 🇧🇾 64ms | VLESS (129)
+  - 🥇 🇳🇱 67ms | VLESS (130)
+  - 🥇 🇷🇺💻 68ms | VLESS (132)
+  - 🥇 🇷🇺💻 68ms | VLESS (133)
+  - 🥇 🇳🇱💻 68ms | VLESS (136)
+  - 🥇 🇷🇺💻 68ms | VLESS (137)
+  - 🥇 🇬🇧 68ms | VLESS (139)
+  - 🥇 🇩🇪 69ms | VLESS (141)
+  - 🥇 🇷🇺 73ms | VLESS (144)
+  - 🥇 🇸🇪 75ms | VLESS (145)
+  - 🥇 🇳🇱 76ms | VLESS (148)
+  - 🥇 🇷🇺 77ms | VLESS (149)
+  - 🥇 🇺🇸 83ms | VLESS (153)
+  - 🥇 🇷🇺 87ms | VLESS (155)
+  - 🥇 🇰🇿 87ms | VLESS (156)
+  - 🥇 🇺🇸 90ms | VLESS (157)
+  - 🥇 🇷🇺 97ms | VLESS (160)
+  - 🥇 🇷🇺 99ms | VLESS (164)
+  - 🥇 🇺🇸 102ms | VLESS (165)
+  - 🥇 🇺🇸 104ms | VLESS (166)
+  - 🥇 🇺🇸 104ms | VLESS (167)
+  - 🥇 🇺🇸 104ms | VLESS (168)
+  - 🥇 🇺🇸 106ms | VLESS (169)
+  - 🥇 🇺🇸💻 111ms | VLESS (173)
+  - 🥇 🇺🇸💻 111ms | VLESS (174)
+  - 🥇 🇺🇸💻 111ms | VLESS (175)
+  - 🥇 🇺🇸💻 111ms | VLESS (176)
+  - 🥇 🇺🇸💻 112ms | VLESS (177)
+  - 🥇 🇺🇸💻 112ms | VLESS (178)
+  - 🥇 🇺🇸💻 112ms | VLESS (179)
+  - 🥇 🇺🇸 112ms | VLESS (180)
+  - 🥇 🇷🇺 115ms | VLESS (182)
+  - 🥇 🇳🇱 118ms | VLESS (183)
+  - 🥇 🇷🇺 119ms | VLESS (184)
+  - 🥇 🇩🇪 123ms | VLESS (185)
+  - 🥇 🇩🇪 124ms | VLESS (186)
+  - 🥇 🇷🇺 125ms | VLESS (187)
+  - 🥇 🇫🇮 127ms | VLESS (188)
+  - 🥇 🇪🇪 128ms | VLESS (189)
+  - 🥇 🇷🇺 144ms | VLESS (190)
+  - 🥇 🇷🇺 153ms | VLESS (191)
+  - 🥇 🇺🇸 154ms | TROJAN (193)
+  - 🥇 🇭🇰 155ms | VLESS (197)
+  - 🥇 🇸🇬 156ms | VLESS (199)
+  - 🥇 🇺🇸 156ms | VLESS (200)
+  - 🥇 🇺🇸 158ms | VLESS (202)
+  - 🥇 🇲🇾💻 162ms | TROJAN (203)
+  - 🥇 🇲🇾💻 162ms | TROJAN (204)
+  - 🥇 🇺🇸 163ms | TROJAN (205)
+  - 🥇 🇺🇸💻 165ms | VLESS (206)
+  - 🥇 🇺🇸💻 170ms | VLESS (207)
+  - 🥇 🇲🇾💻 173ms | TROJAN (208)
+  - 🥇 🌐 239ms | VLESS (210)
+  - 🥇 🌐 250ms | VLESS (211)
+  - 🥇 🇰🇷💻 261ms | VLESS (214)
+  - 🥇 🇰🇷💻 261ms | VLESS (215)
+  - 🥇 🇰🇷💻 264ms | VLESS (216)
+  - 🥇 🇭🇰 265ms | TROJAN (217)
+  - 🥇 🇰🇷💻 267ms | VLESS (218)
+  - 🥇 🇱🇻 375ms | VLESS (221)
+  - 🥇 🌐💻 500ms | VLESS (224)
   - 🥇 🌐💻 500ms | VLESS (225)
-  - 🥇 🌐💻 500ms | VLESS (238)
-  - 🥇 🌐💻 500ms | VLESS (253)
-  - 🥇 🌐💻 500ms | VLESS (260)
-  - 🥇 🌐💻 500ms | VLESS (264)
-  - 🥇 🌐💻 500ms | VLESS (289)
-  - 🥇 🌐💻 500ms | VLESS (296)
-  - 🥇 🌐💻 500ms | VLESS (300)
-  - 🥇 🌐💻 500ms | VLESS (303)
-  - 🥇 🌐💻 500ms | VLESS (304)
-  - 🥇 🌐💻 500ms | VLESS (311)
-  - 🥇 🌐💻 500ms | VLESS (314)
-  - 🥇 🌐💻 500ms | VLESS (315)
-  - 🥇 🌐💻 500ms | VLESS (317)
-  - 🥇 🌐💻 500ms | VLESS (318)
+  - 🥇 🌐💻 500ms | VLESS (228)
+  - 🥇 🌐💻 500ms | VLESS (230)
+  - 🥇 🌐💻 500ms | VLESS (243)
+  - 🥇 🌐💻 500ms | VLESS (258)
+  - 🥇 🌐💻 500ms | VLESS (265)
+  - 🥇 🌐💻 500ms | VLESS (269)
+  - 🥇 🌐💻 500ms | VLESS (294)
+  - 🥇 🌐💻 500ms | VLESS (301)
+  - 🥇 🌐💻 500ms | VLESS (305)
+  - 🥇 🌐💻 500ms | VLESS (308)
+  - 🥇 🌐💻 500ms | VLESS (309)
+  - 🥇 🌐💻 500ms | VLESS (316)
   - 🥇 🌐💻 500ms | VLESS (319)
-  - 🥇 🌐💻 500ms | VLESS (326)
-  - 🥇 🌐💻 500ms | VLESS (328)
+  - 🥇 🌐💻 500ms | VLESS (320)
+  - 🥇 🌐💻 500ms | VLESS (322)
+  - 🥇 🌐💻 500ms | VLESS (323)
+  - 🥇 🌐💻 500ms | VLESS (324)
   - 🥇 🌐💻 500ms | VLESS (331)
-  - 🥇 🌐💻 500ms | VLESS (337)
-  - 🥇 🌐💻 500ms | VLESS (340)
+  - 🥇 🌐💻 500ms | VLESS (333)
+  - 🥇 🌐💻 500ms | VLESS (336)
   - 🥇 🌐💻 500ms | VLESS (342)
-  - 🥇 🌐💻 500ms | VLESS (346)
-  - 🥇 🌐💻 500ms | VLESS (349)
-  - 🥇 🌐💻 500ms | VLESS (352)
-  - 🥇 🌐💻 500ms | VLESS (355)
-  - 🥇 🌐💻 500ms | VLESS (356)
-  - 🥇 🌐💻 500ms | TROJAN (357)
-  - 🥇 🌐💻 500ms | VLESS (358)
-  - 🥇 🌐💻 500ms | TROJAN (364)
-  - 🥇 🌐💻 500ms | VLESS (365)
-  - 🥇 🌐💻 500ms | VLESS (367)
-  - 🥇 🌐💻 500ms | VLESS (369)
-  - 🥇 🌐💻 500ms | VLESS (375)
-  - 🥇 🌐💻 500ms | VLESS (382)
-  - 🥇 🌐💻 500ms | VLESS (394)
+  - 🥇 🌐💻 500ms | VLESS (345)
+  - 🥇 🌐💻 500ms | VLESS (347)
+  - 🥇 🌐💻 500ms | VLESS (351)
+  - 🥇 🌐💻 500ms | VLESS (354)
+  - 🥇 🌐💻 500ms | VLESS (357)
+  - 🥇 🌐💻 500ms | VLESS (360)
+  - 🥇 🌐💻 500ms | VLESS (361)
+  - 🥇 🌐💻 500ms | TROJAN (362)
+  - 🥇 🌐💻 500ms | VLESS (363)
+  - 🥇 🌐💻 500ms | TROJAN (369)
+  - 🥇 🌐💻 500ms | VLESS (370)
+  - 🥇 🌐💻 500ms | VLESS (372)
+  - 🥇 🌐💻 500ms | VLESS (374)
+  - 🥇 🌐💻 500ms | VLESS (380)
+  - 🥇 🌐💻 500ms | VLESS (387)
   - 🥇 🌐💻 500ms | VLESS (399)
-  - 🥇 🌐💻 500ms | VLESS (410)
-  - 🥇 🌐💻 500ms | VLESS (420)
-  - 🥇 🌐💻 500ms | VLESS (424)
-  - 🥇 🌐💻 500ms | VLESS (431)
-  - 🥇 🌐💻 500ms | VLESS (437)
-  - 🥇 🌐💻 500ms | VLESS (440)
-  - 🥇 🇺🇸 542ms | TROJAN (444)
-  - 🥇 🇱🇻 704ms | VLESS (445)
-  - 🥇 🇩🇪 806ms | VLESS (447)
-  - 🥇 🇫🇮 807ms | VLESS (448)
-  - 🥇 🇷🇺💻 827ms | VLESS (449)
-  - 🥇 🇷🇺💻 839ms | VLESS (450)
-  - 🥇 🇷🇺 1051ms | VLESS (452)
-  - 🥇 🇷🇺 1068ms | VLESS (454)
-  - 🥇 🇷🇺 1094ms | VLESS (457)
-  - 🥇 🇹🇷 2302ms | VLESS (459)
-  - 🥇 🇳🇪 2304ms | VLESS (460)
-  - 🥇 🇵🇱 2402ms | VLESS (461)
-  - 🥇 🇩🇪 2594ms | VLESS (462)
+  - 🥇 🌐💻 500ms | VLESS (404)
+  - 🥇 🌐💻 500ms | VLESS (415)
+  - 🥇 🌐💻 500ms | VLESS (425)
+  - 🥇 🌐💻 500ms | VLESS (429)
+  - 🥇 🌐💻 500ms | VLESS (436)
+  - 🥇 🌐💻 500ms | VLESS (442)
+  - 🥇 🌐💻 500ms | VLESS (445)
+  - 🥇 🇫🇮 521ms | VLESS (449)
+  - 🥇 🇺🇸 537ms | TROJAN (450)
+  - 🥇 🇳🇱 1013ms | VLESS (451)
+  - 🥇 🇳🇱 1040ms | VLESS (452)
+  - 🥇 🇷🇺 1055ms | VLESS (453)
+  - 🥇 🇸🇪 1059ms | VLESS (455)
+  - 🥇 🇷🇺 1090ms | VLESS (458)
+  - 🥇 🇷🇺 1107ms | VLESS (459)
+  - 🥇 🇵🇱 1127ms | VLESS (460)
+  - 🥇 🇪🇸 5428ms | VLESS (463)
+  - 🥇 🇩🇪 7063ms | VLESS (464)
 - name: 🥈 Tier 2
   type: select
   proxies:
-  - 🥈 🇩🇪 15ms | VLESS (463)
-  - 🥈 🇷🇺 15ms | VLESS (464)
-  - 🥈 🇷🇺 15ms | VLESS (465)
-  - 🥈 🇩🇪 15ms | VLESS (466)
-  - 🥈 🇫🇷 15ms | VLESS (467)
-  - 🥈 🇫🇷 15ms | VLESS (468)
+  - 🥈 🇷🇺 15ms | VLESS (466)
+  - 🥈 🇷🇺 15ms | VLESS (467)
+  - 🥈 🇷🇺 15ms | VLESS (468)
   - 🥈 🇫🇷 15ms | VLESS (469)
-  - 🥈 🇷🇺 16ms | VLESS (470)
-  - 🥈 🇺🇸 16ms | VLESS (471)
-  - 🥈 🇷🇺 16ms | VLESS (472)
-  - 🥈 🇨🇦 17ms | VLESS (474)
-  - 🥈 🇦🇹 18ms | VLESS (478)
-  - 🥈 🇫🇷 18ms | VLESS (479)
-  - 🥈 🇺🇸💻 19ms | VLESS (480)
-  - 🥈 🇺🇸💻 19ms | VLESS (481)
-  - 🥈 🇺🇸💻 19ms | VLESS (482)
-  - 🥈 🇺🇸💻 19ms | VLESS (483)
-  - 🥈 🇺🇸💻 19ms | VLESS (484)
-  - 🥈 🇵🇱 19ms | VLESS (485)
-  - 🥈 🇷🇺 19ms | VLESS (486)
-  - 🥈 🇸🇪 20ms | VLESS (487)
-  - 🥈 🇷🇺 20ms | VLESS (488)
-  - 🥈 🇫🇮 20ms | VLESS (489)
-  - 🥈 🇷🇺 20ms | VLESS (490)
-  - 🥈 🇮🇪💻 21ms | VLESS (491)
-  - 🥈 🇮🇪💻 21ms | VLESS (492)
-  - 🥈 🇮🇪💻 21ms | VLESS (493)
-  - 🥈 🇸🇪 21ms | VLESS (494)
-  - 🥈 🇵🇱 23ms | VLESS (495)
-  - 🥈 🇫🇮 24ms | VLESS (496)
-  - 🥈 🇩🇪 26ms | VLESS (499)
-  - 🥈 🇬🇧 27ms | VLESS (500)
-  - 🥈 🇷🇺 29ms | VLESS (501)
-  - 🥈 🇪🇪 29ms | VLESS (502)
-  - 🥈 🇵🇱 29ms | VLESS (503)
-  - 🥈 🇪🇪 30ms | VLESS (504)
-  - 🥈 🇫🇮 30ms | VLESS (505)
-  - 🥈 🇷🇺 30ms | VLESS (506)
-  - 🥈 🇷🇺 30ms | VLESS (507)
-  - 🥈 🇳🇱 32ms | VLESS (508)
-  - 🥈 🇷🇺 33ms | VLESS (509)
-  - 🥈 🇷🇺 33ms | VLESS (510)
-  - 🥈 🇷🇺 35ms | VLESS (520)
+  - 🥈 🇫🇷 15ms | VLESS (470)
+  - 🥈 🇫🇷 15ms | VLESS (471)
+  - 🥈 🇫🇷 15ms | VLESS (472)
+  - 🥈 🇫🇷 15ms | VLESS (473)
+  - 🥈 🇷🇺 15ms | VLESS (474)
+  - 🥈 🇷🇺 15ms | VLESS (475)
+  - 🥈 🇷🇺 16ms | VLESS (476)
+  - 🥈 🇨🇦 16ms | VLESS (477)
+  - 🥈 🇦🇹 18ms | VLESS (479)
+  - 🥈 🇷🇺 19ms | VLESS (480)
+  - 🥈 🇫🇷 20ms | VLESS (481)
+  - 🥈 🇸🇪 20ms | VLESS (482)
+  - 🥈 🇷🇺 20ms | VLESS (483)
+  - 🥈 🇮🇪💻 21ms | VLESS (484)
+  - 🥈 🇮🇪💻 21ms | VLESS (485)
+  - 🥈 🇮🇪💻 21ms | VLESS (486)
+  - 🥈 🇵🇱 21ms | VLESS (487)
+  - 🥈 🇩🇪 21ms | VLESS (488)
+  - 🥈 🇮🇪💻 22ms | VLESS (489)
+  - 🥈 🇫🇮 23ms | VLESS (490)
+  - 🥈 🇫🇮 24ms | VLESS (492)
+  - 🥈 🇵🇱 24ms | VLESS (493)
+  - 🥈 🇩🇪 27ms | VLESS (502)
+  - 🥈 🇺🇸💻 28ms | VLESS (503)
+  - 🥈 🇺🇸💻 28ms | VLESS (504)
+  - 🥈 🇺🇸💻 28ms | VLESS (505)
+  - 🥈 🇺🇸💻 28ms | VLESS (506)
+  - 🥈 🇪🇪 28ms | VLESS (507)
+  - 🥈 🇰🇿 28ms | VLESS (508)
+  - 🥈 🇵🇱 28ms | VLESS (509)
+  - 🥈 🇪🇪 29ms | VLESS (510)
+  - 🥈 🇬🇧 29ms | VLESS (511)
+  - 🥈 🇺🇸💻 30ms | VLESS (512)
+  - 🥈 🇷🇺 32ms | VLESS (515)
+  - 🥈 🇷🇺 33ms | VLESS (517)
+  - 🥈 🇷🇺 33ms | VLESS (518)
+  - 🥈 🇷🇺 33ms | VLESS (519)
+  - 🥈 🇷🇺 34ms | VLESS (520)
   - 🥈 🇷🇺 35ms | VLESS (521)
-  - 🥈 🇷🇺 36ms | VLESS (522)
-  - 🥈 🇮🇪💻 38ms | VLESS (523)
-  - 🥈 🇷🇺 38ms | VLESS (524)
-  - 🥈 🇷🇺 38ms | VLESS (525)
-  - 🥈 🇷🇺 39ms | VLESS (527)
-  - 🥈 🇷🇺 40ms | VLESS (529)
-  - 🥈 🇷🇺 40ms | VLESS (530)
-  - 🥈 🇷🇺 41ms | VLESS (531)
-  - 🥈 🇷🇺 41ms | VLESS (532)
-  - 🥈 🇳🇱 41ms | VLESS (533)
-  - 🥈 🇷🇺 42ms | VLESS (534)
-  - 🥈 🇷🇺 42ms | VLESS (535)
-  - 🥈 🇷🇺 42ms | VLESS (536)
-  - 🥈 🇷🇺 42ms | VLESS (537)
-  - 🥈 🇷🇺 42ms | VLESS (538)
-  - 🥈 🇷🇺 42ms | VLESS (539)
+  - 🥈 🇵🇱 36ms | VLESS (524)
+  - 🥈 🇷🇺 38ms | VLESS (527)
+  - 🥈 🇷🇺 38ms | VLESS (528)
+  - 🥈 🇷🇺 38ms | VLESS (529)
+  - 🥈 🇷🇺 38ms | VLESS (530)
+  - 🥈 🇷🇺 38ms | VLESS (531)
+  - 🥈 🇷🇺 39ms | VLESS (532)
+  - 🥈 🇹🇷 40ms | VLESS (533)
+  - 🥈 🇹🇷 40ms | VLESS (535)
+  - 🥈 🇹🇷 41ms | VLESS (536)
+  - 🥈 🇹🇷 41ms | VLESS (537)
+  - 🥈 🇷🇺 41ms | VLESS (538)
+  - 🥈 🇫🇷 41ms | VLESS (539)
   - 🥈 🇷🇺 42ms | VLESS (540)
-  - 🥈 🇹🇷 42ms | VLESS (541)
+  - 🥈 🇷🇺 42ms | VLESS (541)
   - 🥈 🇷🇺 42ms | VLESS (542)
-  - 🥈 🇷🇺 43ms | VLESS (543)
+  - 🥈 🇷🇺 42ms | VLESS (543)
   - 🥈 🇷🇺 43ms | VLESS (544)
-  - 🥈 🇹🇷 43ms | VLESS (545)
-  - 🥈 🇹🇷 44ms | VLESS (546)
-  - 🥈 🇷🇺 47ms | VLESS (550)
-  - 🥈 🇷🇺 47ms | VLESS (551)
-  - 🥈 🇲🇩 47ms | VLESS (552)
-  - 🥈 🇩🇪 55ms | VLESS (555)
-  - 🥈 🇰🇿 59ms | VLESS (556)
-  - 🥈 🇩🇪 59ms | VLESS (557)
-  - 🥈 🇷🇺 59ms | VLESS (558)
-  - 🥈 🇫🇷 63ms | VLESS (559)
-  - 🥈 🇫🇷 63ms | VLESS (560)
-  - 🥈 🇩🇪 65ms | VLESS (561)
-  - 🥈 🇫🇷 66ms | VLESS (564)
-  - 🥈 🇩🇪 66ms | VLESS (565)
-  - 🥈 🇷🇺 67ms | VLESS (566)
-  - 🥈 🇺🇸 68ms | VLESS (569)
-  - 🥈 🇷🇺 71ms | VLESS (570)
-  - 🥈 🇬🇧 72ms | VLESS (571)
-  - 🥈 🇨🇦 72ms | VLESS (572)
-  - 🥈 🇬🇧 74ms | VLESS (573)
-  - 🥈 🇷🇺 77ms | VLESS (574)
-  - 🥈 🇩🇪 77ms | VLESS (576)
-  - 🥈 🇩🇪 84ms | VLESS (579)
-  - 🥈 🇫🇷 86ms | VLESS (580)
-  - 🥈 🇩🇪 86ms | VLESS (582)
-  - 🥈 🇷🇺 91ms | VLESS (583)
-  - 🥈 🇷🇺 91ms | VLESS (584)
-  - 🥈 🇫🇮 91ms | VLESS (585)
-  - 🥈 🇮🇷 91ms | VLESS (586)
-  - 🥈 🇷🇺 94ms | VLESS (589)
-  - 🥈 🇹🇷 95ms | VLESS (590)
-  - 🥈 🇹🇷 98ms | VLESS (591)
-  - 🥈 🇩🇪 99ms | VLESS (593)
-  - 🥈 🇩🇪 99ms | VLESS (594)
-  - 🥈 🇹🇷 102ms | VLESS (596)
-  - 🥈 🇺🇸💻 111ms | VLESS (600)
-  - 🥈 🇷🇺 115ms | VLESS (602)
-  - 🥈 🇷🇺💻 129ms | VLESS (605)
-  - 🥈 🇷🇺 136ms | VLESS (606)
-  - 🥈 🇹🇷 138ms | VLESS (607)
-  - 🥈 🇺🇸 149ms | VLESS (608)
-  - 🥈 🇺🇸💻 156ms | VLESS (609)
-  - 🥈 🇲🇾 163ms | VLESS (612)
-  - 🥈 🇦🇪 170ms | VLESS (616)
-  - 🥈 🇭🇰 185ms | VLESS (619)
-  - 🥈 🇭🇰 187ms | VLESS (620)
-  - 🥈 🇭🇰 193ms | VLESS (621)
-  - 🥈 🇧🇷 214ms | VLESS (623)
-  - 🥈 🇫🇮 287ms | VLESS (637)
-  - 🥈 🇱🇻 305ms | VLESS (638)
-  - 🥈 🇮🇷 335ms | VLESS (639)
-  - 🥈 🇩🇪 436ms | VLESS (643)
-  - 🥈 🇷🇺 436ms | VLESS (644)
-  - 🥈 🇷🇺 436ms | VLESS (645)
-  - 🥈 🇵🇱 437ms | VLESS (646)
+  - 🥈 🇷🇺 43ms | VLESS (545)
+  - 🥈 🇷🇺 43ms | VLESS (546)
+  - 🥈 🇷🇺 43ms | VLESS (547)
+  - 🥈 🇷🇺 44ms | VLESS (548)
+  - 🥈 🇷🇺 44ms | VLESS (549)
+  - 🥈 🇷🇺 44ms | VLESS (550)
+  - 🥈 🇷🇺 44ms | VLESS (551)
+  - 🥈 🇷🇺 46ms | VLESS (552)
+  - 🥈 🇷🇺 48ms | VLESS (553)
+  - 🥈 🇷🇺 51ms | VLESS (554)
+  - 🥈 🇲🇩 51ms | VLESS (555)
+  - 🥈 🇹🇷 53ms | VLESS (556)
+  - 🥈 🇷🇺 53ms | VLESS (557)
+  - 🥈 🇹🇷 54ms | VLESS (558)
+  - 🥈 🇷🇺 58ms | VLESS (559)
+  - 🥈 🇷🇺 59ms | VLESS (560)
+  - 🥈 🇷🇺 60ms | VLESS (561)
+  - 🥈 🇷🇺 61ms | VLESS (562)
+  - 🥈 🇷🇺 68ms | VLESS (569)
+  - 🥈 🇩🇪 70ms | VLESS (571)
+  - 🥈 🇩🇪 71ms | VLESS (572)
+  - 🥈 🇨🇦 76ms | VLESS (573)
+  - 🥈 🇨🇦 76ms | VLESS (574)
+  - 🥈 🇺🇸 79ms | VLESS (575)
+  - 🥈 🇩🇪 79ms | VLESS (576)
+  - 🥈 🇩🇪 79ms | VLESS (577)
+  - 🥈 🇫🇮 83ms | VLESS (579)
+  - 🥈 🇹🇷 84ms | VLESS (580)
+  - 🥈 🇩🇪 88ms | VLESS (582)
+  - 🥈 🇫🇮 89ms | VLESS (583)
+  - 🥈 🇷🇺 90ms | VLESS (584)
+  - 🥈 🇷🇺 90ms | VLESS (585)
+  - 🥈 🇮🇷 93ms | VLESS (589)
+  - 🥈 🇺🇸💻 113ms | VLESS (594)
+  - 🥈 🇷🇺💻 123ms | VLESS (598)
+  - 🥈 🇦🇪 136ms | VLESS (601)
+  - 🥈 🇷🇺 148ms | VLESS (602)
+  - 🥈 🇺🇸💻 149ms | VLESS (603)
+  - 🥈 🇺🇸 151ms | VLESS (605)
+  - 🥈 🇮🇷 157ms | VLESS (608)
+  - 🥈 🇲🇾 161ms | VLESS (609)
+  - 🥈 🇷🇺 175ms | VLESS (616)
+  - 🥈 🇧🇷 176ms | VLESS (617)
+  - 🥈 🇭🇰 186ms | VLESS (619)
+  - 🥈 🇭🇰 186ms | VLESS (620)
+  - 🥈 🇭🇰 192ms | VLESS (621)
+  - 🥈 🌐💻 500ms | VLESS (646)
+  - 🥈 🌐💻 500ms | VLESS (647)
+  - 🥈 🌐💻 500ms | VLESS (648)
+  - 🥈 🌐💻 500ms | VLESS (649)
+  - 🥈 🌐💻 500ms | VLESS (650)
+  - 🥈 🌐💻 500ms | VLESS (651)
+  - 🥈 🌐💻 500ms | VLESS (652)
   - 🥈 🌐💻 500ms | VLESS (653)
   - 🥈 🌐💻 500ms | VLESS (654)
   - 🥈 🌐💻 500ms | VLESS (655)
@@ -4004,391 +3882,374 @@ proxy-groups:
   - 🥈 🌐💻 500ms | VLESS (659)
   - 🥈 🌐💻 500ms | VLESS (660)
   - 🥈 🌐💻 500ms | VLESS (661)
-  - 🥈 🌐💻 500ms | VLESS (662)
   - 🥈 🌐💻 500ms | VLESS (663)
   - 🥈 🌐💻 500ms | VLESS (664)
-  - 🥈 🌐💻 500ms | VLESS (665)
-  - 🥈 🌐💻 500ms | VLESS (666)
-  - 🥈 🌐💻 500ms | VLESS (667)
   - 🥈 🌐💻 500ms | VLESS (668)
   - 🥈 🌐💻 500ms | VLESS (670)
   - 🥈 🌐💻 500ms | VLESS (671)
+  - 🥈 🌐💻 500ms | VLESS (672)
   - 🥈 🌐💻 500ms | VLESS (675)
-  - 🥈 🌐💻 500ms | VLESS (677)
+  - 🥈 🌐💻 500ms | VLESS (676)
   - 🥈 🌐💻 500ms | VLESS (678)
-  - 🥈 🌐💻 500ms | VLESS (679)
-  - 🥈 🌐💻 500ms | VLESS (682)
   - 🥈 🌐💻 500ms | VLESS (683)
-  - 🥈 🌐💻 500ms | VLESS (685)
-  - 🥈 🌐💻 500ms | VLESS (690)
-  - 🥈 🌐💻 500ms | VLESS (702)
-  - 🥈 🇳🇱 1615ms | VLESS (718)
-  - 🥈 🇫🇷 2303ms | VLESS (719)
-  - 🥈 🇳🇱 2304ms | VLESS (720)
-  - 🥈 🇷🇺 2304ms | VLESS (721)
-  - 🥈 🇺🇸 2594ms | VLESS (722)
-  - 🥈 🇩🇪 2594ms | VLESS (723)
-  - 🥈 🇳🇱 2687ms | VLESS (724)
-  - 🥈 🇩🇪 2740ms | VLESS (725)
-  - 🥈 🇳🇱 2740ms | VLESS (726)
-  - 🥈 🇳🇱 2840ms | VLESS (727)
+  - 🥈 🌐💻 500ms | VLESS (695)
+  - 🥈 🇱🇻 500ms | VLESS (697)
+  - 🥈 🇫🇮 530ms | VLESS (698)
+  - 🥈 🇳🇱 613ms | VLESS (699)
+  - 🥈 🇫🇷 1013ms | VLESS (707)
+  - 🥈 🇫🇷 1030ms | VLESS (708)
+  - 🥈 🇵🇱 1032ms | VLESS (709)
+  - 🥈 🇸🇪 7091ms | VLESS (710)
 - name: 🥉 Tier 3
   type: select
   proxies:
-  - 🥉 🇫🇷 20ms | TROJAN (728)
-  - 🥉 🇲🇾💻 161ms | TROJAN (729)
-  - 🥉 🇲🇾💻 162ms | TROJAN (730)
-  - 🥉 🇺🇸 164ms | TROJAN (731)
-  - 🥉 🇺🇸 164ms | TROJAN (732)
-  - 🥉 🇲🇾💻 170ms | TROJAN (733)
-  - 🥉 🇲🇾💻 171ms | TROJAN (734)
-  - 🥉 🌐💻 500ms | TROJAN (741)
-  - 🥉 🌐💻 500ms | TROJAN (742)
-  - 🥉 🌐💻 500ms | TROJAN (773)
-  - 🥉 🌐💻 500ms | TROJAN (796)
-  - 🥉 🌐💻 500ms | TROJAN (810)
-  - 🥉 🌐💻 500ms | VLESS (814)
-  - 🥉 🌐💻 500ms | TROJAN (817)
-  - 🥉 🌐💻 500ms | TROJAN (820)
-  - 🥉 🌐💻 500ms | TROJAN (822)
-  - 🥉 🌐💻 500ms | TROJAN (823)
-  - 🥉 🌐💻 500ms | TROJAN (827)
-  - 🥉 🌐💻 500ms | TROJAN (828)
-  - 🥉 🇲🇾💻 818ms | TROJAN (829)
-  - 🥉 🇲🇾💻 818ms | TROJAN (830)
+  - 🥉 🇺🇸💻 31ms | TROJAN (711)
+  - 🥉 🇺🇸 157ms | TROJAN (712)
+  - 🥉 🇲🇾💻 159ms | TROJAN (713)
+  - 🥉 🇲🇾💻 162ms | TROJAN (714)
+  - 🥉 🇺🇸 162ms | TROJAN (715)
+  - 🥉 🇲🇾💻 163ms | TROJAN (716)
+  - 🥉 🇲🇾💻 165ms | TROJAN (717)
+  - 🥉 🇲🇾💻 172ms | TROJAN (718)
+  - 🥉 🇲🇾💻 173ms | TROJAN (719)
+  - 🥉 🌐💻 500ms | TROJAN (726)
+  - 🥉 🌐💻 500ms | TROJAN (727)
+  - 🥉 🌐💻 500ms | TROJAN (758)
+  - 🥉 🌐💻 500ms | TROJAN (781)
+  - 🥉 🌐💻 500ms | TROJAN (795)
+  - 🥉 🌐💻 500ms | VLESS (799)
+  - 🥉 🌐💻 500ms | TROJAN (802)
+  - 🥉 🌐💻 500ms | TROJAN (805)
+  - 🥉 🌐💻 500ms | TROJAN (807)
+  - 🥉 🌐💻 500ms | TROJAN (808)
+  - 🥉 🌐💻 500ms | TROJAN (812)
+  - 🥉 🌐💻 500ms | TROJAN (813)
+  - 🥉 🇫🇷 1019ms | TROJAN (814)
 - name: 🌍 GLOBAL
   type: select
   proxies:
   - 🥇 Tier 1
   - 🥈 Tier 2
   - 🥉 Tier 3
-  - 🥇 🇫🇷 15ms | VLESS (0)
-  - 🥇 🇬🇧 15ms | VLESS (1)
-  - 🥇 🇬🇧 18ms | VLESS (5)
-  - 🥇 🇵🇱 19ms | VLESS (7)
-  - 🥇 🇵🇱 20ms | TROJAN (9)
-  - 🥇 🇩🇪 20ms | VLESS (10)
-  - 🥇 🇸🇪 21ms | VLESS (12)
-  - 🥇 🇵🇱 21ms | VLESS (13)
-  - 🥇 🇵🇱 22ms | VLESS (15)
-  - 🥇 🇫🇮 22ms | VLESS (17)
-  - 🥇 🇸🇪 23ms | VLESS (21)
-  - 🥇 🇸🇪 23ms | VLESS (22)
-  - 🥇 🇵🇱 23ms | VLESS (23)
-  - 🥇 🇵🇱 23ms | VLESS (25)
+  - 🥇 🇺🇸 15ms | TROJAN (3)
+  - 🥇 🇫🇷 16ms | VLESS (4)
+  - 🥇 🇫🇷 17ms | VLESS (5)
+  - 🥇 🇨🇭 17ms | VLESS (6)
+  - 🥇 🇬🇧 18ms | VLESS (7)
+  - 🥇 🇵🇱 19ms | VLESS (10)
+  - 🥇 🇸🇪 19ms | VLESS (11)
+  - 🥇 🇵🇱 20ms | TROJAN (13)
+  - 🥇 🇩🇪 20ms | VLESS (14)
+  - 🥇 🇵🇱 20ms | VLESS (15)
+  - 🥇 🇵🇱 20ms | VLESS (16)
+  - 🥇 🇵🇱 21ms | VLESS (18)
+  - 🥇 🇵🇱 22ms | VLESS (21)
+  - 🥇 🇵🇱 22ms | VLESS (22)
+  - 🥇 🇵🇱 22ms | VLESS (24)
+  - 🥇 🇸🇪 23ms | VLESS (25)
   - 🥇 🇫🇮 23ms | VLESS (26)
-  - 🥇 🇧🇾 23ms | VLESS (27)
-  - 🥇 🇵🇱 24ms | VLESS (29)
-  - 🥇 🇫🇮 24ms | VLESS (30)
-  - 🥇 🇫🇮 24ms | VLESS (31)
-  - 🥇 🇫🇮 25ms | VLESS (33)
-  - 🥇 🇪🇸 25ms | VLESS (34)
-  - 🥇 🇩🇪 25ms | VLESS (36)
-  - 🥇 🇧🇾 25ms | VLESS (38)
-  - 🥇 🇪🇸 27ms | VLESS (39)
-  - 🥇 🇪🇪 28ms | VLESS (40)
-  - 🥇 🇫🇮 28ms | VLESS (41)
-  - 🥇 🇸🇪 28ms | VLESS (42)
-  - 🥇 🇧🇾 28ms | VLESS (43)
-  - 🥇 🇬🇧 28ms | VLESS (44)
-  - 🥇 🇸🇪 29ms | VLESS (47)
-  - 🥇 🇪🇪 30ms | VLESS (49)
-  - 🥇 🇫🇮 31ms | VLESS (51)
-  - 🥇 🇷🇺 32ms | VLESS (53)
-  - 🥇 🇷🇺 33ms | VLESS (54)
-  - 🥇 🇫🇮 33ms | VLESS (56)
-  - 🥇 🇩🇪 34ms | VLESS (57)
-  - 🥇 🇳🇬 34ms | VLESS (58)
-  - 🥇 🇱🇹 35ms | VLESS (60)
-  - 🥇 🇷🇺 35ms | VLESS (61)
-  - 🥇 🇷🇺 37ms | VLESS (64)
-  - 🥇 🇷🇺 38ms | VLESS (68)
-  - 🥇 🇷🇺 38ms | VLESS (69)
-  - 🥇 🇷🇺 38ms | VLESS (70)
-  - 🥇 🇷🇺 38ms | VLESS (71)
-  - 🥇 🇷🇺 38ms | VLESS (72)
-  - 🥇 🇫🇮 39ms | VLESS (73)
-  - 🥇 🇷🇺 39ms | VLESS (74)
-  - 🥇 🇩🇪 40ms | VLESS (78)
-  - 🥇 🇷🇺 40ms | VLESS (79)
-  - 🥇 🇩🇪 41ms | VLESS (80)
-  - 🥇 🇩🇪 41ms | VLESS (82)
-  - 🥇 🇷🇺💻 42ms | VLESS (85)
-  - 🥇 🇳🇱 42ms | VLESS (86)
-  - 🥇 🇩🇪 42ms | VLESS (87)
-  - 🥇 🇩🇪 42ms | VLESS (88)
-  - 🥇 🇳🇱 42ms | VLESS (89)
-  - 🥇 🇳🇱 43ms | VLESS (91)
-  - 🥇 🇩🇪 43ms | VLESS (92)
-  - 🥇 🇩🇪 43ms | VLESS (93)
-  - 🥇 🇷🇺 43ms | VLESS (94)
-  - 🥇 🇷🇺 44ms | VLESS (95)
-  - 🥇 🇷🇺 44ms | VLESS (96)
-  - 🥇 🇷🇺 45ms | VLESS (97)
-  - 🥇 🇷🇺 45ms | VLESS (98)
-  - 🥇 🇩🇪 46ms | VLESS (99)
-  - 🥇 🇷🇺 47ms | VLESS (102)
-  - 🥇 🇷🇺 48ms | VLESS (104)
-  - 🥇 🇨🇭 50ms | VLESS (105)
-  - 🥇 🇳🇱 52ms | VLESS (109)
-  - 🥇 🇸🇪 53ms | VLESS (110)
-  - 🥇 🇸🇪 55ms | VLESS (112)
-  - 🥇 🇳🇱 56ms | VLESS (113)
-  - 🥇 🇵🇱 63ms | VLESS (115)
-  - 🥇 🇹🇷 65ms | VLESS (117)
-  - 🥇 🇳🇱 66ms | VLESS (118)
-  - 🥇 🇩🇪 67ms | VLESS (119)
-  - 🥇 🇵🇱 69ms | VLESS (120)
-  - 🥇 🇷🇺 70ms | VLESS (121)
-  - 🥇 🇫🇮 72ms | VLESS (122)
-  - 🥇 🇷🇺 76ms | VLESS (123)
-  - 🥇 🇷🇺 77ms | VLESS (124)
-  - 🥇 🇬🇧 78ms | VLESS (125)
-  - 🥇 🇺🇸 82ms | VLESS (126)
-  - 🥇 🇷🇺 83ms | VLESS (128)
-  - 🥇 🇵🇱 84ms | VLESS (130)
-  - 🥇 🇷🇺 86ms | VLESS (132)
-  - 🥇 🇺🇸 87ms | VLESS (133)
-  - 🥇 🇵🇱 89ms | VLESS (134)
-  - 🥇 🇷🇺 90ms | VLESS (135)
-  - 🥇 🇷🇺 90ms | VLESS (136)
-  - 🥇 🇰🇿 91ms | VLESS (137)
-  - 🥇 🇷🇺 92ms | VLESS (138)
-  - 🥇 🇷🇺 93ms | VLESS (139)
-  - 🥇 🇷🇺 94ms | VLESS (140)
-  - 🥇 🇷🇺 95ms | VLESS (142)
-  - 🥇 🇳🇱 99ms | VLESS (144)
-  - 🥇 🇺🇸 99ms | VLESS (145)
-  - 🥇 🇺🇸 103ms | VLESS (148)
-  - 🥇 🇫🇮 103ms | VLESS (150)
-  - 🥇 🇺🇸 104ms | VLESS (152)
-  - 🥇 🇳🇱 105ms | VLESS (153)
-  - 🥇 🇺🇸 106ms | VLESS (154)
-  - 🥇 🇺🇸💻 108ms | VLESS (155)
-  - 🥇 🇺🇸 108ms | VLESS (156)
-  - 🥇 🇵🇱 111ms | VLESS (157)
-  - 🥇 🇺🇸💻 112ms | VLESS (158)
-  - 🥇 🇺🇸💻 112ms | VLESS (160)
-  - 🥇 🇺🇸💻 112ms | VLESS (161)
-  - 🥇 🇺🇸💻 112ms | VLESS (162)
-  - 🥇 🇺🇸 112ms | VLESS (163)
-  - 🥇 🇷🇺 114ms | VLESS (164)
-  - 🥇 🇺🇸💻 120ms | VLESS (166)
-  - 🥇 🇺🇸💻 120ms | VLESS (167)
-  - 🥇 🇺🇸💻 120ms | VLESS (168)
-  - 🥇 🇺🇸💻 120ms | VLESS (169)
-  - 🥇 🇷🇺 123ms | VLESS (170)
-  - 🥇 🇷🇺 128ms | VLESS (171)
-  - 🥇 🇷🇺 131ms | VLESS (172)
-  - 🥇 🇷🇺 139ms | VLESS (173)
-  - 🥇 🇳🇱 145ms | VLESS (174)
-  - 🥇 🇩🇪 145ms | VLESS (175)
-  - 🥇 🇩🇪 145ms | VLESS (176)
-  - 🥇 🇷🇺 147ms | VLESS (178)
-  - 🥇 🇷🇺 147ms | VLESS (179)
-  - 🥇 🇩🇪 152ms | VLESS (180)
-  - 🥇 🇺🇸 153ms | VLESS (182)
-  - 🥇 🇭🇰 156ms | VLESS (186)
-  - 🥇 🇸🇬 160ms | VLESS (187)
-  - 🥇 🇺🇸 161ms | VLESS (189)
-  - 🥇 🇲🇾💻 163ms | TROJAN (191)
-  - 🥇 🇲🇾💻 164ms | TROJAN (192)
-  - 🥇 🇳🇱 170ms | VLESS (195)
-  - 🥇 🇷🇺 174ms | VLESS (196)
-  - 🥇 🇺🇸 194ms | TROJAN (197)
-  - 🥇 🇺🇸 194ms | TROJAN (198)
-  - 🥇 🇲🇾💻 195ms | TROJAN (200)
-  - 🥇 🌐 243ms | VLESS (202)
-  - 🥇 🌐 246ms | VLESS (203)
-  - 🥇 🇭🇰 254ms | TROJAN (204)
-  - 🥇 🇰🇷💻 258ms | VLESS (206)
-  - 🥇 🇰🇷💻 259ms | VLESS (207)
-  - 🥇 🇰🇷💻 270ms | VLESS (209)
-  - 🥇 🇰🇷💻 273ms | VLESS (210)
-  - 🥇 🇩🇪 291ms | VLESS (211)
-  - 🥇 🇩🇪 298ms | VLESS (212)
-  - 🥇 🇫🇮 326ms | VLESS (214)
-  - 🥇 🇩🇪 333ms | VLESS (215)
-  - 🥇 🇳🇱 431ms | VLESS (216)
-  - 🥇 🌐💻 500ms | VLESS (219)
-  - 🥇 🌐💻 500ms | VLESS (220)
-  - 🥇 🌐💻 500ms | VLESS (223)
+  - 🥇 🇵🇱 23ms | VLESS (29)
+  - 🥇 🇩🇪 24ms | VLESS (32)
+  - 🥇 🇫🇮 24ms | VLESS (33)
+  - 🥇 🇬🇧 24ms | VLESS (34)
+  - 🥇 🇫🇮 24ms | VLESS (35)
+  - 🥇 🇬🇧 25ms | VLESS (36)
+  - 🥇 🇩🇪 25ms | VLESS (39)
+  - 🥇 🇧🇾 25ms | VLESS (41)
+  - 🥇 🇫🇮 26ms | VLESS (43)
+  - 🥇 🇫🇮 26ms | VLESS (44)
+  - 🥇 🇵🇱 26ms | VLESS (46)
+  - 🥇 🇪🇸 27ms | VLESS (47)
+  - 🥇 🇫🇮 28ms | VLESS (48)
+  - 🥇 🇵🇱 28ms | VLESS (49)
+  - 🥇 🇸🇪 29ms | VLESS (51)
+  - 🥇 🇧🇾 29ms | VLESS (52)
+  - 🥇 🇫🇮 30ms | VLESS (55)
+  - 🥇 🇳🇱 30ms | VLESS (56)
+  - 🥇 🇫🇮 30ms | VLESS (57)
+  - 🥇 🇫🇮 32ms | VLESS (58)
+  - 🥇 🇳🇬 32ms | VLESS (59)
+  - 🥇 🇫🇮 32ms | VLESS (60)
+  - 🥇 🇪🇪 33ms | VLESS (62)
+  - 🥇 🇸🇪 33ms | VLESS (63)
+  - 🥇 🇫🇮 33ms | VLESS (65)
+  - 🥇 🇱🇹 34ms | VLESS (66)
+  - 🥇 🇳🇪 35ms | VLESS (67)
+  - 🥇 🇷🇺 35ms | VLESS (68)
+  - 🥇 🇹🇷 36ms | VLESS (69)
+  - 🥇 🇷🇺 37ms | VLESS (72)
+  - 🥇 🇷🇺 37ms | VLESS (73)
+  - 🥇 🇷🇺 37ms | VLESS (74)
+  - 🥇 🇷🇺 37ms | VLESS (75)
+  - 🥇 🇷🇺 37ms | VLESS (76)
+  - 🥇 🇳🇱 37ms | VLESS (77)
+  - 🥇 🇷🇺 38ms | VLESS (78)
+  - 🥇 🇷🇺 38ms | VLESS (80)
+  - 🥇 🇷🇺 38ms | VLESS (81)
+  - 🥇 🇷🇺 38ms | VLESS (82)
+  - 🥇 🇷🇺 38ms | VLESS (83)
+  - 🥇 🇷🇺 38ms | VLESS (84)
+  - 🥇 🇷🇺 38ms | VLESS (85)
+  - 🥇 🇷🇺 39ms | VLESS (86)
+  - 🥇 🇳🇱 39ms | VLESS (87)
+  - 🥇 🇷🇺 39ms | VLESS (88)
+  - 🥇 🇷🇺 39ms | VLESS (90)
+  - 🥇 🇷🇺 40ms | VLESS (91)
+  - 🥇 🇷🇺 40ms | VLESS (92)
+  - 🥇 🇩🇪 41ms | VLESS (95)
+  - 🥇 🇩🇪 41ms | VLESS (96)
+  - 🥇 🇷🇺 41ms | VLESS (98)
+  - 🥇 🇷🇺 42ms | VLESS (102)
+  - 🥇 🇷🇺 42ms | VLESS (103)
+  - 🥇 🇩🇪 42ms | VLESS (104)
+  - 🥇 🇷🇺 43ms | VLESS (106)
+  - 🥇 🇷🇺 43ms | VLESS (107)
+  - 🥇 🇩🇪 44ms | VLESS (108)
+  - 🥇 🇹🇷 44ms | VLESS (109)
+  - 🥇 🇷🇺 45ms | VLESS (112)
+  - 🥇 🇷🇺 45ms | VLESS (114)
+  - 🥇 🇩🇪 46ms | VLESS (115)
+  - 🥇 🇩🇪 46ms | VLESS (116)
+  - 🥇 🇷🇺 47ms | VLESS (118)
+  - 🥇 🇳🇱 50ms | VLESS (119)
+  - 🥇 🇵🇱 51ms | VLESS (120)
+  - 🥇 🇩🇪 51ms | VLESS (121)
+  - 🥇 🇵🇱 52ms | VLESS (122)
+  - 🥇 🇩🇪 52ms | VLESS (123)
+  - 🥇 🇵🇱 53ms | VLESS (124)
+  - 🥇 🇸🇪 54ms | VLESS (125)
+  - 🥇 🇷🇺 63ms | VLESS (128)
+  - 🥇 🇧🇾 64ms | VLESS (129)
+  - 🥇 🇳🇱 67ms | VLESS (130)
+  - 🥇 🇷🇺💻 68ms | VLESS (132)
+  - 🥇 🇷🇺💻 68ms | VLESS (133)
+  - 🥇 🇳🇱💻 68ms | VLESS (136)
+  - 🥇 🇷🇺💻 68ms | VLESS (137)
+  - 🥇 🇬🇧 68ms | VLESS (139)
+  - 🥇 🇩🇪 69ms | VLESS (141)
+  - 🥇 🇷🇺 73ms | VLESS (144)
+  - 🥇 🇸🇪 75ms | VLESS (145)
+  - 🥇 🇳🇱 76ms | VLESS (148)
+  - 🥇 🇷🇺 77ms | VLESS (149)
+  - 🥇 🇺🇸 83ms | VLESS (153)
+  - 🥇 🇷🇺 87ms | VLESS (155)
+  - 🥇 🇰🇿 87ms | VLESS (156)
+  - 🥇 🇺🇸 90ms | VLESS (157)
+  - 🥇 🇷🇺 97ms | VLESS (160)
+  - 🥇 🇷🇺 99ms | VLESS (164)
+  - 🥇 🇺🇸 102ms | VLESS (165)
+  - 🥇 🇺🇸 104ms | VLESS (166)
+  - 🥇 🇺🇸 104ms | VLESS (167)
+  - 🥇 🇺🇸 104ms | VLESS (168)
+  - 🥇 🇺🇸 106ms | VLESS (169)
+  - 🥇 🇺🇸💻 111ms | VLESS (173)
+  - 🥇 🇺🇸💻 111ms | VLESS (174)
+  - 🥇 🇺🇸💻 111ms | VLESS (175)
+  - 🥇 🇺🇸💻 111ms | VLESS (176)
+  - 🥇 🇺🇸💻 112ms | VLESS (177)
+  - 🥇 🇺🇸💻 112ms | VLESS (178)
+  - 🥇 🇺🇸💻 112ms | VLESS (179)
+  - 🥇 🇺🇸 112ms | VLESS (180)
+  - 🥇 🇷🇺 115ms | VLESS (182)
+  - 🥇 🇳🇱 118ms | VLESS (183)
+  - 🥇 🇷🇺 119ms | VLESS (184)
+  - 🥇 🇩🇪 123ms | VLESS (185)
+  - 🥇 🇩🇪 124ms | VLESS (186)
+  - 🥇 🇷🇺 125ms | VLESS (187)
+  - 🥇 🇫🇮 127ms | VLESS (188)
+  - 🥇 🇪🇪 128ms | VLESS (189)
+  - 🥇 🇷🇺 144ms | VLESS (190)
+  - 🥇 🇷🇺 153ms | VLESS (191)
+  - 🥇 🇺🇸 154ms | TROJAN (193)
+  - 🥇 🇭🇰 155ms | VLESS (197)
+  - 🥇 🇸🇬 156ms | VLESS (199)
+  - 🥇 🇺🇸 156ms | VLESS (200)
+  - 🥇 🇺🇸 158ms | VLESS (202)
+  - 🥇 🇲🇾💻 162ms | TROJAN (203)
+  - 🥇 🇲🇾💻 162ms | TROJAN (204)
+  - 🥇 🇺🇸 163ms | TROJAN (205)
+  - 🥇 🇺🇸💻 165ms | VLESS (206)
+  - 🥇 🇺🇸💻 170ms | VLESS (207)
+  - 🥇 🇲🇾💻 173ms | TROJAN (208)
+  - 🥇 🌐 239ms | VLESS (210)
+  - 🥇 🌐 250ms | VLESS (211)
+  - 🥇 🇰🇷💻 261ms | VLESS (214)
+  - 🥇 🇰🇷💻 261ms | VLESS (215)
+  - 🥇 🇰🇷💻 264ms | VLESS (216)
+  - 🥇 🇭🇰 265ms | TROJAN (217)
+  - 🥇 🇰🇷💻 267ms | VLESS (218)
+  - 🥇 🇱🇻 375ms | VLESS (221)
+  - 🥇 🌐💻 500ms | VLESS (224)
   - 🥇 🌐💻 500ms | VLESS (225)
-  - 🥇 🌐💻 500ms | VLESS (238)
-  - 🥇 🌐💻 500ms | VLESS (253)
-  - 🥇 🌐💻 500ms | VLESS (260)
-  - 🥇 🌐💻 500ms | VLESS (264)
-  - 🥇 🌐💻 500ms | VLESS (289)
-  - 🥇 🌐💻 500ms | VLESS (296)
-  - 🥇 🌐💻 500ms | VLESS (300)
-  - 🥇 🌐💻 500ms | VLESS (303)
-  - 🥇 🌐💻 500ms | VLESS (304)
-  - 🥇 🌐💻 500ms | VLESS (311)
-  - 🥇 🌐💻 500ms | VLESS (314)
-  - 🥇 🌐💻 500ms | VLESS (315)
-  - 🥇 🌐💻 500ms | VLESS (317)
-  - 🥇 🌐💻 500ms | VLESS (318)
+  - 🥇 🌐💻 500ms | VLESS (228)
+  - 🥇 🌐💻 500ms | VLESS (230)
+  - 🥇 🌐💻 500ms | VLESS (243)
+  - 🥇 🌐💻 500ms | VLESS (258)
+  - 🥇 🌐💻 500ms | VLESS (265)
+  - 🥇 🌐💻 500ms | VLESS (269)
+  - 🥇 🌐💻 500ms | VLESS (294)
+  - 🥇 🌐💻 500ms | VLESS (301)
+  - 🥇 🌐💻 500ms | VLESS (305)
+  - 🥇 🌐💻 500ms | VLESS (308)
+  - 🥇 🌐💻 500ms | VLESS (309)
+  - 🥇 🌐💻 500ms | VLESS (316)
   - 🥇 🌐💻 500ms | VLESS (319)
-  - 🥇 🌐💻 500ms | VLESS (326)
-  - 🥇 🌐💻 500ms | VLESS (328)
+  - 🥇 🌐💻 500ms | VLESS (320)
+  - 🥇 🌐💻 500ms | VLESS (322)
+  - 🥇 🌐💻 500ms | VLESS (323)
+  - 🥇 🌐💻 500ms | VLESS (324)
   - 🥇 🌐💻 500ms | VLESS (331)
-  - 🥇 🌐💻 500ms | VLESS (337)
-  - 🥇 🌐💻 500ms | VLESS (340)
+  - 🥇 🌐💻 500ms | VLESS (333)
+  - 🥇 🌐💻 500ms | VLESS (336)
   - 🥇 🌐💻 500ms | VLESS (342)
-  - 🥇 🌐💻 500ms | VLESS (346)
-  - 🥇 🌐💻 500ms | VLESS (349)
-  - 🥇 🌐💻 500ms | VLESS (352)
-  - 🥇 🌐💻 500ms | VLESS (355)
-  - 🥇 🌐💻 500ms | VLESS (356)
-  - 🥇 🌐💻 500ms | TROJAN (357)
-  - 🥇 🌐💻 500ms | VLESS (358)
-  - 🥇 🌐💻 500ms | TROJAN (364)
-  - 🥇 🌐💻 500ms | VLESS (365)
-  - 🥇 🌐💻 500ms | VLESS (367)
-  - 🥇 🌐💻 500ms | VLESS (369)
-  - 🥇 🌐💻 500ms | VLESS (375)
-  - 🥇 🌐💻 500ms | VLESS (382)
-  - 🥇 🌐💻 500ms | VLESS (394)
+  - 🥇 🌐💻 500ms | VLESS (345)
+  - 🥇 🌐💻 500ms | VLESS (347)
+  - 🥇 🌐💻 500ms | VLESS (351)
+  - 🥇 🌐💻 500ms | VLESS (354)
+  - 🥇 🌐💻 500ms | VLESS (357)
+  - 🥇 🌐💻 500ms | VLESS (360)
+  - 🥇 🌐💻 500ms | VLESS (361)
+  - 🥇 🌐💻 500ms | TROJAN (362)
+  - 🥇 🌐💻 500ms | VLESS (363)
+  - 🥇 🌐💻 500ms | TROJAN (369)
+  - 🥇 🌐💻 500ms | VLESS (370)
+  - 🥇 🌐💻 500ms | VLESS (372)
+  - 🥇 🌐💻 500ms | VLESS (374)
+  - 🥇 🌐💻 500ms | VLESS (380)
+  - 🥇 🌐💻 500ms | VLESS (387)
   - 🥇 🌐💻 500ms | VLESS (399)
-  - 🥇 🌐💻 500ms | VLESS (410)
-  - 🥇 🌐💻 500ms | VLESS (420)
-  - 🥇 🌐💻 500ms | VLESS (424)
-  - 🥇 🌐💻 500ms | VLESS (431)
-  - 🥇 🌐💻 500ms | VLESS (437)
-  - 🥇 🌐💻 500ms | VLESS (440)
-  - 🥇 🇺🇸 542ms | TROJAN (444)
-  - 🥇 🇱🇻 704ms | VLESS (445)
-  - 🥇 🇩🇪 806ms | VLESS (447)
-  - 🥇 🇫🇮 807ms | VLESS (448)
-  - 🥇 🇷🇺💻 827ms | VLESS (449)
-  - 🥇 🇷🇺💻 839ms | VLESS (450)
-  - 🥇 🇷🇺 1051ms | VLESS (452)
-  - 🥇 🇷🇺 1068ms | VLESS (454)
-  - 🥇 🇷🇺 1094ms | VLESS (457)
-  - 🥇 🇹🇷 2302ms | VLESS (459)
-  - 🥇 🇳🇪 2304ms | VLESS (460)
-  - 🥇 🇵🇱 2402ms | VLESS (461)
-  - 🥇 🇩🇪 2594ms | VLESS (462)
-  - 🥈 🇩🇪 15ms | VLESS (463)
-  - 🥈 🇷🇺 15ms | VLESS (464)
-  - 🥈 🇷🇺 15ms | VLESS (465)
-  - 🥈 🇩🇪 15ms | VLESS (466)
-  - 🥈 🇫🇷 15ms | VLESS (467)
-  - 🥈 🇫🇷 15ms | VLESS (468)
+  - 🥇 🌐💻 500ms | VLESS (404)
+  - 🥇 🌐💻 500ms | VLESS (415)
+  - 🥇 🌐💻 500ms | VLESS (425)
+  - 🥇 🌐💻 500ms | VLESS (429)
+  - 🥇 🌐💻 500ms | VLESS (436)
+  - 🥇 🌐💻 500ms | VLESS (442)
+  - 🥇 🌐💻 500ms | VLESS (445)
+  - 🥇 🇫🇮 521ms | VLESS (449)
+  - 🥇 🇺🇸 537ms | TROJAN (450)
+  - 🥇 🇳🇱 1013ms | VLESS (451)
+  - 🥇 🇳🇱 1040ms | VLESS (452)
+  - 🥇 🇷🇺 1055ms | VLESS (453)
+  - 🥇 🇸🇪 1059ms | VLESS (455)
+  - 🥇 🇷🇺 1090ms | VLESS (458)
+  - 🥇 🇷🇺 1107ms | VLESS (459)
+  - 🥇 🇵🇱 1127ms | VLESS (460)
+  - 🥇 🇪🇸 5428ms | VLESS (463)
+  - 🥇 🇩🇪 7063ms | VLESS (464)
+  - 🥈 🇷🇺 15ms | VLESS (466)
+  - 🥈 🇷🇺 15ms | VLESS (467)
+  - 🥈 🇷🇺 15ms | VLESS (468)
   - 🥈 🇫🇷 15ms | VLESS (469)
-  - 🥈 🇷🇺 16ms | VLESS (470)
-  - 🥈 🇺🇸 16ms | VLESS (471)
-  - 🥈 🇷🇺 16ms | VLESS (472)
-  - 🥈 🇨🇦 17ms | VLESS (474)
-  - 🥈 🇦🇹 18ms | VLESS (478)
-  - 🥈 🇫🇷 18ms | VLESS (479)
-  - 🥈 🇺🇸💻 19ms | VLESS (480)
-  - 🥈 🇺🇸💻 19ms | VLESS (481)
-  - 🥈 🇺🇸💻 19ms | VLESS (482)
-  - 🥈 🇺🇸💻 19ms | VLESS (483)
-  - 🥈 🇺🇸💻 19ms | VLESS (484)
-  - 🥈 🇵🇱 19ms | VLESS (485)
-  - 🥈 🇷🇺 19ms | VLESS (486)
-  - 🥈 🇸🇪 20ms | VLESS (487)
-  - 🥈 🇷🇺 20ms | VLESS (488)
-  - 🥈 🇫🇮 20ms | VLESS (489)
-  - 🥈 🇷🇺 20ms | VLESS (490)
-  - 🥈 🇮🇪💻 21ms | VLESS (491)
-  - 🥈 🇮🇪💻 21ms | VLESS (492)
-  - 🥈 🇮🇪💻 21ms | VLESS (493)
-  - 🥈 🇸🇪 21ms | VLESS (494)
-  - 🥈 🇵🇱 23ms | VLESS (495)
-  - 🥈 🇫🇮 24ms | VLESS (496)
-  - 🥈 🇩🇪 26ms | VLESS (499)
-  - 🥈 🇬🇧 27ms | VLESS (500)
-  - 🥈 🇷🇺 29ms | VLESS (501)
-  - 🥈 🇪🇪 29ms | VLESS (502)
-  - 🥈 🇵🇱 29ms | VLESS (503)
-  - 🥈 🇪🇪 30ms | VLESS (504)
-  - 🥈 🇫🇮 30ms | VLESS (505)
-  - 🥈 🇷🇺 30ms | VLESS (506)
-  - 🥈 🇷🇺 30ms | VLESS (507)
-  - 🥈 🇳🇱 32ms | VLESS (508)
-  - 🥈 🇷🇺 33ms | VLESS (509)
-  - 🥈 🇷🇺 33ms | VLESS (510)
-  - 🥈 🇷🇺 35ms | VLESS (520)
+  - 🥈 🇫🇷 15ms | VLESS (470)
+  - 🥈 🇫🇷 15ms | VLESS (471)
+  - 🥈 🇫🇷 15ms | VLESS (472)
+  - 🥈 🇫🇷 15ms | VLESS (473)
+  - 🥈 🇷🇺 15ms | VLESS (474)
+  - 🥈 🇷🇺 15ms | VLESS (475)
+  - 🥈 🇷🇺 16ms | VLESS (476)
+  - 🥈 🇨🇦 16ms | VLESS (477)
+  - 🥈 🇦🇹 18ms | VLESS (479)
+  - 🥈 🇷🇺 19ms | VLESS (480)
+  - 🥈 🇫🇷 20ms | VLESS (481)
+  - 🥈 🇸🇪 20ms | VLESS (482)
+  - 🥈 🇷🇺 20ms | VLESS (483)
+  - 🥈 🇮🇪💻 21ms | VLESS (484)
+  - 🥈 🇮🇪💻 21ms | VLESS (485)
+  - 🥈 🇮🇪💻 21ms | VLESS (486)
+  - 🥈 🇵🇱 21ms | VLESS (487)
+  - 🥈 🇩🇪 21ms | VLESS (488)
+  - 🥈 🇮🇪💻 22ms | VLESS (489)
+  - 🥈 🇫🇮 23ms | VLESS (490)
+  - 🥈 🇫🇮 24ms | VLESS (492)
+  - 🥈 🇵🇱 24ms | VLESS (493)
+  - 🥈 🇩🇪 27ms | VLESS (502)
+  - 🥈 🇺🇸💻 28ms | VLESS (503)
+  - 🥈 🇺🇸💻 28ms | VLESS (504)
+  - 🥈 🇺🇸💻 28ms | VLESS (505)
+  - 🥈 🇺🇸💻 28ms | VLESS (506)
+  - 🥈 🇪🇪 28ms | VLESS (507)
+  - 🥈 🇰🇿 28ms | VLESS (508)
+  - 🥈 🇵🇱 28ms | VLESS (509)
+  - 🥈 🇪🇪 29ms | VLESS (510)
+  - 🥈 🇬🇧 29ms | VLESS (511)
+  - 🥈 🇺🇸💻 30ms | VLESS (512)
+  - 🥈 🇷🇺 32ms | VLESS (515)
+  - 🥈 🇷🇺 33ms | VLESS (517)
+  - 🥈 🇷🇺 33ms | VLESS (518)
+  - 🥈 🇷🇺 33ms | VLESS (519)
+  - 🥈 🇷🇺 34ms | VLESS (520)
   - 🥈 🇷🇺 35ms | VLESS (521)
-  - 🥈 🇷🇺 36ms | VLESS (522)
-  - 🥈 🇮🇪💻 38ms | VLESS (523)
-  - 🥈 🇷🇺 38ms | VLESS (524)
-  - 🥈 🇷🇺 38ms | VLESS (525)
-  - 🥈 🇷🇺 39ms | VLESS (527)
-  - 🥈 🇷🇺 40ms | VLESS (529)
-  - 🥈 🇷🇺 40ms | VLESS (530)
-  - 🥈 🇷🇺 41ms | VLESS (531)
-  - 🥈 🇷🇺 41ms | VLESS (532)
-  - 🥈 🇳🇱 41ms | VLESS (533)
-  - 🥈 🇷🇺 42ms | VLESS (534)
-  - 🥈 🇷🇺 42ms | VLESS (535)
-  - 🥈 🇷🇺 42ms | VLESS (536)
-  - 🥈 🇷🇺 42ms | VLESS (537)
-  - 🥈 🇷🇺 42ms | VLESS (538)
-  - 🥈 🇷🇺 42ms | VLESS (539)
+  - 🥈 🇵🇱 36ms | VLESS (524)
+  - 🥈 🇷🇺 38ms | VLESS (527)
+  - 🥈 🇷🇺 38ms | VLESS (528)
+  - 🥈 🇷🇺 38ms | VLESS (529)
+  - 🥈 🇷🇺 38ms | VLESS (530)
+  - 🥈 🇷🇺 38ms | VLESS (531)
+  - 🥈 🇷🇺 39ms | VLESS (532)
+  - 🥈 🇹🇷 40ms | VLESS (533)
+  - 🥈 🇹🇷 40ms | VLESS (535)
+  - 🥈 🇹🇷 41ms | VLESS (536)
+  - 🥈 🇹🇷 41ms | VLESS (537)
+  - 🥈 🇷🇺 41ms | VLESS (538)
+  - 🥈 🇫🇷 41ms | VLESS (539)
   - 🥈 🇷🇺 42ms | VLESS (540)
-  - 🥈 🇹🇷 42ms | VLESS (541)
+  - 🥈 🇷🇺 42ms | VLESS (541)
   - 🥈 🇷🇺 42ms | VLESS (542)
-  - 🥈 🇷🇺 43ms | VLESS (543)
+  - 🥈 🇷🇺 42ms | VLESS (543)
   - 🥈 🇷🇺 43ms | VLESS (544)
-  - 🥈 🇹🇷 43ms | VLESS (545)
-  - 🥈 🇹🇷 44ms | VLESS (546)
-  - 🥈 🇷🇺 47ms | VLESS (550)
-  - 🥈 🇷🇺 47ms | VLESS (551)
-  - 🥈 🇲🇩 47ms | VLESS (552)
-  - 🥈 🇩🇪 55ms | VLESS (555)
-  - 🥈 🇰🇿 59ms | VLESS (556)
-  - 🥈 🇩🇪 59ms | VLESS (557)
-  - 🥈 🇷🇺 59ms | VLESS (558)
-  - 🥈 🇫🇷 63ms | VLESS (559)
-  - 🥈 🇫🇷 63ms | VLESS (560)
-  - 🥈 🇩🇪 65ms | VLESS (561)
-  - 🥈 🇫🇷 66ms | VLESS (564)
-  - 🥈 🇩🇪 66ms | VLESS (565)
-  - 🥈 🇷🇺 67ms | VLESS (566)
-  - 🥈 🇺🇸 68ms | VLESS (569)
-  - 🥈 🇷🇺 71ms | VLESS (570)
-  - 🥈 🇬🇧 72ms | VLESS (571)
-  - 🥈 🇨🇦 72ms | VLESS (572)
-  - 🥈 🇬🇧 74ms | VLESS (573)
-  - 🥈 🇷🇺 77ms | VLESS (574)
-  - 🥈 🇩🇪 77ms | VLESS (576)
-  - 🥈 🇩🇪 84ms | VLESS (579)
-  - 🥈 🇫🇷 86ms | VLESS (580)
-  - 🥈 🇩🇪 86ms | VLESS (582)
-  - 🥈 🇷🇺 91ms | VLESS (583)
-  - 🥈 🇷🇺 91ms | VLESS (584)
-  - 🥈 🇫🇮 91ms | VLESS (585)
-  - 🥈 🇮🇷 91ms | VLESS (586)
-  - 🥈 🇷🇺 94ms | VLESS (589)
-  - 🥈 🇹🇷 95ms | VLESS (590)
-  - 🥈 🇹🇷 98ms | VLESS (591)
-  - 🥈 🇩🇪 99ms | VLESS (593)
-  - 🥈 🇩🇪 99ms | VLESS (594)
-  - 🥈 🇹🇷 102ms | VLESS (596)
-  - 🥈 🇺🇸💻 111ms | VLESS (600)
-  - 🥈 🇷🇺 115ms | VLESS (602)
-  - 🥈 🇷🇺💻 129ms | VLESS (605)
-  - 🥈 🇷🇺 136ms | VLESS (606)
-  - 🥈 🇹🇷 138ms | VLESS (607)
-  - 🥈 🇺🇸 149ms | VLESS (608)
-  - 🥈 🇺🇸💻 156ms | VLESS (609)
-  - 🥈 🇲🇾 163ms | VLESS (612)
-  - 🥈 🇦🇪 170ms | VLESS (616)
-  - 🥈 🇭🇰 185ms | VLESS (619)
-  - 🥈 🇭🇰 187ms | VLESS (620)
-  - 🥈 🇭🇰 193ms | VLESS (621)
-  - 🥈 🇧🇷 214ms | VLESS (623)
-  - 🥈 🇫🇮 287ms | VLESS (637)
-  - 🥈 🇱🇻 305ms | VLESS (638)
-  - 🥈 🇮🇷 335ms | VLESS (639)
-  - 🥈 🇩🇪 436ms | VLESS (643)
-  - 🥈 🇷🇺 436ms | VLESS (644)
-  - 🥈 🇷🇺 436ms | VLESS (645)
-  - 🥈 🇵🇱 437ms | VLESS (646)
+  - 🥈 🇷🇺 43ms | VLESS (545)
+  - 🥈 🇷🇺 43ms | VLESS (546)
+  - 🥈 🇷🇺 43ms | VLESS (547)
+  - 🥈 🇷🇺 44ms | VLESS (548)
+  - 🥈 🇷🇺 44ms | VLESS (549)
+  - 🥈 🇷🇺 44ms | VLESS (550)
+  - 🥈 🇷🇺 44ms | VLESS (551)
+  - 🥈 🇷🇺 46ms | VLESS (552)
+  - 🥈 🇷🇺 48ms | VLESS (553)
+  - 🥈 🇷🇺 51ms | VLESS (554)
+  - 🥈 🇲🇩 51ms | VLESS (555)
+  - 🥈 🇹🇷 53ms | VLESS (556)
+  - 🥈 🇷🇺 53ms | VLESS (557)
+  - 🥈 🇹🇷 54ms | VLESS (558)
+  - 🥈 🇷🇺 58ms | VLESS (559)
+  - 🥈 🇷🇺 59ms | VLESS (560)
+  - 🥈 🇷🇺 60ms | VLESS (561)
+  - 🥈 🇷🇺 61ms | VLESS (562)
+  - 🥈 🇷🇺 68ms | VLESS (569)
+  - 🥈 🇩🇪 70ms | VLESS (571)
+  - 🥈 🇩🇪 71ms | VLESS (572)
+  - 🥈 🇨🇦 76ms | VLESS (573)
+  - 🥈 🇨🇦 76ms | VLESS (574)
+  - 🥈 🇺🇸 79ms | VLESS (575)
+  - 🥈 🇩🇪 79ms | VLESS (576)
+  - 🥈 🇩🇪 79ms | VLESS (577)
+  - 🥈 🇫🇮 83ms | VLESS (579)
+  - 🥈 🇹🇷 84ms | VLESS (580)
+  - 🥈 🇩🇪 88ms | VLESS (582)
+  - 🥈 🇫🇮 89ms | VLESS (583)
+  - 🥈 🇷🇺 90ms | VLESS (584)
+  - 🥈 🇷🇺 90ms | VLESS (585)
+  - 🥈 🇮🇷 93ms | VLESS (589)
+  - 🥈 🇺🇸💻 113ms | VLESS (594)
+  - 🥈 🇷🇺💻 123ms | VLESS (598)
+  - 🥈 🇦🇪 136ms | VLESS (601)
+  - 🥈 🇷🇺 148ms | VLESS (602)
+  - 🥈 🇺🇸💻 149ms | VLESS (603)
+  - 🥈 🇺🇸 151ms | VLESS (605)
+  - 🥈 🇮🇷 157ms | VLESS (608)
+  - 🥈 🇲🇾 161ms | VLESS (609)
+  - 🥈 🇷🇺 175ms | VLESS (616)
+  - 🥈 🇧🇷 176ms | VLESS (617)
+  - 🥈 🇭🇰 186ms | VLESS (619)
+  - 🥈 🇭🇰 186ms | VLESS (620)
+  - 🥈 🇭🇰 192ms | VLESS (621)
+  - 🥈 🌐💻 500ms | VLESS (646)
+  - 🥈 🌐💻 500ms | VLESS (647)
+  - 🥈 🌐💻 500ms | VLESS (648)
+  - 🥈 🌐💻 500ms | VLESS (649)
+  - 🥈 🌐💻 500ms | VLESS (650)
+  - 🥈 🌐💻 500ms | VLESS (651)
+  - 🥈 🌐💻 500ms | VLESS (652)
   - 🥈 🌐💻 500ms | VLESS (653)
   - 🥈 🌐💻 500ms | VLESS (654)
   - 🥈 🌐💻 500ms | VLESS (655)
@@ -4398,54 +4259,45 @@ proxy-groups:
   - 🥈 🌐💻 500ms | VLESS (659)
   - 🥈 🌐💻 500ms | VLESS (660)
   - 🥈 🌐💻 500ms | VLESS (661)
-  - 🥈 🌐💻 500ms | VLESS (662)
   - 🥈 🌐💻 500ms | VLESS (663)
   - 🥈 🌐💻 500ms | VLESS (664)
-  - 🥈 🌐💻 500ms | VLESS (665)
-  - 🥈 🌐💻 500ms | VLESS (666)
-  - 🥈 🌐💻 500ms | VLESS (667)
   - 🥈 🌐💻 500ms | VLESS (668)
   - 🥈 🌐💻 500ms | VLESS (670)
   - 🥈 🌐💻 500ms | VLESS (671)
+  - 🥈 🌐💻 500ms | VLESS (672)
   - 🥈 🌐💻 500ms | VLESS (675)
-  - 🥈 🌐💻 500ms | VLESS (677)
+  - 🥈 🌐💻 500ms | VLESS (676)
   - 🥈 🌐💻 500ms | VLESS (678)
-  - 🥈 🌐💻 500ms | VLESS (679)
-  - 🥈 🌐💻 500ms | VLESS (682)
   - 🥈 🌐💻 500ms | VLESS (683)
-  - 🥈 🌐💻 500ms | VLESS (685)
-  - 🥈 🌐💻 500ms | VLESS (690)
-  - 🥈 🌐💻 500ms | VLESS (702)
-  - 🥈 🇳🇱 1615ms | VLESS (718)
-  - 🥈 🇫🇷 2303ms | VLESS (719)
-  - 🥈 🇳🇱 2304ms | VLESS (720)
-  - 🥈 🇷🇺 2304ms | VLESS (721)
-  - 🥈 🇺🇸 2594ms | VLESS (722)
-  - 🥈 🇩🇪 2594ms | VLESS (723)
-  - 🥈 🇳🇱 2687ms | VLESS (724)
-  - 🥈 🇩🇪 2740ms | VLESS (725)
-  - 🥈 🇳🇱 2740ms | VLESS (726)
-  - 🥈 🇳🇱 2840ms | VLESS (727)
-  - 🥉 🇫🇷 20ms | TROJAN (728)
-  - 🥉 🇲🇾💻 161ms | TROJAN (729)
-  - 🥉 🇲🇾💻 162ms | TROJAN (730)
-  - 🥉 🇺🇸 164ms | TROJAN (731)
-  - 🥉 🇺🇸 164ms | TROJAN (732)
-  - 🥉 🇲🇾💻 170ms | TROJAN (733)
-  - 🥉 🇲🇾💻 171ms | TROJAN (734)
-  - 🥉 🌐💻 500ms | TROJAN (741)
-  - 🥉 🌐💻 500ms | TROJAN (742)
-  - 🥉 🌐💻 500ms | TROJAN (773)
-  - 🥉 🌐💻 500ms | TROJAN (796)
-  - 🥉 🌐💻 500ms | TROJAN (810)
-  - 🥉 🌐💻 500ms | VLESS (814)
-  - 🥉 🌐💻 500ms | TROJAN (817)
-  - 🥉 🌐💻 500ms | TROJAN (820)
-  - 🥉 🌐💻 500ms | TROJAN (822)
-  - 🥉 🌐💻 500ms | TROJAN (823)
-  - 🥉 🌐💻 500ms | TROJAN (827)
-  - 🥉 🌐💻 500ms | TROJAN (828)
-  - 🥉 🇲🇾💻 818ms | TROJAN (829)
-  - 🥉 🇲🇾💻 818ms | TROJAN (830)
+  - 🥈 🌐💻 500ms | VLESS (695)
+  - 🥈 🇱🇻 500ms | VLESS (697)
+  - 🥈 🇫🇮 530ms | VLESS (698)
+  - 🥈 🇳🇱 613ms | VLESS (699)
+  - 🥈 🇫🇷 1013ms | VLESS (707)
+  - 🥈 🇫🇷 1030ms | VLESS (708)
+  - 🥈 🇵🇱 1032ms | VLESS (709)
+  - 🥈 🇸🇪 7091ms | VLESS (710)
+  - 🥉 🇺🇸💻 31ms | TROJAN (711)
+  - 🥉 🇺🇸 157ms | TROJAN (712)
+  - 🥉 🇲🇾💻 159ms | TROJAN (713)
+  - 🥉 🇲🇾💻 162ms | TROJAN (714)
+  - 🥉 🇺🇸 162ms | TROJAN (715)
+  - 🥉 🇲🇾💻 163ms | TROJAN (716)
+  - 🥉 🇲🇾💻 165ms | TROJAN (717)
+  - 🥉 🇲🇾💻 172ms | TROJAN (718)
+  - 🥉 🇲🇾💻 173ms | TROJAN (719)
+  - 🥉 🌐💻 500ms | TROJAN (726)
+  - 🥉 🌐💻 500ms | TROJAN (727)
+  - 🥉 🌐💻 500ms | TROJAN (758)
+  - 🥉 🌐💻 500ms | TROJAN (781)
+  - 🥉 🌐💻 500ms | TROJAN (795)
+  - 🥉 🌐💻 500ms | VLESS (799)
+  - 🥉 🌐💻 500ms | TROJAN (802)
+  - 🥉 🌐💻 500ms | TROJAN (805)
+  - 🥉 🌐💻 500ms | TROJAN (807)
+  - 🥉 🌐💻 500ms | TROJAN (808)
+  - 🥉 🌐💻 500ms | TROJAN (812)
+  - 🥉 🌐💻 500ms | TROJAN (813)
+  - 🥉 🇫🇷 1019ms | TROJAN (814)
 rules:
 - MATCH,🌍 GLOBAL
